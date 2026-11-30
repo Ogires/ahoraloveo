@@ -23,6 +23,7 @@ Un mito es algo que se suele oír sobre el autismo y no es así. Cada uno tiene 
 mito: Las vacunas causan autismo
 variantes:
   - La triple vírica provoca autismo
+tema: causas
 dato: >
   Los estudios más grandes, con cientos de miles de niñas y niños, no encuentran
   ninguna relación entre las vacunas y el autismo.
@@ -51,6 +52,7 @@ revisado: 2026-11-09
 ## Lista de comprobación de cada mito
 
 - [ ] El mito, como se dice, sin comillas en el YAML y con tres variantes como mucho.
+- [ ] Su `tema`, que decide en qué grupo sale en /mitos/: `ninas`, `causas`, `hacen-sienten` o `diagnostico-futuro` (los nombres están en `TEMAS_MITO`, en `src/lib/esquemas.ts`).
 - [ ] El dato, en una frase de 25 palabras como mucho, sin «falso» ni «mito».
 - [ ] Cada cifra, con su fuente y su peso; si las fuentes no coinciden, se dice.
 - [ ] Sin burlas, sin culpar a nadie y sin tratamientos.
@@ -61,5 +63,5 @@ revisado: 2026-11-09
 
 ## Lo que se comprueba solo
 
-- **El esquema** rechaza un mito sin fuentes, con un dato de más de 25 palabras, con más de tres variantes, o con el mito o una variante entre comillas.
+- **El esquema** rechaza un mito sin fuentes o sin tema, con un dato de más de 25 palabras, con más de tres variantes, o con el mito o una variante entre comillas.
 - **La compilación** se para si dos mitos tienen el mismo `orden`.

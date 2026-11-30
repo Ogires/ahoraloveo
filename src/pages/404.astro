@@ -1,10 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
+import { SITIO } from '../config';
 ---
 
 <Base titulo="Página no encontrada" descripcion="Esta página no existe o ha cambiado de sitio." indexable={false} canonica={null}>
   <div class="texto">
     <h1>No encontramos esta página</h1>
-    <p>Puede que haya cambiado de sitio o que el enlace tenga un error. Podéis volver a la <a href="/">portada</a>, abrir el <a href="/glosario/">glosario</a> o <a href="/buscar/">buscar</a> lo que necesitáis.</p>
+    <p>Puede que haya cambiado de sitio o que el enlace tenga un error. Podéis ir a la portada o abrir el glosario para seguir leyendo.</p>
+    <div class="acciones">
+      <a class="boton" href="/">Ir a la portada</a>
+      <a class="boton secundario" href="/glosario/">Abrir el glosario</a>
+    </div>
+    <p class="aviso-roto">Si el enlace estaba en esta web, escribidnos a <a href={`mailto:${SITIO.correo}`}>{SITIO.correo}</a> y lo arreglamos.</p>
   </div>
 </Base>
+
+<style>
+  .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; }
+  .aviso-roto { color: var(--tinta-suave); }
+</style>

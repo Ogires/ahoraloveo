@@ -1,0 +1,24 @@
+---
+import { PESOS, type Peso } from '../lib/esquemas';
+
+interface Props {
+  peso: Peso;
+}
+
+const { peso } = Astro.props;
+---
+
+<span class="peso" data-peso={peso}>{PESOS[peso]}</span>
+
+<style>
+  .peso {
+    display: block; width: fit-content; margin-top: 0.375rem; padding: 0.15rem 0.7rem;
+    border-radius: 999px; border: 1.5px solid var(--linea);
+    background: var(--superficie); color: var(--tinta);
+    font-size: 0.9375rem; font-weight: 500;
+  }
+  .peso[data-peso='revisiones'] { border-color: var(--acento); }
+  .peso[data-peso='sin-beneficio'], .peso[data-peso='sin-estudios'] {
+    background: transparent; color: var(--tinta-suave); border-style: dashed;
+  }
+</style>

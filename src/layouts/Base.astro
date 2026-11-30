@@ -106,8 +106,8 @@ const enlaces = [
       <p>Información divulgativa. No sustituye un diagnóstico ni el consejo profesional.</p>
       <p>
         Textos con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" hreflang="es">CC BY-SA 4.0</a>.{' '}
-        <a href="/sobre/">Sobre esta web</a> ·{' '}
-        <a href="/aviso-legal/">Aviso legal y privacidad</a>
+        <a href="/sobre/" aria-current={ruta.startsWith('/sobre/') ? 'page' : undefined}>Sobre esta web</a> ·{' '}
+        <a href="/aviso-legal/" aria-current={ruta.startsWith('/aviso-legal/') ? 'page' : undefined}>Aviso legal y privacidad</a>
       </p>
     </footer>
     <script>

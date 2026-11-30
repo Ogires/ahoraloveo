@@ -8,11 +8,14 @@ instancia?.setTranslations({
   searching: 'Buscando «[SEARCH_TERM]»…',
   one_result: '[COUNT] resultado para «[SEARCH_TERM]»',
   many_results: '[COUNT] resultados para «[SEARCH_TERM]»',
-  zero_results: 'No hemos encontrado nada para «[SEARCH_TERM]». Probad con otra palabra o mirad el glosario.',
+  zero_results: 'No hemos encontrado nada para «[SEARCH_TERM]». Probad con otra palabra.',
   alt_search: 'No hemos encontrado nada para «[SEARCH_TERM]». Os mostramos lo que hay para «[DIFFERENT_TERM]».',
   search_suggestion: 'No hemos encontrado nada para «[SEARCH_TERM]». Probad con una de estas búsquedas:',
   error_search: 'La búsqueda no ha funcionado. Probad a recargar la página.',
 });
+
+const respaldo = document.querySelector('[data-respaldo]');
+if (respaldo instanceof HTMLElement) respaldo.hidden = false;
 
 const ejemplos = document.querySelector('[data-ejemplos]');
 if (ejemplos instanceof HTMLElement) {

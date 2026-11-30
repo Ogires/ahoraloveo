@@ -32,9 +32,10 @@ const niveles = (Object.keys(NIVELES) as Nivel[]).map((id) => ({
 <Base titulo="Sobre esta web" descripcion="Para quién es esta web, quién la escribe y cómo elegimos las fuentes de todo lo que os contamos.">
   <div class="texto" data-pagefind-body>
     <h1>Sobre esta web</h1>
+    <p class="entradilla">Para quién es esta web, quién la escribe y cómo elegimos las fuentes de todo lo que os contamos.</p>
 
     <h2>Quién la hace</h2>
-    <p>Esta web la escribe <a href={SITIO.perfil}>{SITIO.autoria}</a>. Me importan la inclusión y el respeto a las personas neurodivergentes. No soy profesional de la salud. Leo las guías y los estudios, y aquí intento contar lo que dicen de forma clara y tranquila. Todo lleva su fuente, para que sea comprobable.</p>
+    <p>Esta web la escribe <a href={SITIO.perfil}>{SITIO.autoria}<span class="externo" aria-hidden="true"> ↗</span><span class="visualmente-oculto"> (web externa)</span></a>. Me importan la inclusión y el respeto a las personas <a href="/glosario/neurodiversidad/">neurodivergentes</a>. No soy profesional de la salud. Leo las guías y los estudios, y aquí intento contar lo que dicen de forma clara y tranquila. Todo lleva su fuente, para que sea comprobable.</p>
 
     <h2>Para quién es</h2>
     <p>Para familias con hijos o hijas de 0 a 12 años, cuando hay una sospecha de autismo o un diagnóstico reciente. Cada página cuenta, además, qué cambia en las niñas.</p>
@@ -42,13 +43,13 @@ const niveles = (Object.keys(NIVELES) as Nivel[]).map((id) => ({
 
     <h2>Cómo elegimos la información</h2>
     <ul>
-      <li>Cada afirmación lleva su fuente, y cada página, la fecha en que se revisó.</li>
+      <li>Cada afirmación lleva su fuente, y cada ficha, la fecha en que se revisó.</li>
       <li>Decimos cuánto pesa cada fuente: no es lo mismo una guía clínica que un estudio pequeño.</li>
       <li>Cuando no hay datos sobre niñas, lo decimos.</li>
       <li>No vendemos nada ni recomendamos terapias concretas.</li>
     </ul>
     <p>Cada fuente lleva una de estas etiquetas:</p>
-    <dl>
+    <dl class="panel">
       {niveles.map((n) => (
         <div>
           <dt>{n.nombre}</dt>
@@ -57,10 +58,18 @@ const niveles = (Object.keys(NIVELES) as Nivel[]).map((id) => ({
       ))}
     </dl>
 
-    <h2>Lo que esta web no es</h2>
-    <p>No sustituye un diagnóstico ni el consejo de profesionales. Si algo de lo que leéis os preocupa, habladlo con su pediatra.</p>
+    <section class="panel" aria-labelledby="que-no-es">
+      <h2 id="que-no-es">Lo que esta web no es</h2>
+      <p>No sustituye un diagnóstico ni el consejo de profesionales. Si algo de lo que leéis os preocupa, habladlo con su pediatra.</p>
+    </section>
 
     <h2>Si algo está mal</h2>
     <p>Las fichas del glosario, los mitos y las páginas del diagnóstico tienen al final un enlace para avisarnos. También podéis escribirnos a <a href={`mailto:${SITIO.correo}`}>{SITIO.correo}</a>.</p>
   </div>
 </Base>
+
+<style>
+  .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
+  .panel { display: flex; flex-direction: column; gap: 0.75rem; }
+  .panel h2 { margin-top: 0; }
+</style>

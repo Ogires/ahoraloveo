@@ -19,24 +19,65 @@ test('la portada de los mitos pone cada mito entre comillas, con su dato debajo'
   await expect(fila.locator('.dato')).toHaveText(mito.dato);
 });
 
-test('los mitos salen en el orden de su campo «orden»', async ({ page }) => {
+test('los mitos salen agrupados por tema con índice y en orden dentro de cada grupo', async ({ page }) => {
   const ids = readdirSync(join(process.cwd(), 'src/content/mitos')).map((f) => f.replace(/\.yaml$/, ''));
   const mitos = ids.map(leer).sort((a, b) => a.orden - b.orden);
   await page.goto('/mitos/');
-  await expect(page.locator('.mito a')).toHaveText(mitos.map((m) => `«${m.mito}»`));
+
+  const indice = page.getByRole('navigation', { name: 'En esta página' });
+  await expect(indice.getByRole('link')).toHaveText([
+    'Sobre las niñas',
+    'Sobre las causas',
+    'Sobre lo que hacen y sienten',
+    'Sobre el diagnóstico y el futuro',
+  ]);
+
+  await expect(page.locator('.mitos-pagina section h2')).toHaveText([
+    'Sobre las niñas',
+    'Sobre las causas',
+    'Sobre lo que hacen y sienten',
+    'Sobre el diagnóstico y el futuro',
+  ]);
+
+  const temas = ['ninas', 'causas', 'hacen-sienten', 'diagnostico-futuro'] as const;
+  for (const tema of temas) {
+    const esperados = mitos.filter((m) => m.tema === tema).map((m) => `«${m.mito}»`);
+    await expect(page.locator(`section[aria-labelledby="tema-${tema}"] .mito a`)).toHaveText(esperados);
+  }
 });
 
-test('la página de un mito empieza por el mito y pone el dato justo debajo', async ({ page }) => {
+test('la tarjeta del mito se puede pulsar entera y abre la ficha', async ({ page }) => {
+  await page.goto('/mitos/');
+  const dato = page.locator('.mito').filter({ has: page.locator('a[href="/mitos/si-es-lista/"]') }).locator('.dato');
+  await dato.scrollIntoViewIfNeeded();
+  const box = (await dato.boundingBox())!;
+  // Pulsamos en las coordenadas del dato para comprobar que a::after cubre toda la tarjeta.
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await expect(page).toHaveURL(/\/mitos\/si-es-lista\/$/);
+});
+
+test('la página de un mito tiene retorno, etiqueta en variantes, enlaces externos marcados y dato debajo', async ({ page }) => {
   const mito = leer('memoria-prodigiosa');
   await page.goto('/mitos/memoria-prodigiosa/');
+  const volver = page.locator('.volver a');
+  await expect(volver).toHaveText('← Volver a mitos');
+  await expect(volver).toHaveAttribute('href', '/mitos/');
+  expect((await volver.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
   await expect(page.locator('.se-suele-oir')).toHaveText('Se suele oír');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(`«${mito.mito}»`);
+  await expect(page.locator('.variantes-titulo')).toHaveText('También se oye:');
   await expect(page.locator('header .dato')).toHaveText(mito.dato);
   // El dato es la descripción: lo que se ve debajo del título al compartir el enlace.
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', mito.dato);
   for (const apartado of ['Por qué no es así', 'Qué podéis hacer', 'Fuentes']) {
     await expect(page.getByRole('heading', { level: 2, name: apartado })).toBeVisible();
   }
+
+  await page.goto('/mitos/ninas-calladas/');
+  const enlaceExterno = page.locator('section[aria-labelledby="por-que"] a[href^="https://"]').first();
+  await expect(enlaceExterno).toContainText('↗');
+  await expect(enlaceExterno).toContainText('(web externa)');
 });
 
 test('una ficha del glosario enlaza a los mitos que hablan de ella', async ({ page }) => {

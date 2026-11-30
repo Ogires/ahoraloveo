@@ -47,11 +47,26 @@ const fuentes = exigirTodas(
   'acudir/comunitat-valenciana',
 );
 
+const fechaComun = (fechas: Date[]): Date | null => {
+  if (fechas.length === 0) return null;
+  const primera = fechaIso(fechas[0]);
+  return fechas.every((f) => fechaIso(f) === primera) ? fechas[0] : null;
+};
+const comprobadoCamino = fechaComun(datos.camino_publico.map((a) => a.comprobado));
+const comprobadoAsociaciones = fechaComun(organizacionesEntidades.map((o) => o.data.comprobado));
+const comprobadoMujeres = fechaComun([
+  datos.mujeres_ninas.comprobado,
+  ...organizacionesMujeres.map((o) => o.data.comprobado),
+]);
+const comprobadoAdultas = fechaComun(organizacionesAdultas.map((o) => o.data.comprobado));
+const comprobadoResto = fechaComun(organizacionesConfederaciones.map((o) => o.data.comprobado));
+
 const descripcion =
   'Dónde pedir información y apoyo en la Comunitat Valenciana si hay sospecha de autismo o diagnóstico reciente: camino público y asociaciones.';
 const enEstaPagina = [
   { id: 'camino-publico', texto: 'El camino público' },
   { id: 'asociaciones', texto: 'Asociaciones y fundaciones' },
+  ...organizacionesPorProvincia.map((g) => ({ id: g.provincia, texto: g.nombre })),
   { id: 'mujeres-ninas', texto: 'Mujeres y niñas' },
   { id: 'adultas', texto: 'Si sois personas adultas' },
   { id: 'resto-de-espana', texto: 'Para el resto de España' },
@@ -74,25 +89,37 @@ const enEstaPagina = [
 
     <section aria-labelledby="camino-publico">
       <h2 id="camino-publico">El camino público</h2>
+      {comprobadoCamino && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(comprobadoCamino)}>{formatearFecha(comprobadoCamino)}</time>.
+        </p>
+      )}
       {datos.camino_publico.map((apartado, i) => (
         <div class="apartado" id={`camino-${i + 1}`}>
           <h3>{apartado.titulo}</h3>
           {apartado.parrafos.map((p) => (
-            <p><TextoEnlazado trozos={enlazar(p)} marcarExternos /></p>
+            <p><TextoEnlazado trozos={enlazar(p)} /></p>
           ))}
-          <p class="comprobado">
-            Comprobado el <time datetime={fechaIso(apartado.comprobado)}>{formatearFecha(apartado.comprobado)}</time>.
-          </p>
+          {!comprobadoCamino && (
+            <p class="comprobado">
+              Comprobado el <time datetime={fechaIso(apartado.comprobado)}>{formatearFecha(apartado.comprobado)}</time>.
+            </p>
+          )}
         </div>
       ))}
     </section>
 
     <section aria-labelledby="asociaciones">
       <h2 id="asociaciones">Asociaciones y fundaciones</h2>
-      <p><TextoEnlazado trozos={enlazar(datos.aviso_entidades)} marcarExternos /></p>
+      {comprobadoAsociaciones && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(comprobadoAsociaciones)}>{formatearFecha(comprobadoAsociaciones)}</time>.
+        </p>
+      )}
+      <p><TextoEnlazado trozos={enlazar(datos.aviso_entidades)} /></p>
       {organizacionesPorProvincia.map((grupo) => (
         <div class="provincia">
-          <h3>{grupo.nombre}</h3>
+          <h3 id={grupo.provincia}>{grupo.nombre}</h3>
           <ul class="organizaciones">
             {grupo.lista.map((o) => (
               <li class="organizacion">
@@ -103,9 +130,11 @@ const enEstaPagina = [
                 </a>
                 {o.data.localidad && <p class="datos">{o.data.localidad}</p>}
                 <p>{o.data.que_ofrece}</p>
-                <p class="comprobado">
-                  Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
-                </p>
+                {!comprobadoAsociaciones && (
+                  <p class="comprobado">
+                    Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
+                  </p>
+                )}
               </li>
             ))}
           </ul>
@@ -115,10 +144,17 @@ const enEstaPagina = [
 
     <section aria-labelledby="mujeres-ninas">
       <h2 id="mujeres-ninas">Mujeres y niñas</h2>
-      <p><TextoEnlazado trozos={enlazar(datos.mujeres_ninas.texto)} marcarExternos /></p>
-      <p class="comprobado">
-        Comprobado el <time datetime={fechaIso(datos.mujeres_ninas.comprobado)}>{formatearFecha(datos.mujeres_ninas.comprobado)}</time>.
-      </p>
+      {comprobadoMujeres && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(comprobadoMujeres)}>{formatearFecha(comprobadoMujeres)}</time>.
+        </p>
+      )}
+      <p><TextoEnlazado trozos={enlazar(datos.mujeres_ninas.texto)} /></p>
+      {!comprobadoMujeres && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(datos.mujeres_ninas.comprobado)}>{formatearFecha(datos.mujeres_ninas.comprobado)}</time>.
+        </p>
+      )}
       <ul class="organizaciones">
         {organizacionesMujeres.map((o) => (
           <li class="organizacion">
@@ -128,9 +164,11 @@ const enEstaPagina = [
               <span class="visualmente-oculto"> (web externa)</span>
             </a>
             <p>{o.data.que_ofrece}</p>
-            <p class="comprobado">
-              Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
-            </p>
+            {!comprobadoMujeres && (
+              <p class="comprobado">
+                Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
+              </p>
+            )}
           </li>
         ))}
       </ul>
@@ -138,6 +176,11 @@ const enEstaPagina = [
 
     <section aria-labelledby="adultas">
       <h2 id="adultas">Si sois personas adultas</h2>
+      {comprobadoAdultas && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(comprobadoAdultas)}>{formatearFecha(comprobadoAdultas)}</time>.
+        </p>
+      )}
       <ul class="organizaciones">
         {organizacionesAdultas.map((o) => (
           <li class="organizacion">
@@ -150,9 +193,11 @@ const enEstaPagina = [
               <p class="datos">{o.data.localidad} ({PROVINCIAS[o.data.provincia]})</p>
             )}
             <p>{o.data.que_ofrece}</p>
-            <p class="comprobado">
-              Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
-            </p>
+            {!comprobadoAdultas && (
+              <p class="comprobado">
+                Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
+              </p>
+            )}
           </li>
         ))}
       </ul>
@@ -160,6 +205,11 @@ const enEstaPagina = [
 
     <section aria-labelledby="resto-de-espana">
       <h2 id="resto-de-espana">Para el resto de España</h2>
+      {comprobadoResto && (
+        <p class="comprobado">
+          Comprobado el <time datetime={fechaIso(comprobadoResto)}>{formatearFecha(comprobadoResto)}</time>.
+        </p>
+      )}
       <ul class="organizaciones">
         {organizacionesConfederaciones.map((o) => (
           <li class="organizacion">
@@ -169,9 +219,11 @@ const enEstaPagina = [
               <span class="visualmente-oculto"> (web externa)</span>
             </a>
             <p>{o.data.que_ofrece}</p>
-            <p class="comprobado">
-              Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
-            </p>
+            {!comprobadoResto && (
+              <p class="comprobado">
+                Comprobado el <time datetime={fechaIso(o.data.comprobado)}>{formatearFecha(o.data.comprobado)}</time>.
+              </p>
+            )}
           </li>
         ))}
       </ul>
@@ -188,7 +240,7 @@ const enEstaPagina = [
 
 <style>
   .acudir { display: flex; flex-direction: column; gap: 2.5rem; min-width: 0; padding-block: 1.5rem 0; }
-  .acudir section h2 { scroll-margin-top: 1rem; }
+  .acudir section h2, .acudir .provincia h3 { scroll-margin-top: 1rem; }
   header, section, .provincia { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
   .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
   .apartado {
@@ -198,7 +250,7 @@ const enEstaPagina = [
     border-left: 4px solid var(--acento);
     padding-left: 1rem;
   }
-  .apartado h3, .provincia h3 { font-size: 1.125rem; }
+  .apartado h3, .provincia h3 { font-size: 1.3125rem; }
   .organizaciones {
     list-style: none;
     padding: 0;
@@ -208,6 +260,7 @@ const enEstaPagina = [
     gap: 1rem;
   }
   .organizacion {
+    position: relative;
     background: var(--superficie);
     border: 1px solid var(--linea);
     border-radius: 20px;
@@ -218,5 +271,6 @@ const enEstaPagina = [
     overflow-wrap: break-word;
   }
   .organizacion a { font-size: 1.1875rem; font-weight: 500; align-self: flex-start; }
+  .organizacion a::after { content: ''; position: absolute; inset: 0; border-radius: 20px; }
   .datos, .comprobado { font-size: 0.9375rem; color: var(--tinta-suave); }
 </style>

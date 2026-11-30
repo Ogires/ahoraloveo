@@ -50,11 +50,11 @@ const apartados = [
     </header>
 
     <dl class="carta panel">
-      <div><dt>Tipo</dt><dd>{TIPOS_HERRAMIENTA[d.tipo]}</dd></div>
-      <div><dt>Edades</dt><dd>{d.edades}</dd></div>
-      <div class="ancha"><dt>Quién la pasa</dt><dd>{d.quien}</dd></div>
-      <div><dt>Formato</dt><dd>{formato}</dd></div>
-      <div><dt>Duración</dt><dd>{d.duracion}</dd></div>
+      <div><dt>Tipo</dt>{' '}<dd>{TIPOS_HERRAMIENTA[d.tipo]}</dd></div>
+      <div><dt>Edades</dt>{' '}<dd>{d.edades}</dd></div>
+      <div class="ancha"><dt>Quién la pasa</dt>{' '}<dd>{d.quien}</dd></div>
+      <div><dt>Formato</dt>{' '}<dd>{formato}</dd></div>
+      <div><dt>Duración</dt>{' '}<dd>{d.duracion}</dd></div>
     </dl>
 
     {apartados.map((a) => (

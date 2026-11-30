@@ -2,6 +2,9 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   background: var(--fondo);
   color: var(--tinta);
   font-family: 'Lexend Variable', 'Trebuchet MS', sans-serif;
@@ -18,9 +21,10 @@ p, li, dd { text-wrap: pretty; max-width: 38em; }
 a { color: var(--acento); text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
 a:hover { color: var(--tinta); }
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+main { flex: 1 0 auto; }
 main:focus { outline: none; }
 
-.contenedor { max-width: 70rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+.contenedor { width: 100%; max-width: 70rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
 .saltar {
   position: absolute; left: 1rem; top: 1rem; z-index: 10;
   padding: 0.75rem 1rem; border-radius: 12px;
@@ -166,6 +170,7 @@ main:focus { outline: none; }
   font-size: 0.9375rem; color: var(--tinta-suave);
 }
 .pie a { color: var(--tinta-suave); }
+.pie a[aria-current='page'] { font-weight: 600; color: var(--tinta); }
 
 /* Pagefind (Component UI): se tematiza con sus variables, que siguen al modo claro u oscuro. */
 :root {
@@ -174,12 +179,16 @@ main:focus { outline: none; }
   --pf-text-muted: var(--tinta-suave);
   --pf-background: var(--superficie);
   --pf-border: var(--linea);
+  --pf-border-focus: var(--acento);
   --pf-hover: var(--fondo);
   --pf-mark: var(--tinta); /* es el color del texto resaltado, no su fondo */
+  --pf-skeleton: var(--linea);
+  --pf-skeleton-shine: var(--linea);
   --pf-font: 'Lexend Variable', 'Trebuchet MS', sans-serif;
   --pf-outline-focus: var(--acento);
   --pf-outline-width: 3px;
   --pf-border-radius: 16px;
+  --pf-input-height: 3rem;
   --pf-input-font-size: 1.125rem;
   --pf-summary-font-size: 1rem;
   --pf-result-title-font-size: 1.125rem;
@@ -198,6 +207,29 @@ main:focus { outline: none; }
 /* Y algunos textos los fija entre 12 y 14 px, muy pequeños para leer en el móvil. */
 :is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) :is(.pf-input-clear, .pf-heading-chip, .pf-empty-text, .pf-error) {
   font-size: 0.9375rem;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) .pf-input {
+  padding-inline-end: 5.5rem;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) .pf-input-clear {
+  min-height: 44px;
+  padding-inline: 0.875rem;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) .pf-skeleton {
+  background: var(--linea);
+  animation: none;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) .pf-skeleton-image,
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) .pf-heading-link::before {
+  display: none;
+  content: none;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) :is(.pf-input:focus, .pf-input:focus-visible, .pf-result-card:has(.pf-result-link:focus-visible)) {
+  box-shadow: none;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) :is(.pf-input:focus-visible, .pf-result-card:has(.pf-result-link:focus-visible)) {
+  outline: 3px solid var(--acento);
+  outline-offset: 3px;
 }
 :is(*, #\#):is(*, #\#):is(*, #\#):is(*, #\#) :is(.pf-result-excerpt, .pf-heading-excerpt) mark {
   background: var(--resaltado);

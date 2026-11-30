@@ -37,12 +37,15 @@ const texto = {
 
 <Base titulo={`«${d.mito}»`} descripcion={d.dato}>
   <article class="ficha" data-pagefind-body>
-    <p data-pagefind-ignore><a href="/mitos/">Mitos sobre el autismo</a></p>
+    <p class="volver" data-pagefind-ignore><a href="/mitos/"><span aria-hidden="true">←</span> Volver a mitos</a></p>
     <header>
       <p class="se-suele-oir">Se suele oír</p>
       <h1>«{d.mito}»</h1>
       {d.variantes.length > 0 && (
-        <ul class="variantes">{d.variantes.map((v) => <li>«{v}»</li>)}</ul>
+        <div class="variantes-bloque">
+          <p class="variantes-titulo" id="variantes-titulo">También se oye:</p>
+          <ul class="variantes" aria-labelledby="variantes-titulo">{d.variantes.map((v) => <li>«{v}»</li>)}</ul>
+        </div>
       )}
       <p class="dato">{d.dato}</p>
     </header>
@@ -78,7 +81,9 @@ const texto = {
 </Base>
 
 <style>
-  .se-suele-oir { font-size: 0.9375rem; font-weight: 500; color: var(--tinta-suave); }
+  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
+  .se-suele-oir, .variantes-titulo { font-size: 0.9375rem; font-weight: 500; color: var(--tinta-suave); }
+  .variantes-bloque { display: flex; flex-direction: column; gap: 0.25rem; }
   .variantes { list-style: none; padding: 0; margin: 0; color: var(--tinta-suave); display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
   .dato { font-size: 1.3125rem; font-weight: 500; background: var(--resaltado); border-radius: 14px; padding: 0.75rem 1rem; }
 </style>

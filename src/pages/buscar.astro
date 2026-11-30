@@ -12,6 +12,7 @@ const ejemplos = ['crisis', 'camuflaje', 'comorbilidad', 'ADOS-2', 'cribado', 'c
   </Fragment>
   <div class="buscar">
     <h1>Buscar</h1>
+    <p class="entradilla">Podéis buscar en el glosario, el diagnóstico, los mitos, los programas y A quién acudir.</p>
     <noscript>
       <p>La búsqueda necesita JavaScript. Mientras, tenéis <a href="/glosario/">todos los términos en el glosario</a>.</p>
     </noscript>
@@ -26,14 +27,16 @@ const ejemplos = ['crisis', 'camuflaje', 'comorbilidad', 'ADOS-2', 'cribado', 'c
     <pagefind-input></pagefind-input>
     <pagefind-summary></pagefind-summary>
     <pagefind-results></pagefind-results>
+    <p class="respaldo" data-respaldo hidden>¿No encontráis lo que buscáis? Tenéis todos los términos en <a href="/glosario/">el glosario</a>.</p>
   </div>
 </Base>
 
 <style>
   .buscar { display: flex; flex-direction: column; gap: 1.5rem; max-width: 44rem; padding-block: 1.5rem 0; }
   .buscar [hidden] { display: none; }
+  .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
   .ejemplos { display: flex; flex-direction: column; gap: 0.5rem; }
-  .ejemplos p { font-size: 0.9375rem; color: var(--tinta-suave); }
+  .ejemplos p, .respaldo { font-size: 0.9375rem; color: var(--tinta-suave); }
   .ejemplos ul { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0; }
   .ejemplo {
     min-height: 44px; padding: 0.4rem 1rem; border-radius: 999px;

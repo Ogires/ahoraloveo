@@ -386,6 +386,7 @@ const esquemaMito = crearEsquemaMito({ fuentes: z.string(), glosario: z.string()
 
 const mito = {
   mito: 'Las vacunas causan autismo',
+  tema: 'causas',
   dato: 'Los estudios más grandes, con cientos de miles de niñas y niños, no encuentran ninguna relación.',
   por_que: 'Explicación.',
   que_hacer: 'Qué podéis hacer.',
@@ -427,6 +428,11 @@ describe('esquema de los mitos', () => {
     expect(esquemaMito.safeParse({ ...mito, orden: 1.5 }).success).toBe(false);
     const { revisado: _, ...sinFecha } = mito;
     expect(esquemaMito.safeParse(sinFecha).success).toBe(false);
+  });
+
+  it('exige un tema válido', () => {
+    expect(esquemaMito.safeParse({ ...mito, tema: 'ninas' }).success).toBe(true);
+    expect(esquemaMito.safeParse({ ...mito, tema: 'otro' }).success).toBe(false);
   });
 });
 

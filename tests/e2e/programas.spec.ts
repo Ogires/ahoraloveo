@@ -8,12 +8,19 @@ test('el menú lleva a los programas', async ({ page }) => {
   await expect(menu.getByRole('link', { name: 'Programas', exact: true })).toHaveAttribute('aria-current', 'page');
 });
 
-test('la página de un programa muestra su carta de datos y sus apartados', async ({ page }) => {
+test('la página de un programa muestra su carta, insignia de peso, índice y retorno', async ({ page }) => {
   await page.goto('/programas/unstuck-and-on-target/');
+  const volver = page.locator('.volver a');
+  await expect(volver).toHaveText('← Volver a Programas estudiados');
+  await expect(volver).toHaveAttribute('href', '/programas/');
+  expect((await volver.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
   await expect(page.getByRole('heading', { level: 1 })).not.toBeEmpty();
   for (const dato of ['Para qué', 'Edades', 'Quién lo aplica', 'Formato', 'Duración', 'En España', 'Qué se sabe']) {
     await expect(page.locator('.carta dt', { hasText: dato })).toHaveCount(1);
   }
+  await expect(page.locator('.carta .peso[data-peso]')).toBeVisible();
+  await expect(page.getByRole('navigation', { name: 'En esta página' }).getByRole('link')).toHaveCount(7);
   for (const apartado of ['Qué es', 'Cómo es', 'Qué encontraron los estudios', 'En niñas', 'Limitaciones', 'Qué preguntar en consulta']) {
     await expect(page.getByRole('heading', { name: apartado, exact: true })).toBeVisible();
   }
@@ -21,8 +28,18 @@ test('la página de un programa muestra su carta de datos y sus apartados', asyn
   await expect(page.locator('.carta a[href="/glosario/funciones-ejecutivas/"]')).toBeVisible();
 });
 
-test('la portada de los programas enlaza a cada uno, y cada enlace funciona', async ({ page, request }) => {
+test('la portada de los programas tiene índice, insignias de peso, h3 mayor que el enlace y enlaces válidos', async ({ page, request }) => {
   await page.goto('/programas/');
+  const indice = page.getByRole('navigation', { name: 'En esta página' });
+  await expect(indice.getByRole('link')).toHaveCount(5);
+  await expect(page.locator('.programa .peso[data-peso]').first()).toBeVisible();
+
+  const tamanos = await page.evaluate(() => ({
+    tramo: parseFloat(getComputedStyle(document.querySelector('.tramo')!).fontSize),
+    enlace: parseFloat(getComputedStyle(document.querySelector('.programa a')!).fontSize),
+  }));
+  expect(tamanos.tramo).toBeGreaterThan(tamanos.enlace);
+
   const enlaces = await page
     .locator('main a[href^="/programas/"]')
     .evaluateAll((as) => as.map((a) => a.getAttribute('href')!));

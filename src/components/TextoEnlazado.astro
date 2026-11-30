@@ -5,7 +5,7 @@ interface Props {
   trozos: Trozo[];
   marcarExternos?: boolean;
 }
-const { trozos, marcarExternos = false } = Astro.props;
+const { trozos, marcarExternos = true } = Astro.props;
 const esExterno = (href: string) => marcarExternos && /^https?:\/\//.test(href);
 ---
 

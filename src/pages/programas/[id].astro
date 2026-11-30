@@ -1,5 +1,7 @@
 ---
 import { getCollection, getEntries } from 'astro:content';
+import IndicePagina from '../../components/IndicePagina.astro';
+import InsigniaPeso from '../../components/InsigniaPeso.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
 import NombreTermino from '../../components/NombreTermino.astro';
 import PieRevision from '../../components/PieRevision.astro';
@@ -7,7 +9,6 @@ import TextoEnlazado from '../../components/TextoEnlazado.astro';
 import Base from '../../layouts/Base.astro';
 import { enlazarEntidades } from '../../lib/enlazar';
 import { cargarEntidades } from '../../lib/entidades';
-import { PESOS } from '../../lib/esquemas';
 import { exigirTodas } from '../../lib/referencias';
 
 export async function getStaticPaths() {
@@ -29,12 +30,19 @@ const apartados = [
   { id: 'como-es', titulo: 'Cómo es', texto: d.como_es },
   { id: 'que-encontraron', titulo: 'Qué encontraron los estudios', texto: d.que_encontraron },
 ];
+const enEstaPagina = [
+  ...apartados.map((a) => ({ id: a.id, texto: a.titulo })),
+  { id: 'en-ninas', texto: 'En niñas' },
+  { id: 'limitaciones', texto: 'Limitaciones' },
+  { id: 'que-preguntar', texto: 'Qué preguntar en consulta' },
+  { id: 'fuentes', texto: 'Fuentes' },
+];
 ---
 
 <Base titulo={d.nombre} descripcion={d.para_que}>
   <article class="ficha" data-pagefind-body>
     {/* La navegación no se indexa, como en el glosario. */}
-    <p data-pagefind-ignore><a href="/programas/">Programas estudiados</a></p>
+    <p class="volver" data-pagefind-ignore><a href="/programas/"><span aria-hidden="true">←</span> Volver a Programas estudiados</a></p>
     <header>
       <h1>{d.nombre}</h1>
       {d.en_ingles && <p class="nombre-original">En inglés: <span lang="en">{d.en_ingles}</span></p>}
@@ -42,7 +50,7 @@ const apartados = [
 
     <dl class="carta panel">
       <div class="ancha">
-        <dt>Para qué</dt>
+        <dt>Para qué</dt>{' '}
         <dd>
           {d.para_que}{' '}
           <span class="fichas">
@@ -52,13 +60,16 @@ const apartados = [
           </span>
         </dd>
       </div>
-      <div><dt>Edades</dt><dd>{d.edades}</dd></div>
-      <div><dt>Quién lo aplica</dt><dd>{d.quien}</dd></div>
-      <div><dt>Formato</dt><dd>{d.formato}</dd></div>
-      <div><dt>Duración</dt><dd>{d.duracion}</dd></div>
-      <div><dt>En España</dt><dd>{d.en_espana}</dd></div>
-      <div><dt>Qué se sabe</dt><dd>{PESOS[d.peso]}.</dd></div>
+      {/* Lo que se sabe va justo después de «Para qué»: es lo primero que una familia necesita saber. */}
+      <div class="ancha"><dt>Qué se sabe</dt>{' '}<dd><InsigniaPeso peso={d.peso} /></dd></div>
+      <div><dt>Edades</dt>{' '}<dd>{d.edades}</dd></div>
+      <div><dt>Duración</dt>{' '}<dd>{d.duracion}</dd></div>
+      <div class="ancha"><dt>Quién lo aplica</dt>{' '}<dd>{d.quien}</dd></div>
+      <div><dt>Formato</dt>{' '}<dd>{d.formato}</dd></div>
+      <div><dt>En España</dt>{' '}<dd>{d.en_espana}</dd></div>
     </dl>
+
+    <IndicePagina enlaces={enEstaPagina} />
 
     {apartados.map((a) => (
       <section aria-labelledby={a.id}>
@@ -92,7 +103,8 @@ const apartados = [
 </Base>
 
 <style>
-  .nombre-original { font-size: 1.3125rem; }
+  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
+  .nombre-original { font-size: 1.3125rem; color: var(--tinta-suave); }
   /* Columnas más anchas que en las herramientas: aquí los datos son frases. */
   .carta { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; margin: 0; }
   .carta .ancha { grid-column: 1 / -1; }

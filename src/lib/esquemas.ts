@@ -304,6 +304,14 @@ const sinComillas = () =>
 
 // Un mito sobre el autismo (guía en .claude/skills/lenguaje-claro/references/mitos.md).
 // Primero el mito y justo debajo el dato, que también es la descripción de la página.
+export const TEMAS_MITO = {
+  ninas: 'Sobre las niñas',
+  causas: 'Sobre las causas',
+  'hacen-sienten': 'Sobre lo que hacen y sienten',
+  'diagnostico-futuro': 'Sobre el diagnóstico y el futuro',
+} as const;
+export type TemaMito = keyof typeof TEMAS_MITO;
+
 export const crearEsquemaMito = <F extends z.ZodType, G extends z.ZodType>(referencias: {
   fuentes: F;
   glosario: G;
@@ -311,6 +319,7 @@ export const crearEsquemaMito = <F extends z.ZodType, G extends z.ZodType>(refer
   z.object({
     mito: sinComillas(),
     variantes: z.array(sinComillas()).max(3, 'Un mito tiene tres variantes como mucho').default([]),
+    tema: z.enum(ids(TEMAS_MITO)),
     dato: texto().refine((t) => contarPalabras(t) <= 25, 'El dato es una frase de 25 palabras como mucho'),
     por_que: texto(),
     de_donde_viene: texto().optional(),

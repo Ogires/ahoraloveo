@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { getCollection, getEntries } from 'astro:content';
 import EscenaElegir from '../../components/EscenaElegir.astro';
 import IndicePagina from '../../components/IndicePagina.astro';
+import InsigniaPeso from '../../components/InsigniaPeso.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
 import NombreTermino from '../../components/NombreTermino.astro';
 import PieRevision from '../../components/PieRevision.astro';
@@ -12,7 +13,6 @@ import { SITIO } from '../../config';
 import { comprobarEscenarios, escenariosDe } from '../../lib/elegir';
 import { enlazarEntidades } from '../../lib/enlazar';
 import { cargarEntidades } from '../../lib/entidades';
-import { PESOS } from '../../lib/esquemas';
 import { mitosDe } from '../../lib/mitos';
 import { programasDe } from '../../lib/programas';
 import { exigirTodas } from '../../lib/referencias';
@@ -167,7 +167,7 @@ const enEstaPagina = [
               {g.programas.map((p) => (
                 <li>
                   <a href={`/programas/${p.id}/`}>{p.data.nombre}</a> ({p.data.edades.charAt(0).toLowerCase() + p.data.edades.slice(1).replace(/\.$/, '')}): {p.data.para_que.charAt(0).toLowerCase() + p.data.para_que.slice(1)}
-                  <span class="peso" data-peso={p.data.peso}>{PESOS[p.data.peso]}</span>
+                  <InsigniaPeso peso={p.data.peso} />
                 </li>
               ))}
             </ul>
@@ -220,16 +220,6 @@ const enEstaPagina = [
     border-left: 4px solid var(--familia, var(--acento)); background: var(--fondo); border-radius: 0 14px 14px 0;
   }
   .programas { display: flex; flex-direction: column; gap: 0.875rem; padding-left: 1.5rem; }
-  .peso {
-    display: block; width: fit-content; margin-top: 0.375rem; padding: 0.15rem 0.7rem;
-    border-radius: 999px; border: 1.5px solid var(--linea);
-    background: var(--superficie); color: var(--tinta);
-    font-size: 0.9375rem; font-weight: 500;
-  }
-  .peso[data-peso='revisiones'] { border-color: var(--acento); }
-  .peso[data-peso='sin-beneficio'], .peso[data-peso='sin-estudios'] {
-    background: transparent; color: var(--tinta-suave); border-style: dashed;
-  }
   .aviso-programas { color: var(--tinta-suave); }
   .tramo { font-size: 1.125rem; }
   .ilustracion { width: 100%; height: auto; border-radius: 14px; background: #F4F3F9; }
