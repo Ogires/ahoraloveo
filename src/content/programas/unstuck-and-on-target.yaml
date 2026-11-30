@@ -1,11 +1,12 @@
 nombre: Unstuck and On Target
 para_que: Un programa para el colegio que enseña a ser más flexible, a ponerse metas y a hacer un plan.
-edades: De 7 a 12 años
-edad_desde: 7
+edades: De 6 a 12 años
+edad_desde: 6
 edad_hasta: 12
 quien: >
   Personal del colegio, después de una formación corta: orientación, trabajo social, educación especial o
-  profesorado. Las familias y el profesorado de la clase también reciben una formación breve.
+  profesorado. Las familias y el profesorado de la clase también reciben una formación breve. En un
+  estudio, lo aplicaron terapeutas de salud mental infantil en sus sesiones, después de un taller de seis horas.
 formato: En grupos pequeños, de 3 a 6 alumnas y alumnos, en el colegio. En casa y en clase se usan las mismas frases.
 duracion: >
   Casi un curso escolar: 28 sesiones de 30 a 40 minutos en el primer ensayo, y de 17 a 21 sesiones de 40 minutos
@@ -34,14 +35,19 @@ que_encontraron: >
   mejor las normas, cambiaban de actividad con más facilidad y se atascaban menos. En un ensayo de 2026,
   con 148 niñas y niños autistas o con TDAH, mejoró lo mismo que otro programa para el colegio. Y con la
   formación para familias, ellas notaron más flexibilidad y control de las emociones, pero no más
-  organización.
+  organización. Un estudio piloto de 2025 lo llevó a centros públicos de salud mental infantil, con 32
+  niñas y niños de 6 a 12 años. Se sorteó si su terapeuta aprendía Unstuck o seguía con la atención
+  habitual. Con Unstuck mejoraron más en una prueba de planificación que les hacía el equipo de
+  investigación. En los problemas de salud mental que contaban las familias, los dos grupos mejoraron
+  de forma parecida.
 en_ninas: >
-  Sin datos sobre niñas. En el primer ensayo, casi 9 de cada 10 participantes eran niños, y en el de
-  2026 las autoras señalan que había muy pocas niñas autistas. Ningún estudio miró los resultados de
-  las niñas por separado, y las propias autoras dicen que hace falta hacerlo.
+  Pocas niñas. En el primer ensayo, casi 9 de cada 10 participantes eran niños, y en el de 2026 las
+  autoras señalan que había muy pocas niñas autistas. En el piloto de 2025 había 10 niñas de 32.
+  Ningún estudio miró los resultados de las niñas por separado, y las propias autoras dicen que hace
+  falta hacerlo.
 limitaciones: >
-  Las autoras que lo estudian son las que lo crearon, y cobran por el manual. En el primer ensayo, las
-  familias y el profesorado sabían qué programa recibía cada niña o niño. En el de las familias, solo
+  Las autoras que lo estudian son las que lo crearon, y cobran por el manual. El estudio en salud mental
+  era un piloto, con pocos participantes. En el primer ensayo, las familias y el profesorado sabían qué programa recibía cada niña o niño. En el de las familias, solo
   ellas contaban los cambios, y no había un grupo sin formación. En los ensayos que hemos leído no se
   siguió a los participantes después de terminar, así que no se sabe si la mejora dura. Una revisión de 2021 recuerda
   que hay pocas pruebas de que estos programas se noten fuera de lo que se entrena y a largo plazo.
@@ -50,5 +56,5 @@ que_preguntar:
   - ¿Podemos usar en casa las mismas frases que en clase cuando se atasca?
   - ¿Cómo vamos a saber si le ayuda, en clase y en casa?
 relacionados: [funciones-ejecutivas, rigidez-y-rutinas]
-fuentes: [kenworthy-2014, kenworthy-2023, anthony-2026, pasqualotto-2021]
-revisado: 2026-11-20
+fuentes: [kenworthy-2014, kenworthy-2023, anthony-2026, dickson-2025, pasqualotto-2021]
+revisado: 2026-11-30

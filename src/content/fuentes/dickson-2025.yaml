@@ -1,0 +1,16 @@
+titulo: 'Randomized Feasibility Pilot of an Executive Functioning Intervention Adapted for Children''s Mental Health Settings'
+autoria: K. S. Dickson, M. Galligan, T. Holt y otros
+anio: 2025
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12608063/
+doi: 10.1007/s10803-024-06365-8
+comprobado: 2026-11-30
+temas: [funciones-ejecutivas, rigidez-y-rutinas, programas]
+estudio:
+  diseno: Piloto aleatorizado de viabilidad de Unstuck and On Target adaptado a la salud mental comunitaria, con terapeutas entrenados frente a atención habitual
+  muestra: 32 # clientas y clientes autistas, con 26 terapeutas aleatorizados
+  edades: De 6 a 12 años
+  porcentaje_ninas: 31 # 10 niñas de 32 (8 de 20 con Unstuck y 2 de 12 con atención habitual), tabla 1 del xml (dato derivado)
+  resultados_por_sexo: false

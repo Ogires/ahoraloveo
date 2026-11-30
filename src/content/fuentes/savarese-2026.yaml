@@ -1,0 +1,16 @@
+titulo: 'Selective change in personal autonomy associated with motor sensory room training in children with autism: an exploratory controlled pre-post study'
+autoria: G. Savarese, L. Carpinelli, R. Mandia y otros
+anio: 2026
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13724440/
+doi: 10.3389/fpsyg.2026.1933418
+comprobado: 2026-11-30
+temas: [sensorial, programas]
+estudio:
+  diseno: Estudio exploratorio con grupo de comparación no aleatorio (sala motora y sensorial más tratamiento habitual, 12 semanas y 24 sesiones, frente a tratamiento habitual), en Salerno
+  muestra: 54 # 44 con la sala y 10 de comparación
+  edades: De 2 a 10 años (media 6,6; rango de 2,12 a 10,77 en el grupo de la sala)
+  porcentaje_ninas: 14 # 6 de 44 en el grupo de la sala (13,6 %); el texto no da el sexo del grupo de comparación
+  resultados_por_sexo: false

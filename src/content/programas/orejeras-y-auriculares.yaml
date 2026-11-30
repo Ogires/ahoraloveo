@@ -11,7 +11,10 @@ formato: >
   Orejeras que tapan toda la oreja, auriculares que cancelan el ruido o auriculares que van dentro del
   oído. Se usan cuando y donde hace falta.
 duracion: En los estudios, de una a dos semanas con cada tipo.
-en_espana: Sin datos sobre su uso en España. Los estudios son de Japón, Estados Unidos y Australia.
+en_espana: >
+  Sin datos sobre cuánto se usan en España. La guía de AETAPI sobre la diversidad sensorial pone los
+  cascos que cancelan el ruido como ejemplo de cambio en el entorno, igual que ajustar la luz. Los
+  estudios son de Japón, Estados Unidos y Australia.
 peso: pequenos
 que_es: >
   Las orejeras y los auriculares contra el ruido bajan el sonido que llega a los oídos. No cambian cómo
@@ -46,5 +49,5 @@ que_preguntar:
   - ¿Puede llevarlos en el cole, también en el comedor y en el patio?
   - ¿Cuánto tiempo conviene llevarlos cada día?
 relacionados: [hiper-e-hiposensibilidad]
-fuentes: [ikuta-2016, zanin-2024, pfeiffer-2019b, pfeiffer-2019a, herrebroden-2026, nas-sensory-processing, paula-ansiedad-2015]
-revisado: 2026-11-26
+fuentes: [ikuta-2016, zanin-2024, pfeiffer-2019b, pfeiffer-2019a, herrebroden-2026, nas-sensory-processing, paula-ansiedad-2015, aetapi-diversidad-sensorial]
+revisado: 2026-11-30

@@ -1,0 +1,16 @@
+titulo: 'Patterns of sensory modulation by age and sex in young people on the autism spectrum'
+autoria: A. E. Lane, K. Simpson, A. Masi y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/35666018/
+doi: 10.1002/aur.2762
+comprobado: 2026-11-30
+temas: [sensorial, genero]
+estudio:
+  diseno: Estudio transversal del Short Sensory Profile-2 que contestan las familias, por edad y sexo, con subtipos de modulación sensorial
+  muestra: 919 # Solo el resumen
+  edades: De 3 a 14 años y 11 meses
+  porcentaje_ninas: null # el resumen no da el número de niñas
+  resultados_por_sexo: true

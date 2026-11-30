@@ -7,7 +7,9 @@ edad_hasta: 9
 quien: Las prepara una terapeuta ocupacional, y las ponen en práctica la familia y el colegio.
 formato: Un plan con actividades sensoriales y de movimiento, en casa y en el cole.
 duracion: Sin una duración fija. Las actividades se repiten cada día.
-en_espana: Sin datos sobre su uso en España.
+en_espana: >
+  Sin datos sobre su uso en España. La guía de AETAPI sobre la diversidad sensorial recoge que una
+  revisión de 2021 no las cuenta entre las prácticas basadas en pruebas.
 peso: sin-estudios
 que_es: >
   Una dieta sensorial no tiene nada que ver con la comida. Según la NAS, es un plan de actividades
@@ -44,5 +46,5 @@ que_preguntar:
   - ¿Le han valorado antes el perfil sensorial?
   - ¿Cómo sabremos si le ayudan?
 relacionados: [hiper-e-hiposensibilidad]
-fuentes: [nas-sensory-processing, hazen-2014, gibbs-2011, case-smith-2015, aap-2012, matin-sadr-2017, bagatell-2010, brennan-2021, paula-ansiedad-2015]
-revisado: 2026-11-26
+fuentes: [nas-sensory-processing, hazen-2014, gibbs-2011, case-smith-2015, aap-2012, matin-sadr-2017, bagatell-2010, brennan-2021, paula-ansiedad-2015, aetapi-diversidad-sensorial]
+revisado: 2026-11-30
