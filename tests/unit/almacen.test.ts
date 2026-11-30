@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { guardar, leer, quitar } from '../../src/lib/almacen';
+import { guardar, leer, quitar, sePuedeGuardar } from '../../src/lib/almacen';
 
 function almacenFalso() {
   const datos = new Map<string, string>();
@@ -43,5 +43,13 @@ describe('almacén', () => {
     expect(leer('escenas-marcadas', almacen)).toBeNull();
     expect(quitar('escenas-marcadas', bloqueado)).toBe(false);
     expect(quitar('escenas-marcadas', null)).toBe(false);
+  });
+
+  it('comprueba si se puede guardar sin dejar rastro y devuelve false si el almacén falla', () => {
+    const almacen = almacenFalso();
+    expect(sePuedeGuardar(almacen)).toBe(true);
+    expect(leer('__almacen__', almacen)).toBeNull();
+    expect(sePuedeGuardar(bloqueado)).toBe(false);
+    expect(sePuedeGuardar(null)).toBe(false);
   });
 });

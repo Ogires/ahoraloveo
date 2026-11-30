@@ -18,7 +18,7 @@ const tarjetas = ordenarTarjetas(glosario, await getCollection('escenarios'));
 // Los términos de las escenas, sin repetir y en el orden en que salen: es el orden de «Lo que habéis reconocido».
 const terminos = [...new Map(tarjetas.flatMap((t) => (t.tipo === 'escena' ? [[t.termino.id, t.termino] as const] : []))).values()];
 const nombreFamilia = (id: string) => FAMILIAS.find((f) => f.id === id)!.nombre;
-// Una escena de elegir lleva el color de su primer término.
+// Los términos de una escena de elegir, para enlazar a sus fichas.
 const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
 ---
 
@@ -36,9 +36,11 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
         <a class="ver-reconocido" href="#reconocido">Ver lo que habéis reconocido</a>
       </div>
       <ol class="tarjetas">
+        {/* Las escenas de elegir no llevan color de familia: no dan pistas ni ponen color sin su nombre. */}
         {tarjetas.map((tarjeta, i) => tarjeta.tipo === 'elegir' ? (
-          <li class={`tarjeta f-${terminosDe(tarjeta.escenario.data.terminos)[0].data.familia}`} id={`escena-${tarjeta.id}`} data-tarjeta data-id={tarjeta.id}>
+          <li class="tarjeta" id={`escena-${tarjeta.id}`} data-tarjeta data-id={tarjeta.id}>
             <EscenaElegir escenario={tarjeta.escenario} nivel={2} />
+            <p class="nota" data-nota-elegir hidden>Esta escena es para pensar, así que no se marca.</p>
             {terminosDe(tarjeta.escenario.data.terminos).map((termino) => (
               <p>
                 <a href={`/glosario/${termino.id}/`}>Leer la ficha de <span lang={tituloEnIngles(termino.data) ? 'en' : undefined}>{termino.data.termino}</span></a>
@@ -93,15 +95,18 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
           <li data-termino={t.id} hidden><a href={`/glosario/${t.id}/`}><NombreTermino datos={t.data} /></a></li>
         ))}
       </ul>
-      <p class="nota">Lo que marcáis se guarda solo en este navegador y no sale de aquí. Si compartís el móvil o el ordenador, borradlo al terminar.</p>
+      <p class="nota" data-nota>Lo que marcáis se guarda solo en este navegador y no sale de aquí. Si compartís el móvil o el ordenador, borradlo al terminar.</p>
       <button type="button" class="borrar" data-borrar hidden>Borrar lo marcado</button>
     </section>
   </div>
 </Base>
 
 <script>
-  import { guardar, leer, quitar } from '../lib/almacen';
+  import { guardar, leer, quitar, sePuedeGuardar } from '../lib/almacen';
   import { CLAVE_MARCADAS, leerMarcadas, terminosMarcados, textoProgreso } from '../lib/tarjetas';
+
+  const NOTA_SIN_ALMACEN =
+    'Este navegador no deja guardar lo que marcáis: lo veréis mientras tengáis la página abierta, pero se perderá al cerrarla.';
 
   const visor = document.querySelector<HTMLElement>('[data-visor]');
   const reconocido = document.querySelector<HTMLElement>('[data-reconocido]');
@@ -109,7 +114,9 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
   if (visor && reconocido) {
     const tarjetas = [...visor.querySelectorAll<HTMLElement>('[data-tarjeta]')];
     const ids = tarjetas.map((t) => t.dataset.id!);
-    const terminoDe = new Map(tarjetas.map((t) => [t.dataset.id!, t.dataset.termino!]));
+    const terminoDe = new Map(
+      tarjetas.flatMap((t) => (t.dataset.termino ? [[t.dataset.id!, t.dataset.termino] as const] : [])),
+    );
     const barraProgreso = visor.querySelector<HTMLElement>('[data-barra-progreso]')!;
     const progreso = visor.querySelector<HTMLElement>('[data-progreso]')!;
     const controles = visor.querySelector<HTMLElement>('[data-controles]')!;
@@ -117,6 +124,7 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
     const siguiente = visor.querySelector<HTMLButtonElement>('[data-siguiente]')!;
     const enLista = [...reconocido.querySelectorAll<HTMLElement>('li[data-termino]')];
     const vacio = reconocido.querySelector<HTMLElement>('[data-vacio]')!;
+    const notaAlmacen = reconocido.querySelector<HTMLElement>('[data-nota]')!;
     const borrar = reconocido.querySelector<HTMLButtonElement>('[data-borrar]')!;
     const tituloReconocido = reconocido.querySelector<HTMLElement>('h2')!;
 
@@ -128,11 +136,27 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
     const desdeEnlace = escenaDelEnlace();
     let actual = Math.max(desdeEnlace, 0);
 
+    const avisarSinAlmacen = () => {
+      notaAlmacen.textContent = NOTA_SIN_ALMACEN;
+    };
+
+    const precargar = (indice: number) => {
+      const img = tarjetas[indice]?.querySelector<HTMLImageElement>('img.ilustracion');
+      if (!img || img.complete || img.dataset.precargada) return;
+      img.dataset.precargada = '1';
+      img.loading = 'eager';
+      const copia = new Image();
+      if (img.sizes) copia.sizes = img.sizes;
+      if (img.srcset) copia.srcset = img.srcset;
+      copia.src = img.src;
+    };
+
     const pintar = () => {
       tarjetas.forEach((t, i) => {
         t.hidden = i !== actual;
         t.querySelector('[data-marcar]')?.setAttribute('aria-pressed', String(marcadas.has(ids[i])));
       });
+      precargar(actual + 1);
       anterior.disabled = actual === 0;
       siguiente.disabled = actual === tarjetas.length - 1;
       progreso.textContent = textoProgreso(actual + 1, tarjetas.length, marcadas.size);
@@ -143,8 +167,11 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
     };
 
     const guardarMarcadas = () => {
-      if (marcadas.size === 0) quitar(CLAVE_MARCADAS);
-      else guardar(CLAVE_MARCADAS, JSON.stringify(ids.filter((id) => marcadas.has(id))));
+      const ok =
+        marcadas.size === 0
+          ? quitar(CLAVE_MARCADAS)
+          : guardar(CLAVE_MARCADAS, JSON.stringify(ids.filter((id) => marcadas.has(id))));
+      if (!ok) avisarSinAlmacen();
     };
 
     // Al cambiar de tarjeta, el foco pasa a su título, para seguir leyendo desde ahí, y la página sube
@@ -189,9 +216,11 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
       tituloReconocido.focus();
     });
 
+    visor.querySelectorAll<HTMLElement>('[data-nota-elegir]').forEach((n) => (n.hidden = false));
     barraProgreso.hidden = false;
     controles.hidden = false;
     reconocido.hidden = false;
+    if (!sePuedeGuardar()) avisarSinAlmacen();
     pintar();
     // El navegador baja hasta la tarjeta del enlace; se sube un poco para que se vea también el progreso.
     if (desdeEnlace >= 0) requestAnimationFrame(() => visor.scrollIntoView());
@@ -203,7 +232,7 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
   .escenas-pagina [hidden] { display: none; }
   .intro { display: flex; flex-direction: column; gap: 1rem; }
   .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
-  .aviso { background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; }
+  .aviso { max-width: none; background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; }
 
   .visor { display: flex; flex-direction: column; gap: 1rem; scroll-margin-top: 1rem; }
   .barra-progreso { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; }
@@ -216,7 +245,7 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
     display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem;
   }
   .ilustracion { width: 100%; height: auto; border-radius: 20px; background: #F4F3F9; }
-  .edad-lugar { font-size: 1rem; font-weight: 500; color: var(--tinta-suave); letter-spacing: 0; }
+  .edad-lugar { font-size: 0.9375rem; font-weight: 500; color: var(--tinta-suave); letter-spacing: 0; }
   .texto-escena { font-size: 1.3125rem; }
 
   .detras { align-self: stretch; }

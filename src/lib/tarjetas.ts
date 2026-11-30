@@ -8,10 +8,11 @@ export const PREFIJO_ELEGIR = 'elegir-';
 
 // Orden fijo, elegido a mano (diseño, sección 5): alterna familias, empieza por situaciones frecuentes
 // y poco duras y deja las más duras (el comedor, el burnout) para más adelante, sin acabar con ellas.
+// La primera es de una niña: la web va de niñas (decisión de Sergio, 2026-11-30).
 // De vez en cuando, una escena de elegir; la familia que cuenta es la de su primer término.
 // Al añadir una escena a una ficha, o una escena de elegir, hay que ponerla aquí: si falta, la compilación para.
 export const ORDEN_ESCENAS = [
-  'estereotipias-2', // sensorial · 2 años · en el parque
+  'estereotipias-3', // sensorial · 6 años · en la terraza de un bar
   'intereses-especiales-2', // pensamiento · 8 años · a la salida del cole
   'ecolalia-1', // social · 4 años · en la consulta de pediatría
   'alexitimia-1', // emociones · 11 años · en el coche
@@ -37,7 +38,7 @@ export const ORDEN_ESCENAS = [
   'meltdown-2', // emociones · 9 años · en el comedor del cole
   'atencion-conjunta-2', // social · 4 años · en la playa
   'coherencia-central-3', // pensamiento · 3 años · en la escuela infantil
-  'estereotipias-3', // sensorial · 6 años · en la terraza de un bar
+  'estereotipias-2', // sensorial · 2 años · en el parque
   'elegir-le-da-igual-o-no-sabe-que-siente-1', // emociones · 9 años · en la cocina
   'funciones-ejecutivas-2', // pensamiento · 9 años · en su cuarto
   'ecolalia-2', // social · 6 años · en el baño de casa

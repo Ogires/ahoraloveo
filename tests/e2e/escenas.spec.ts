@@ -10,6 +10,7 @@ test('se ve una escena cada vez, con el progreso, y el foco pasa al título de l
   await expect(page.locator('[data-tarjeta]:visible')).toHaveCount(1);
   await expect(progreso(page)).toHaveText(`Escena 1 de ${TOTAL} · Habéis marcado 0`);
   await expect(page.getByRole('button', { name: 'Anterior' })).toBeDisabled();
+  await expect(page.locator(`#escena-${ORDEN_ESCENAS[1]} img.ilustracion`)).toHaveAttribute('loading', 'eager');
 
   await page.getByRole('button', { name: 'Siguiente' }).click();
   await expect(progreso(page)).toHaveText(`Escena 2 de ${TOTAL} · Habéis marcado 0`);
@@ -73,7 +74,7 @@ test('dos escenas del mismo término lo ponen una sola vez en la lista', async (
   await expect(page.getByRole('region', { name: 'Lo que habéis reconocido' }).getByRole('link')).toHaveCount(1);
 });
 
-test('con el almacenamiento del navegador bloqueado, las tarjetas siguen funcionando', async ({ page }) => {
+test('con el almacenamiento del navegador bloqueado, avisa y las tarjetas siguen funcionando', async ({ page }) => {
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', {
       get() {
@@ -82,10 +83,32 @@ test('con el almacenamiento del navegador bloqueado, las tarjetas siguen funcion
     });
   });
   await page.goto('/escenas/');
+  const nota = page.getByRole('region', { name: 'Lo que habéis reconocido' }).locator('[data-nota]');
+  await expect(nota).toHaveText(
+    'Este navegador no deja guardar lo que marcáis: lo veréis mientras tengáis la página abierta, pero se perderá al cerrarla.',
+  );
   await page.locator('[data-tarjeta]:visible').getByRole('button', { name: 'Esto lo hemos visto' }).click();
   await expect(progreso(page)).toContainText('Habéis marcado 1');
   await page.getByRole('button', { name: 'Siguiente' }).click();
   await expect(progreso(page)).toHaveText(`Escena 2 de ${TOTAL} · Habéis marcado 1`);
+});
+
+test('si falla guardar al marcar, avisa en «Lo que habéis reconocido» y mantiene la marca en memoria', async ({ page }) => {
+  await page.addInitScript(() => {
+    const originalSetItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (clave: string, valor: string) {
+      if (clave === 'escenas-marcadas') throw new Error('QuotaExceededError');
+      return originalSetItem.call(this, clave, valor);
+    };
+  });
+  await page.goto('/escenas/');
+  const nota = page.getByRole('region', { name: 'Lo que habéis reconocido' }).locator('[data-nota]');
+  await expect(nota).toContainText('se guarda solo en este navegador');
+  await page.locator('[data-tarjeta]:visible').getByRole('button', { name: 'Esto lo hemos visto' }).click();
+  await expect(progreso(page)).toContainText('Habéis marcado 1');
+  await expect(nota).toHaveText(
+    'Este navegador no deja guardar lo que marcáis: lo veréis mientras tengáis la página abierta, pero se perderá al cerrarla.',
+  );
 });
 
 test('se llega a las escenas desde la portada y desde el glosario', async ({ page }) => {
@@ -104,6 +127,8 @@ test('las escenas de elegir son una tarjeta más, sin «Esto lo hemos visto»', 
   await expect(tarjeta).toBeVisible();
   await expect(tarjeta.getByRole('heading', { level: 2 })).toBeFocused();
   await expect(tarjeta.getByRole('button', { name: 'Esto lo hemos visto' })).toHaveCount(0);
+  expect(await tarjeta.getAttribute('class')).not.toMatch(/\bf-/);
+  await expect(tarjeta.locator('[data-nota-elegir]')).toHaveText('Esta escena es para pensar, así que no se marca.');
   const enlaceFicha = tarjeta.getByRole('link', { name: /^Leer la ficha de / });
   await expect(enlaceFicha).toHaveCount(1);
   await expect(enlaceFicha.locator('.visualmente-oculto')).toHaveCount(0);

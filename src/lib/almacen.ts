@@ -41,3 +41,15 @@ export function quitar(clave: string, almacen: Almacen | null = almacenDelNavega
     return false;
   }
 }
+
+export function sePuedeGuardar(almacen: Almacen | null = almacenDelNavegador()): boolean {
+  if (!almacen) return false;
+  const prueba = '__almacen__';
+  try {
+    almacen.setItem(prueba, '1');
+    almacen.removeItem(prueba);
+    return true;
+  } catch {
+    return false;
+  }
+}
