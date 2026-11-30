@@ -32,7 +32,7 @@ const descripcion =
                 <li class="programa">
                   <a href={`/programas/${p.id}/`}>{p.data.nombre}</a>
                   <p>{p.data.para_que}</p>
-                  <p class="datos">{p.data.edades} · {PESOS[p.data.peso]}</p>
+                  <p class="datos">{p.data.edades.replace(/\.$/, '')} · {PESOS[p.data.peso]}</p>
                 </li>
               ))}
             </ul>

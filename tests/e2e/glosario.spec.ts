@@ -133,6 +133,32 @@ test('el índice «En esta página» solo muestra los apartados que tiene la fic
   await expect(indiceInterocepcion.getByRole('link', { name: 'En el día a día' })).toHaveCount(0);
 });
 
+test('los saltos de la A a la Z mantienen texto claro en modo oscuro', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.goto('/glosario/a-z/');
+  const letra = page.locator('.saltos-letras a').first();
+  await expect(letra).toHaveCSS('color', 'rgb(236, 234, 246)'); // #ECEAF6
+  await expect(letra).toHaveCSS('background-color', 'rgb(36, 33, 52)'); // #242134
+});
+
+test('en ficha móvil los enlaces de volver e índice miden al menos 44 px y los programas destacan su peso', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/glosario/meltdown/');
+  const volverBox = await page.locator('.volver a').boundingBox();
+  const indiceBox = await page.locator('.indice-pagina a').first().boundingBox();
+  expect(volverBox!.height).toBeGreaterThanOrEqual(44);
+  expect(indiceBox!.height).toBeGreaterThanOrEqual(44);
+  await expect(page.locator('.programas .peso[data-peso]').first()).toBeVisible();
+});
+
+test('las edades de los programas no dejan un punto dentro del paréntesis', async ({ page }) => {
+  await page.goto('/glosario/hiper-e-hiposensibilidad/');
+  // Hay una lista por cada tramo de edad.
+  for (const lista of await page.locator('.programas').all()) {
+    await expect(lista).not.toContainText('.)');
+  }
+});
+
 test('al elegir una opción se ve su explicación, y al elegir otra se cierra la anterior', async ({ page }) => {
   await page.goto('/glosario/meltdown/');
   const escena = page.locator('.elegir').first();

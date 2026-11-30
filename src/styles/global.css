@@ -108,7 +108,7 @@ main:focus { outline: none; }
   .nav-escritorio { display: block; }
   .cabecera { flex-wrap: nowrap; gap: 1rem 0.875rem; padding-block: 1.75rem; }
   .nav-escritorio ul { flex-wrap: nowrap; gap: 0.5rem 0.8125rem; font-size: 0.9375rem; }
-  .nav-escritorio a { display: inline-block; padding-block: 0.25rem; white-space: nowrap; }
+  .nav-escritorio a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0.25rem; white-space: nowrap; }
   .selector-tema { font-size: 0.9375rem; white-space: nowrap; flex-shrink: 0; }
 }
 @media (min-width: 72rem) {

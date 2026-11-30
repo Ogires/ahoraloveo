@@ -78,7 +78,7 @@ const enEstaPagina = [
 <Base titulo={tituloTermino(d.termino, otroNombre(d).texto, SITIO.nombre)} descripcion={primeraFrase(d.que_es)}>
   <article class={`ficha f-${d.familia}`} data-pagefind-body>
     {/* La navegación no se indexa: buscar «crisis» no debe traer cada ficha que solo la enlaza. */}
-    <p data-pagefind-ignore><a href="/glosario/">Glosario</a></p>
+    <p class="volver" data-pagefind-ignore><a href="/glosario/"><span aria-hidden="true">←</span> Volver al glosario</a></p>
     <header>
       <span class="chip">{familia.nombre}</span>
       {/* El título es el nombre más usado en español al hablar de autismo, a veces inglés. Lo inglés
@@ -172,7 +172,8 @@ const enEstaPagina = [
             <ul class="programas">
               {g.programas.map((p) => (
                 <li>
-                  <a href={`/programas/${p.id}/`}>{p.data.nombre}</a> ({p.data.edades.charAt(0).toLowerCase() + p.data.edades.slice(1)}): {p.data.para_que.charAt(0).toLowerCase() + p.data.para_que.slice(1)} <span class="peso">{PESOS[p.data.peso]}.</span>
+                  <a href={`/programas/${p.id}/`}>{p.data.nombre}</a> ({p.data.edades.charAt(0).toLowerCase() + p.data.edades.slice(1).replace(/\.$/, '')}): {p.data.para_que.charAt(0).toLowerCase() + p.data.para_que.slice(1)}
+                  <span class="peso" data-peso={p.data.peso}>{PESOS[p.data.peso]}</span>
                 </li>
               ))}
             </ul>
@@ -206,6 +207,7 @@ const enEstaPagina = [
 </Base>
 
 <style>
+  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
   .otro-nombre { font-size: 1.3125rem; }
   .alias { color: var(--tinta-suave); }
   .indice-pagina {
@@ -215,9 +217,9 @@ const enEstaPagina = [
   .indice-titulo { font-size: 0.9375rem; font-weight: 600; color: var(--tinta-suave); }
   .indice-pagina ul {
     list-style: none; padding: 0; margin: 0;
-    display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.9375rem;
+    display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 0.9375rem;
   }
-  .indice-pagina a { display: inline-block; padding-block: 0.25rem; }
+  .indice-pagina a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0.25rem; }
   .escenas { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem; }
   .escena { background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.375rem; }
   .no-confundir :global(.elegir) { background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; margin-top: 0.5rem; }
@@ -233,8 +235,18 @@ const enEstaPagina = [
     margin-bottom: 0.25rem; padding: 0.875rem 1.125rem;
     border-left: 4px solid var(--familia, var(--acento)); background: var(--fondo); border-radius: 0 14px 14px 0;
   }
-  .programas { display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1.5rem; }
-  .peso, .aviso-programas { color: var(--tinta-suave); }
+  .programas { display: flex; flex-direction: column; gap: 0.875rem; padding-left: 1.5rem; }
+  .peso {
+    display: block; width: fit-content; margin-top: 0.375rem; padding: 0.15rem 0.7rem;
+    border-radius: 999px; border: 1.5px solid var(--linea);
+    background: var(--superficie); color: var(--tinta);
+    font-size: 0.9375rem; font-weight: 500;
+  }
+  .peso[data-peso='revisiones'] { border-color: var(--acento); }
+  .peso[data-peso='sin-beneficio'], .peso[data-peso='sin-estudios'] {
+    background: transparent; color: var(--tinta-suave); border-style: dashed;
+  }
+  .aviso-programas { color: var(--tinta-suave); }
   .tramo { font-size: 1.125rem; }
   .ilustracion { width: 100%; height: auto; border-radius: 14px; background: #F4F3F9; }
   /* En modo oscuro, algo menos de brillo para que no deslumbre. */

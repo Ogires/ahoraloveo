@@ -37,7 +37,8 @@ const vistas = [
     </ul>
   </nav>
   {saltos.length > 0 && (
-    <nav class={`saltos${vista === 'a-z' ? ' saltos-letras' : ''}`} aria-label={etiquetaSaltos}>
+    <nav class={`saltos${vista === 'a-z' ? ' saltos-letras' : ''}`} aria-labelledby="saltos-titulo">
+      <p id="saltos-titulo" class="etiqueta-saltos">{etiquetaSaltos}</p>
       <ul>
         {saltos.map((s) => (
           <li>
@@ -52,6 +53,8 @@ const vistas = [
 <style>
   .cabecera-glosario { display: flex; flex-direction: column; gap: 0.75rem; }
   .vistas ul, .saltos ul { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0.5rem 0 0; }
+  .saltos ul { margin-top: 0.375rem; }
+  .etiqueta-saltos { font-size: 0.9375rem; font-weight: 500; color: var(--tinta-suave); margin-top: 0.5rem; }
   .vistas a {
     display: inline-flex; align-items: center; min-height: 44px; padding: 0.4rem 1rem;
     border: 2px solid var(--acento); border-radius: 999px;
@@ -59,15 +62,20 @@ const vistas = [
   }
   .vistas a[aria-current='page'] { background: var(--acento); color: var(--sobre-acento); }
   .saltos a {
-    display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.4rem 1rem;
-    border-radius: 999px; font-size: 0.9375rem; font-weight: 500; text-decoration: none;
-    background: var(--familia, var(--superficie)); color: var(--sobre-familia, var(--tinta));
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 44px; padding: 0.4rem 1rem;
+    border: 2px solid var(--linea); border-radius: 999px;
+    background: var(--superficie); color: var(--tinta);
+    font-size: 0.9375rem; font-weight: 500; text-decoration: none;
+  }
+  .saltos a[class*='f-']::before {
+    content: ''; width: 0.75rem; height: 0.75rem; border-radius: 50%;
+    background: var(--familia); flex: none;
   }
   .saltos-letras a {
-    min-width: 44px; padding: 0.4rem 0.75rem; border: 2px solid var(--linea); font-weight: 600;
+    min-width: 44px; padding: 0.4rem 0.75rem; font-weight: 600;
   }
-  .saltos a:hover { text-decoration: underline; }
-  .saltos-letras a:hover { border-color: var(--acento); color: var(--acento); }
+  .saltos a:hover { border-color: var(--acento); color: var(--acento); text-decoration: underline; }
   @media (forced-colors: active) {
     .vistas a[aria-current='page'] { background: Highlight; color: HighlightText; }
     .saltos a { border: 2px solid LinkText; }
