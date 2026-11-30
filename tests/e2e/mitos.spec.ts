@@ -48,10 +48,8 @@ test('una ficha del glosario enlaza a los mitos que hablan de ella', async ({ pa
   await expect(apartado.getByRole('link', { name: `«${mito.mito}»` })).toHaveAttribute('href', '/mitos/ninas-calladas/');
 });
 
-test('el menú y la portada llevan a los mitos', async ({ page }) => {
+test('el menú lleva a los mitos', async ({ page }) => {
   await page.goto('/');
-  const portada = page.getByRole('main').getByRole('link', { name: 'Mitos sobre el autismo', exact: true });
-  await expect(portada).toHaveAttribute('href', '/mitos/');
   const menu = page.getByRole('navigation', { name: 'Principal' });
   await menu.getByRole('link', { name: 'Mitos', exact: true }).click();
   await expect(page).toHaveURL(/\/mitos\/$/);

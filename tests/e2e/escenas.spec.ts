@@ -90,7 +90,7 @@ test('con el almacenamiento del navegador bloqueado, las tarjetas siguen funcion
 
 test('se llega a las escenas desde la portada y desde el glosario', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.acciones').getByRole('link', { name: 'Escenas del día a día' })).toHaveAttribute('href', '/escenas/');
+  await expect(page.locator('.acciones').getByRole('link', { name: 'Ver escenas del día a día' })).toHaveAttribute('href', '/escenas/');
   await page.goto('/glosario/');
   await expect(page.getByRole('link', { name: 'escenas «¿Lo habéis visto?»' })).toHaveAttribute('href', '/escenas/');
 });
