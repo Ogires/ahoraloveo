@@ -1,5 +1,6 @@
 ---
 import { getCollection, getEntries, getEntry } from 'astro:content';
+import IndicePagina from '../components/IndicePagina.astro';
 import ListaFuentes from '../components/ListaFuentes.astro';
 import PieRevision from '../components/PieRevision.astro';
 import TextoEnlazado from '../components/TextoEnlazado.astro';
@@ -48,6 +49,14 @@ const fuentes = exigirTodas(
 
 const descripcion =
   'Dónde pedir información y apoyo en la Comunitat Valenciana si hay sospecha de autismo o diagnóstico reciente: camino público y asociaciones.';
+const enEstaPagina = [
+  { id: 'camino-publico', texto: 'El camino público' },
+  { id: 'asociaciones', texto: 'Asociaciones y fundaciones' },
+  { id: 'mujeres-ninas', texto: 'Mujeres y niñas' },
+  { id: 'adultas', texto: 'Si sois personas adultas' },
+  { id: 'resto-de-espana', texto: 'Para el resto de España' },
+  { id: 'fuentes', texto: 'Fuentes' },
+];
 ---
 
 <Base titulo="A quién acudir" descripcion={descripcion}>
@@ -60,6 +69,8 @@ const descripcion =
         podéis consultar los directorios del <a href="#resto-de-espana">resto de España</a>.
       </p>
     </header>
+
+    <IndicePagina enlaces={enEstaPagina} />
 
     <section aria-labelledby="camino-publico">
       <h2 id="camino-publico">El camino público</h2>
@@ -177,6 +188,7 @@ const descripcion =
 
 <style>
   .acudir { display: flex; flex-direction: column; gap: 2.5rem; min-width: 0; padding-block: 1.5rem 0; }
+  .acudir section h2 { scroll-margin-top: 1rem; }
   header, section, .provincia { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
   .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
   .apartado {

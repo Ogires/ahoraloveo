@@ -344,6 +344,11 @@ describe('esquema de las herramientas', () => {
     expect(valido(esquemaHerramienta, { ...herramienta, formato: [] })).toBe(false);
     expect(valido(esquemaHerramienta, { ...herramienta, que_preguntar: [] })).toBe(false);
   });
+
+  it('acepta en_ingles opcional y rechaza una cadena vacía', () => {
+    expect(valido(esquemaHerramienta, { ...herramienta, en_ingles: 'Modified Checklist' })).toBe(true);
+    expect(valido(esquemaHerramienta, { ...herramienta, en_ingles: '  ' })).toBe(false);
+  });
 });
 
 const paso = {

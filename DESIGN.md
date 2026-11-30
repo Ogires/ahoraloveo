@@ -212,7 +212,7 @@ El sistema es completamente plano y se construye mediante capas tonales sin somb
 - `1px`–`1.5px` (`--linea`): separadores de pie, líneas de tabla, tarjetas de directorio de organizaciones y panel del menú móvil.
 - `2px` (`--linea` o `--acento`): contorno de botones secundarios, selector de tema, botón «Esto lo hemos visto» y disparadores `<details>`.
 - `3px` (`--familia` o `--acento`): marco completo del recuadro «En niñas» y del reverso desplegado en escenas.
-- `4px` en borde izquierdo (`--familia` o `--acento`): citas de explicación («Por qué es un ejemplo», explicaciones de escenas de elegir y recuadros de la Comunitat Valenciana).
+- `4px` en borde izquierdo (`--familia` o `--acento`): citas de explicación («Por qué es un ejemplo», explicaciones de escenas de elegir y el cuerpo desplegado de los bloques «En la Comunitat Valenciana» del diagnóstico).
 
 El foco de teclado nunca usa sombras: emplea `outline: 3px solid var(--acento)` con `outline-offset: 3px` (`4px` en la tabla desplazable). El movimiento queda reducido a un fundido de opacidad (`0.2s ease-out`) y un giro de flecha (`180deg`, `0.2s ease-out`) al abrir desplegables, suprimidos a `0.01ms` bajo `prefers-reduced-motion: reduce`.
 
@@ -249,7 +249,7 @@ Los componentes responden a una filosofía amable, clara y contenida: formas red
 - **Corner Style:** `28px` en `.panel`, tarjetas de glosario y visor de escenas; `20px` en listados secundarios (`.escena`, `.mito`, `.programa`, `.organizacion`).
 - **Background:** `--superficie` sobre el lienzo `--fondo`, sin sombra.
 - **Shadow Strategy:** nula (`box-shadow: none`).
-- **Border:** sin borde en paneles y tarjetas principales; `1px solid var(--linea)` en `.organizacion`; borde izquierdo de `4px solid var(--acento)` en `.cv` y `.apartado` (con relleno izquierdo `1rem`).
+- **Border:** sin borde en paneles y tarjetas principales; `1px solid var(--linea)` en `.organizacion`; borde izquierdo de `4px solid var(--acento)` en `.cv-cuerpo` y `.apartado` (con relleno izquierdo `1rem`). En el diagnóstico, los bloques «En la Comunitat Valenciana» van plegados en `<details class="cv">` sin JavaScript, con el mismo disparador de texto y flecha que «Por qué es un ejemplo»; las fuentes no se pliegan nunca. El índice «En esta página» (`IndicePagina.astro`) es el mismo en las fichas del glosario, el diagnóstico y «A quién acudir». En la tabla «Qué mide cada herramienta», la primera columna y el nombre de cada grupo quedan fijos (`position: sticky`) al desplazarla en el móvil.
 - **Internal Padding:** `clamp(1.25rem, 3vw, 2.5rem)` en `.panel`, `1.25rem 1.5rem` en entradas del glosario y `1rem 1.25rem` en tarjetas compactas.
 
 ### Inputs / Fields

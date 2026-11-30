@@ -1,0 +1,35 @@
+---
+interface Enlace {
+  id: string;
+  texto: string;
+}
+
+interface Props {
+  enlaces: Enlace[];
+}
+
+const { enlaces } = Astro.props;
+---
+
+<nav class="indice-pagina" aria-labelledby="en-esta-pagina" data-pagefind-ignore>
+  <p id="en-esta-pagina" class="indice-titulo">En esta página</p>
+  <ul>
+    {enlaces.map((a) => (
+      <li><a href={`#${a.id}`}>{a.texto}</a></li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .indice-pagina {
+    background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem;
+    display: flex; flex-direction: column; gap: 0.5rem;
+  }
+  .indice-titulo { font-size: 0.9375rem; font-weight: 600; color: var(--tinta-suave); }
+  .indice-pagina ul {
+    list-style: none; padding: 0; margin: 0;
+    display: flex; flex-direction: row; flex-wrap: wrap; gap: 0 1.25rem; font-size: 0.9375rem;
+  }
+  .indice-pagina li { max-width: none; }
+  .indice-pagina a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0.25rem; }
+</style>

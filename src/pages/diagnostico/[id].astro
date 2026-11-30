@@ -43,16 +43,16 @@ const apartados = [
 <Base titulo={tituloHerramienta(d.nombre, d.tipo)} descripcion={primeraFrase(d.que_es)}>
   <article class="ficha" data-pagefind-body>
     {/* La navegación no se indexa, como en el glosario. */}
-    <p data-pagefind-ignore><a href="/diagnostico/">Diagnóstico</a></p>
+    <p class="volver" data-pagefind-ignore><a href="/diagnostico/"><span aria-hidden="true">←</span> Volver a Diagnóstico</a></p>
     <header>
       <h1>{d.nombre}</h1>
-      <p class="nombre-completo">{d.nombre_completo}</p>
+      <p class="nombre-completo">{d.nombre_completo}{d.en_ingles && <> (<span lang="en">{d.en_ingles}</span>)</>}</p>
     </header>
 
     <dl class="carta panel">
       <div><dt>Tipo</dt><dd>{TIPOS_HERRAMIENTA[d.tipo]}</dd></div>
       <div><dt>Edades</dt><dd>{d.edades}</dd></div>
-      <div><dt>Quién la pasa</dt><dd>{d.quien}</dd></div>
+      <div class="ancha"><dt>Quién la pasa</dt><dd>{d.quien}</dd></div>
       <div><dt>Formato</dt><dd>{formato}</dd></div>
       <div><dt>Duración</dt><dd>{d.duracion}</dd></div>
     </dl>
@@ -93,8 +93,10 @@ const apartados = [
 </Base>
 
 <style>
+  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
   .nombre-completo { font-size: 1.3125rem; }
   .carta { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem 2rem; margin: 0; }
+  .carta .ancha { grid-column: 1 / -1; }
   .carta dt { font-weight: 600; }
   .carta dd { margin: 0; }
   .areas, .preguntas { display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1.5rem; }

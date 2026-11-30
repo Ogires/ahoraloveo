@@ -1,5 +1,6 @@
 ---
 import { getCollection, getEntries, getEntry } from 'astro:content';
+import IndicePagina from '../../components/IndicePagina.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
 import PieRevision from '../../components/PieRevision.astro';
 import TextoEnlazado from '../../components/TextoEnlazado.astro';
@@ -53,6 +54,12 @@ const fuentes = exigirTodas(
 );
 const revisado = new Date(Math.max(...[...pasos, ...apartados].map((p) => p.data.revisado.getTime())));
 const grupos = tablaAreas(await getCollection('herramientas'));
+const enEstaPagina = [
+  ...conHerramientas.map((p) => ({ id: `paso-${p.data.orden}`, texto: `${p.data.orden}. ${p.data.titulo}` })),
+  ...apartados.map((a) => ({ id: a.id, texto: a.data.titulo })),
+  { id: 'que-mide', texto: 'Qué mide cada herramienta' },
+  { id: 'fuentes', texto: 'Fuentes' },
+];
 ---
 
 <Base titulo="Diagnóstico" descripcion="Cómo se llega a un diagnóstico de autismo, paso a paso, qué hace el colegio y qué pruebas os podéis encontrar: para qué sirve cada una y qué mide.">
@@ -62,6 +69,8 @@ const grupos = tablaAreas(await getCollection('herramientas'));
       <p class="entradilla">Cómo se llega a un diagnóstico de autismo, paso a paso, qué hace el colegio y qué pruebas os podéis encontrar. Aquí se explican; no se hacen.</p>
       <p class="aviso panel">Información divulgativa. No sustituye un diagnóstico ni el consejo profesional.</p>
     </header>
+
+    <IndicePagina enlaces={enEstaPagina} />
 
     <ol class="pasos">
       {conHerramientas.map((p) => (
@@ -79,11 +88,17 @@ const grupos = tablaAreas(await getCollection('herramientas'));
             </div>
           )}
           {p.data.comunitat_valenciana && (
-            <aside class="cv" aria-labelledby={`cv-${p.data.orden}`}>
-              <h3 id={`cv-${p.data.orden}`}>En la Comunitat Valenciana</h3>
-              <p><TextoEnlazado trozos={enlazar(p.data.comunitat_valenciana.texto)} /></p>
-              <p class="comprobado">Comprobado el <time datetime={fechaIso(p.data.comunitat_valenciana.comprobado)}>{formatearFecha(p.data.comunitat_valenciana.comprobado)}</time>.</p>
-            </aside>
+            <details class="cv">
+              <summary>
+                En la Comunitat Valenciana
+                <svg class="flecha" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+              </summary>
+              <div class="cv-cuerpo">
+                <p><TextoEnlazado trozos={enlazar(p.data.comunitat_valenciana.texto)} /></p>
+                <p class="comprobado">Comprobado el <time datetime={fechaIso(p.data.comunitat_valenciana.comprobado)}>{formatearFecha(p.data.comunitat_valenciana.comprobado)}</time>.</p>
+              </div>
+            </details>
           )}
         </li>
       ))}
@@ -95,11 +110,17 @@ const grupos = tablaAreas(await getCollection('herramientas'));
         {a.data.parrafos.map((p) => <p><TextoEnlazado trozos={enlazar(p)} /></p>)}
         <p><strong>Qué podéis hacer:</strong> <TextoEnlazado trozos={enlazar(a.data.que_hacer)} /></p>
         {a.data.comunitat_valenciana && (
-          <aside class="cv" aria-labelledby={`cv-${a.id}`}>
-            <h3 id={`cv-${a.id}`}>En la Comunitat Valenciana</h3>
-            {a.data.comunitat_valenciana.parrafos.map((p) => <p><TextoEnlazado trozos={enlazar(p)} /></p>)}
-            <p class="comprobado">Comprobado el <time datetime={fechaIso(a.data.comunitat_valenciana.comprobado)}>{formatearFecha(a.data.comunitat_valenciana.comprobado)}</time>.</p>
-          </aside>
+          <details class="cv">
+            <summary>
+              En la Comunitat Valenciana
+              <svg class="flecha" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+            </summary>
+            <div class="cv-cuerpo">
+              {a.data.comunitat_valenciana.parrafos.map((p) => <p><TextoEnlazado trozos={enlazar(p)} /></p>)}
+              <p class="comprobado">Comprobado el <time datetime={fechaIso(a.data.comunitat_valenciana.comprobado)}>{formatearFecha(a.data.comunitat_valenciana.comprobado)}</time>.</p>
+            </div>
+          </details>
         )}
       </section>
     ))}
@@ -119,12 +140,12 @@ const grupos = tablaAreas(await getCollection('herramientas'));
           </thead>
           {grupos.map((g) => (
             <tbody>
-              <tr><th scope="rowgroup" colspan={COLUMNAS.length + 1}>{g.nombre}</th></tr>
+              <tr><th scope="rowgroup" colspan={COLUMNAS.length + 1}><span class="grupo-nombre">{g.nombre}</span></th></tr>
               {g.filas.map((f) => (
                 <tr>
                   <th scope="row"><a href={`/diagnostico/${f.id}/`}>{f.nombre}</a> <span class="edades">{f.edades}</span></th>
                   {f.mide.map((m) => (
-                    <td>{m ? 'Sí' : <><span aria-hidden="true">—</span><span class="visualmente-oculto">No</span></>}</td>
+                    <td>{m ? <span class="mide-si">Sí</span> : <><span class="mide-no" aria-hidden="true">—</span><span class="visualmente-oculto">No</span></>}</td>
                   ))}
                 </tr>
               ))}
@@ -132,6 +153,7 @@ const grupos = tablaAreas(await getCollection('herramientas'));
           ))}
         </table>
       </div>
+      <p class="leyenda-tabla">Sí: la herramienta mide esa área. —: no la mide.</p>
     </section>
 
     <section aria-labelledby="fuentes" data-pagefind-ignore>
@@ -146,22 +168,41 @@ const grupos = tablaAreas(await getCollection('herramientas'));
   .diagnostico { display: flex; flex-direction: column; gap: 2.5rem; max-width: 52rem; min-width: 0; padding-block: 1.5rem 0; }
   /* min-width: 0 para que la tabla ancha se desplace dentro de su recuadro y no ensanche la página. */
   header, section, .paso { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+  .aviso, .paso { max-width: none; }
+  .diagnostico h2[id], .diagnostico section[id] { scroll-margin-top: 1rem; }
   .entradilla { font-size: 1.3125rem; font-weight: 300; color: var(--tinta-suave); }
   .pasos { display: flex; flex-direction: column; gap: 1.25rem; padding-left: 0; list-style: none; margin: 0; }
   .paso h2 { font-size: 1.5rem; }
   .numero { color: var(--acento); }
-  .paso h3, .cv h3 { font-size: 1.125rem; }
+  .paso h3 { font-size: 1.125rem; }
   .herramientas-paso ul { display: flex; flex-direction: column; gap: 0.375rem; padding-left: 1.5rem; }
-  .cv { display: flex; flex-direction: column; gap: 0.5rem; border-left: 4px solid var(--acento); padding-left: 1rem; }
-  .comprobado, .edades, .pista-desplazar { font-size: 0.9375rem; color: var(--tinta-suave); }
-  @media (min-width: 44rem) { .pista-desplazar { display: none; } }
+  .cv summary {
+    display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px;
+    color: var(--acento); font-weight: 500; cursor: pointer; list-style: none;
+  }
+  .cv summary::-webkit-details-marker { display: none; }
+  .flecha { flex: none; transition: transform 0.2s ease-out; }
+  .cv[open] .flecha { transform: rotate(180deg); }
+  .cv-cuerpo {
+    display: flex; flex-direction: column; gap: 0.5rem;
+    margin-top: 0.5rem; border-left: 4px solid var(--acento); padding-left: 1rem;
+  }
+  .comprobado, .edades, .pista-desplazar, .leyenda-tabla { font-size: 0.9375rem; color: var(--tinta-suave); }
+  @media (min-width: 40rem) { .pista-desplazar { display: none; } }
   .edades { display: block; font-weight: 400; }
   /* position: relative contiene los «No» ocultos (absolutos): sin ella ensanchaban la página. */
   .desplazable { overflow-x: auto; position: relative; }
   .desplazable:focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
-  table { border-collapse: collapse; min-width: 36rem; }
+  table { border-collapse: separate; border-spacing: 0; min-width: 36rem; width: 100%; }
   th, td { border-bottom: 1px solid var(--linea); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
   thead th { font-size: 0.9375rem; }
+  thead th:first-child, tbody th[scope='row'] { position: sticky; left: 0; background: var(--fondo); z-index: 1; }
+  @media (max-width: 39.99rem) {
+    thead th:first-child, tbody th[scope='row'] { border-right: 1px solid var(--linea); }
+  }
   tbody th[scope='rowgroup'] { background: var(--superficie); font-weight: 600; }
+  .grupo-nombre { position: sticky; left: 0.75rem; display: inline-block; }
   tbody th[scope='row'] { font-weight: 500; }
+  .mide-si { font-weight: 600; }
+  .mide-no { color: var(--tinta-suave); }
 </style>

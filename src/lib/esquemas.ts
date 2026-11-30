@@ -194,6 +194,7 @@ export const crearEsquemaHerramienta = <F extends z.ZodType, G extends z.ZodType
   z.object({
     nombre: texto(), // el nombre corto, como lo dice el profesional: «ADOS-2»
     nombre_completo: texto(),
+    en_ingles: texto().optional(), // nombre original en inglés, para marcarlo con lang="en"
     tipo: z.enum(ids(TIPOS_HERRAMIENTA)),
     edades: texto(),
     quien: texto(), // quién la pasa o la responde

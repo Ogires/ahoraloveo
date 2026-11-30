@@ -142,9 +142,11 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
 
     const precargar = (indice: number) => {
       const img = tarjetas[indice]?.querySelector<HTMLImageElement>('img.ilustracion');
-      if (!img || img.complete || img.dataset.precargada) return;
+      if (!img || img.dataset.precargada) return;
       img.dataset.precargada = '1';
       img.loading = 'eager';
+      // Si ya está en la caché, no hace falta pedirla otra vez.
+      if (img.complete) return;
       const copia = new Image();
       if (img.sizes) copia.sizes = img.sizes;
       if (img.srcset) copia.srcset = img.srcset;

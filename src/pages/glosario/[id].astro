@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import { getCollection, getEntries } from 'astro:content';
 import EscenaElegir from '../../components/EscenaElegir.astro';
+import IndicePagina from '../../components/IndicePagina.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
 import NombreTermino from '../../components/NombreTermino.astro';
 import PieRevision from '../../components/PieRevision.astro';
@@ -103,14 +104,7 @@ const enEstaPagina = [
       )}
     </header>
 
-    <nav class="indice-pagina" aria-labelledby="en-esta-pagina" data-pagefind-ignore>
-      <p id="en-esta-pagina" class="indice-titulo">En esta página</p>
-      <ul>
-        {enEstaPagina.map((a) => (
-          <li><a href={`#${a.id}`}>{a.texto}</a></li>
-        ))}
-      </ul>
-    </nav>
+    <IndicePagina enlaces={enEstaPagina} />
 
     <section aria-labelledby="que-es">
       <h2 id="que-es">Qué es</h2>
@@ -210,16 +204,6 @@ const enEstaPagina = [
   .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
   .otro-nombre { font-size: 1.3125rem; }
   .alias { color: var(--tinta-suave); }
-  .indice-pagina {
-    background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem;
-    display: flex; flex-direction: column; gap: 0.5rem;
-  }
-  .indice-titulo { font-size: 0.9375rem; font-weight: 600; color: var(--tinta-suave); }
-  .indice-pagina ul {
-    list-style: none; padding: 0; margin: 0;
-    display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: 0.9375rem;
-  }
-  .indice-pagina a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0.25rem; }
   .escenas { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem; }
   .escena { background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.375rem; }
   .no-confundir :global(.elegir) { background: var(--superficie); border-radius: 20px; padding: 1rem 1.25rem; margin-top: 0.5rem; }
