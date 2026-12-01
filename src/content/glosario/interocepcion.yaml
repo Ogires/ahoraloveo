@@ -39,6 +39,33 @@ que_hacer: >
   aparente: preguntarse si viene de dentro, como un dolor o un malestar. Muchas
   veces, la niña o el niño no sabe explicarlo con palabras, y las pistas las
   tienen quienes están cerca.
+escenas:
+  - edad: 7 años
+    lugar: en una excursión
+    protagonista: nina
+    texto: >
+      Llevan toda la mañana andando, sin comer desde el desayuno, y ya son las
+      tres. Cuando paran a comer, dice que no tiene hambre. Su madre le deja
+      medio bocadillo al lado; ella lo prueba, se lo acaba enseguida y pide el
+      resto.
+    por_que: >
+      Lleva horas sin comer y dice que no tiene hambre, pero en cuanto prueba el
+      bocadillo pide el resto. Puede que no note bien el hambre, y sin esa señal
+      cuesta saber cuándo comer.
+    imagen: ../../assets/escenas/interocepcion-1.webp
+  - edad: 2 años
+    lugar: en la biblioteca
+    protagonista: nino
+    texto: >
+      En la sala infantil, que está tranquila y casi vacía, suele pasar un buen
+      rato mirando cuentos. Hoy tira los libros al suelo y empieza a llorar sin
+      que haya pasado nada. Su padre le pregunta qué le pasa, pero él no
+      contesta; se encoge en la alfombra y se aprieta la tripa.
+    por_que: >
+      Suele estar a gusto con los cuentos, y hoy los tira y llora sin motivo a la
+      vista. Puede ser un dolor o un malestar de dentro que no sabe explicar.
+      Encogerse y apretarse la tripa son pistas.
+    imagen: ../../assets/escenas/interocepcion-2.webp
 relacionados: [alexitimia, hiper-e-hiposensibilidad]
 fuentes: [klein-2025, paula-ansiedad-2015, prizant-seres-humanos-unicos]
 revisado: 2026-11-05

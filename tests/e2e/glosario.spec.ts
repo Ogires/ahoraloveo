@@ -127,10 +127,11 @@ test('el índice «En esta página» solo muestra los apartados que tiene la fic
   await expect(indiceMeltdown.getByRole('link', { name: 'En niñas' })).toHaveAttribute('href', '#en-ninas');
   await expect(indiceMeltdown.getByRole('link', { name: 'Qué podéis hacer' })).toHaveAttribute('href', '#que-hacer');
 
-  await page.goto('/glosario/interocepcion/');
-  const indiceInterocepcion = page.getByRole('navigation', { name: 'En esta página' });
-  await expect(indiceInterocepcion.getByRole('link', { name: 'En niñas' })).toHaveAttribute('href', '#en-ninas');
-  await expect(indiceInterocepcion.getByRole('link', { name: 'En el día a día' })).toHaveCount(0);
+  // Neurodiversidad no tiene escenas: el índice no ofrece «En el día a día».
+  await page.goto('/glosario/neurodiversidad/');
+  const indiceSinEscenas = page.getByRole('navigation', { name: 'En esta página' });
+  await expect(indiceSinEscenas.getByRole('link', { name: 'En niñas' })).toHaveAttribute('href', '#en-ninas');
+  await expect(indiceSinEscenas.getByRole('link', { name: 'En el día a día' })).toHaveCount(0);
 });
 
 test('los saltos de la A a la Z mantienen texto claro en modo oscuro', async ({ page }) => {
