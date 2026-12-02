@@ -1,0 +1,64 @@
+---
+import type { PasoMiga } from '../lib/seo';
+
+interface Props {
+  pasos: readonly PasoMiga[];
+}
+
+const { pasos } = Astro.props;
+---
+
+<nav class="migas" aria-label="Migas de pan" data-pagefind-ignore>
+  <ol>
+    {pasos.map((paso, i) => {
+      const ultimo = i === pasos.length - 1;
+      return (
+        <li>
+          {ultimo || !paso.href ? (
+            <span class="actual" aria-current="page" lang={paso.lang}>{paso.texto}</span>
+          ) : (
+            <a href={paso.href} lang={paso.lang}>{paso.texto}</a>
+          )}
+          {/* Detrás del paso, no delante del siguiente: si el título baja de línea, no empieza por «›». */}
+          {!ultimo && <span class="separador" aria-hidden="true">›</span>}
+        </li>
+      );
+    })}
+  </ol>
+</nav>
+
+<style>
+  .migas {
+    font-size: 0.9375rem;
+    color: var(--tinta-suave);
+  }
+  .migas ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 0.5rem;
+  }
+  .migas li {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .migas a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .separador {
+    flex: none;
+    color: var(--tinta-suave);
+  }
+  .actual {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+</style>

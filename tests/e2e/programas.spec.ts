@@ -8,12 +8,11 @@ test('el menú lleva a los programas', async ({ page }) => {
   await expect(menu.getByRole('link', { name: 'Programas', exact: true })).toHaveAttribute('aria-current', 'page');
 });
 
-test('la página de un programa muestra su carta, insignia de peso, índice y retorno', async ({ page }) => {
+test('la página de un programa muestra su carta, insignia de peso, índice y migas', async ({ page }) => {
   await page.goto('/programas/unstuck-and-on-target/');
-  const volver = page.locator('.volver a');
-  await expect(volver).toHaveText('← Volver a Programas estudiados');
-  await expect(volver).toHaveAttribute('href', '/programas/');
-  expect((await volver.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+  const migas = page.getByRole('navigation', { name: 'Migas de pan' });
+  const enlaceSeccion = migas.getByRole('link', { name: 'Programas', exact: true });
+  await expect(enlaceSeccion).toHaveAttribute('href', '/programas/');
 
   await expect(page.getByRole('heading', { level: 1 })).not.toBeEmpty();
   for (const dato of ['Para qué', 'Edades', 'Quién lo aplica', 'Formato', 'Duración', 'En España', 'Qué se sabe']) {
@@ -26,6 +25,9 @@ test('la página de un programa muestra su carta, insignia de peso, índice y re
   }
   // La carta enlaza a la ficha del glosario a la que ayuda.
   await expect(page.locator('.carta a[href="/glosario/funciones-ejecutivas/"]')).toBeVisible();
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect((await enlaceSeccion.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
 });
 
 test('la portada de los programas tiene índice, insignias de peso, h3 mayor que el enlace y enlaces válidos', async ({ page, request }) => {

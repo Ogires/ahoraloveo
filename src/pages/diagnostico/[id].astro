@@ -1,15 +1,17 @@
 ---
 import { getCollection, getEntries } from 'astro:content';
 import ListaFuentes from '../../components/ListaFuentes.astro';
+import Migas from '../../components/Migas.astro';
 import NombreTermino from '../../components/NombreTermino.astro';
 import PieRevision from '../../components/PieRevision.astro';
 import TextoEnlazado from '../../components/TextoEnlazado.astro';
 import Base from '../../layouts/Base.astro';
+import { SITIO } from '../../config';
 import { enlazarEntidades } from '../../lib/enlazar';
 import { cargarEntidades } from '../../lib/entidades';
 import { AREAS, FORMATOS, TIPOS_HERRAMIENTA } from '../../lib/esquemas';
 import { exigirTodas } from '../../lib/referencias';
-import { tituloHerramienta } from '../../lib/seo';
+import { migasJsonLd, tituloHerramienta, type PasoMiga } from '../../lib/seo';
 import { primeraFrase } from '../../lib/tarjetas';
 
 export async function getStaticPaths() {
@@ -38,12 +40,18 @@ const apartados = [
   { id: 'como-se-interpreta', titulo: 'Cómo se interpreta', texto: d.como_se_interpreta },
   { id: 'limitaciones', titulo: 'Limitaciones', texto: d.limitaciones },
 ];
+const pasos: PasoMiga[] = [
+  { texto: 'Inicio', href: '/' },
+  { texto: 'Diagnóstico', href: '/diagnostico/' },
+  { texto: d.nombre, href: `/diagnostico/${herramienta.id}/` },
+];
 ---
 
 <Base titulo={tituloHerramienta(d.nombre, d.tipo)} descripcion={primeraFrase(d.que_es)}>
+  <script is:inline type="application/ld+json" slot="cabeza" set:html={JSON.stringify(migasJsonLd(pasos, SITIO.url))} />
   <article class="ficha" data-pagefind-body>
     {/* La navegación no se indexa, como en el glosario. */}
-    <p class="volver" data-pagefind-ignore><a href="/diagnostico/"><span aria-hidden="true">←</span> Volver a Diagnóstico</a></p>
+    <Migas pasos={pasos} />
     <header>
       <h1>{d.nombre}</h1>
       <p class="nombre-completo">{d.nombre_completo}{d.en_ingles && <> (<span lang="en">{d.en_ingles}</span>)</>}</p>
@@ -93,7 +101,6 @@ const apartados = [
 </Base>
 
 <style>
-  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
   .nombre-completo { font-size: 1.3125rem; }
   .carta { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem 2rem; margin: 0; }
   .carta .ancha { grid-column: 1 / -1; }

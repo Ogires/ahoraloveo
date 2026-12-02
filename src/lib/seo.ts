@@ -34,3 +34,23 @@ export function tituloTermino(termino: string, otro: string, nombreSitio: string
   const completo = `${termino} (${otro})`;
   return `${completo} | ${nombreSitio}`.length > 65 ? termino : completo;
 }
+
+export interface PasoMiga {
+  texto: string;
+  href?: string;
+  lang?: string;
+}
+
+// Datos estructurados BreadcrumbList (Schema.org) para las páginas de detalle.
+export function migasJsonLd(pasos: readonly PasoMiga[], sitio: string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: pasos.map((paso, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: paso.texto,
+      ...(paso.href ? { item: new URL(paso.href, sitio).href } : {}),
+    })),
+  };
+}

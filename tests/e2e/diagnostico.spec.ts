@@ -1,12 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-test('la ficha de una herramienta muestra su carta de datos, retorno y nombre inglés con lang="en"', async ({ page }) => {
+test('la ficha de una herramienta muestra su carta de datos, migas y nombre inglés con lang="en"', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/diagnostico/m-chat-r-f/');
-  const volver = page.locator('.volver a');
-  await expect(volver).toHaveText('← Volver a Diagnóstico');
-  await expect(volver).toHaveAttribute('href', '/diagnostico/');
-  expect((await volver.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+  const migas = page.getByRole('navigation', { name: 'Migas de pan' });
+  const enlaceSeccion = migas.getByRole('link', { name: 'Diagnóstico', exact: true });
+  await expect(enlaceSeccion).toHaveAttribute('href', '/diagnostico/');
 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('M-CHAT-R/F');
   await expect(page.locator('.nombre-completo span[lang="en"]')).toHaveText(
@@ -21,6 +20,9 @@ test('la ficha de una herramienta muestra su carta de datos, retorno y nombre in
   expect(Math.abs((formatoBox?.y ?? 0) - (duracionBox?.y ?? 999))).toBeLessThanOrEqual(2);
 
   await expect(page.getByRole('heading', { name: 'En niñas' })).toBeVisible();
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect((await enlaceSeccion.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
 
   await page.goto('/diagnostico/escala-autonoma/');
   await expect(page.locator('.nombre-completo [lang="en"]')).toHaveCount(0);

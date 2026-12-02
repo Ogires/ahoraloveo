@@ -142,12 +142,15 @@ test('los saltos de la A a la Z mantienen texto claro en modo oscuro', async ({ 
   await expect(letra).toHaveCSS('background-color', 'rgb(36, 33, 52)'); // #242134
 });
 
-test('en ficha móvil los enlaces de volver e índice miden al menos 44 px y los programas destacan su peso', async ({ page }) => {
+test('en ficha móvil los enlaces de las migas e índice miden al menos 44 px y los programas destacan su peso', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/glosario/meltdown/');
-  const volverBox = await page.locator('.volver a').boundingBox();
+  const migas = page.getByRole('navigation', { name: 'Migas de pan' });
+  await expect(migas.getByRole('link', { name: 'Glosario', exact: true })).toHaveAttribute('href', '/glosario/');
+  for (const enlace of await migas.getByRole('link').all()) {
+    expect((await enlace.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  }
   const indiceBox = await page.locator('.indice-pagina a').first().boundingBox();
-  expect(volverBox!.height).toBeGreaterThanOrEqual(44);
   expect(indiceBox!.height).toBeGreaterThanOrEqual(44);
   await expect(page.locator('.programas .peso[data-peso]').first()).toBeVisible();
 });

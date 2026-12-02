@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { incluirEnMapa, metaRobots, tituloHerramienta, tituloTermino } from '../../src/lib/seo';
+import { incluirEnMapa, metaRobots, migasJsonLd, tituloHerramienta, tituloTermino } from '../../src/lib/seo';
 
 describe('metaRobots', () => {
   it('devuelve noindex, follow para páginas no indexables incluso con la web publicada', () => {
@@ -54,5 +54,35 @@ describe('tituloTermino', () => {
     expect(
       tituloTermino('Hiper e hiposensibilidad', 'sensory hypersensitivity and hyposensitivity', 'Ahora lo veo'),
     ).toBe('Hiper e hiposensibilidad');
+  });
+});
+
+describe('migasJsonLd', () => {
+  it('genera un BreadcrumbList con URLs absolutas y posiciones correlativas', () => {
+    const pasos = [
+      { texto: 'Inicio', href: '/' },
+      { texto: 'Glosario', href: '/glosario/' },
+      { texto: 'Meltdown', href: '/glosario/meltdown/', lang: 'en' },
+    ];
+    expect(migasJsonLd(pasos, 'https://ahoraloveo.es')).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://ahoraloveo.es/' },
+        { '@type': 'ListItem', position: 2, name: 'Glosario', item: 'https://ahoraloveo.es/glosario/' },
+        { '@type': 'ListItem', position: 3, name: 'Meltdown', item: 'https://ahoraloveo.es/glosario/meltdown/' },
+      ],
+    });
+  });
+
+  it('omite item cuando un paso no lleva href', () => {
+    const pasos = [
+      { texto: 'Inicio', href: '/' },
+      { texto: 'Actual' },
+    ];
+    expect(migasJsonLd(pasos, 'https://ahoraloveo.es').itemListElement).toEqual([
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://ahoraloveo.es/' },
+      { '@type': 'ListItem', position: 2, name: 'Actual' },
+    ]);
   });
 });

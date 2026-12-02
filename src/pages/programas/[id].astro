@@ -3,13 +3,16 @@ import { getCollection, getEntries } from 'astro:content';
 import IndicePagina from '../../components/IndicePagina.astro';
 import InsigniaPeso from '../../components/InsigniaPeso.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
+import Migas from '../../components/Migas.astro';
 import NombreTermino from '../../components/NombreTermino.astro';
 import PieRevision from '../../components/PieRevision.astro';
 import TextoEnlazado from '../../components/TextoEnlazado.astro';
 import Base from '../../layouts/Base.astro';
+import { SITIO } from '../../config';
 import { enlazarEntidades } from '../../lib/enlazar';
 import { cargarEntidades } from '../../lib/entidades';
 import { exigirTodas } from '../../lib/referencias';
+import { migasJsonLd, type PasoMiga } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const programas = await getCollection('programas');
@@ -37,12 +40,18 @@ const enEstaPagina = [
   { id: 'que-preguntar', texto: 'Qué preguntar en consulta' },
   { id: 'fuentes', texto: 'Fuentes' },
 ];
+const pasos: PasoMiga[] = [
+  { texto: 'Inicio', href: '/' },
+  { texto: 'Programas', href: '/programas/' },
+  { texto: d.nombre, href: `/programas/${programa.id}/` },
+];
 ---
 
 <Base titulo={d.nombre} descripcion={d.para_que}>
+  <script is:inline type="application/ld+json" slot="cabeza" set:html={JSON.stringify(migasJsonLd(pasos, SITIO.url))} />
   <article class="ficha" data-pagefind-body>
     {/* La navegación no se indexa, como en el glosario. */}
-    <p class="volver" data-pagefind-ignore><a href="/programas/"><span aria-hidden="true">←</span> Volver a Programas estudiados</a></p>
+    <Migas pasos={pasos} />
     <header>
       <h1>{d.nombre}</h1>
       {d.en_ingles && <p class="nombre-original">En inglés: <span lang="en">{d.en_ingles}</span></p>}
@@ -103,7 +112,6 @@ const enEstaPagina = [
 </Base>
 
 <style>
-  .volver a { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 44px; }
   .nombre-original { font-size: 1.3125rem; color: var(--tinta-suave); }
   /* Columnas más anchas que en las herramientas: aquí los datos son frases. */
   .carta { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; margin: 0; }

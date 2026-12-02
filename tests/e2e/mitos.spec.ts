@@ -56,13 +56,12 @@ test('la tarjeta del mito se puede pulsar entera y abre la ficha', async ({ page
   await expect(page).toHaveURL(/\/mitos\/si-es-lista\/$/);
 });
 
-test('la página de un mito tiene retorno, etiqueta en variantes, enlaces externos marcados y dato debajo', async ({ page }) => {
+test('la página de un mito tiene migas, etiqueta en variantes, enlaces externos marcados y dato debajo', async ({ page }) => {
   const mito = leer('memoria-prodigiosa');
   await page.goto('/mitos/memoria-prodigiosa/');
-  const volver = page.locator('.volver a');
-  await expect(volver).toHaveText('← Volver a mitos');
-  await expect(volver).toHaveAttribute('href', '/mitos/');
-  expect((await volver.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+  const migas = page.getByRole('navigation', { name: 'Migas de pan' });
+  const enlaceSeccion = migas.getByRole('link', { name: 'Mitos', exact: true });
+  await expect(enlaceSeccion).toHaveAttribute('href', '/mitos/');
 
   await expect(page.locator('.se-suele-oir')).toHaveText('Se suele oír');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(`«${mito.mito}»`);
@@ -73,6 +72,9 @@ test('la página de un mito tiene retorno, etiqueta en variantes, enlaces extern
   for (const apartado of ['Por qué no es así', 'Qué podéis hacer', 'Fuentes']) {
     await expect(page.getByRole('heading', { level: 2, name: apartado })).toBeVisible();
   }
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect((await enlaceSeccion.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
 
   await page.goto('/mitos/ninas-calladas/');
   const enlaceExterno = page.locator('section[aria-labelledby="por-que"] a[href^="https://"]').first();
