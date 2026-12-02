@@ -1,0 +1,16 @@
+titulo: 'A randomized controlled trial of preschool-based joint attention intervention for children with autism'
+autoria: A. Kaale, L. Smith y E. Sponheim
+anio: 2012
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/21883204/
+doi: 10.1111/j.1469-7610.2011.02450.x
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de una intervención de atención conjunta en la escuela infantil (Noruega), 8 semanas
+  muestra: 61
+  edades: De 29 a 60 meses
+  porcentaje_ninas: 21 # 13 de 61 por resta de los 48 varones que da el resumen; sin análisis por sexo
+  resultados_por_sexo: false

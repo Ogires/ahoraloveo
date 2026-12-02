@@ -1,0 +1,16 @@
+titulo: 'Combining a Being Imitated Strategy With IBT Improves Basic Joint Attention Behaviors in Young Children With ASD'
+autoria: B. Spjut Janson, M. Heimann y F. S. Koch
+anio: 2021
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8777221/
+doi: 10.3389/fpsyt.2021.784991
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'ECA con sobres: ser imitado 3 meses más tratamiento conductual intensivo frente a solo tratamiento conductual intensivo, con seguimiento a los 15 meses, en Suecia'
+  muestra: 30
+  edades: De 24 a 48 meses al entrar (media de 40,9); 22 analizados
+  porcentaje_ninas: 17 # 5 de 30 (el texto dice 25 niños)
+  resultados_por_sexo: false

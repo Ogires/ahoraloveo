@@ -1,0 +1,16 @@
+titulo: 'Hybrid implementation model of community-partnered early intervention for toddlers with autism: a randomized trial'
+autoria: S. Y. Shire, Y. C. Chang, W. Shih y otros
+anio: 2017
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/27966784/
+doi: 10.1111/jcpp.12672
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de JASPER aplicado por auxiliares en aulas públicas de intervención temprana frente a lista de espera, 10 semanas
+  muestra: 113
+  edades: Niñas y niños pequeños (el resumen no da el rango)
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

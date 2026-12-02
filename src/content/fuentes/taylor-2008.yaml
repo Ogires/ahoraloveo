@@ -1,0 +1,16 @@
+titulo: 'Teaching children with autism to respond to and initiate bids for joint attention'
+autoria: B. A. Taylor y H. Hoch
+anio: 2008
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2521872/
+doi: 10.1901/jaba.2008.41-377
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Línea base múltiple con 3 niñas o niños: ayudas y refuerzo social para responder a la atención conjunta y para iniciarla. Solo el resumen'
+  muestra: 3
+  edades: Sin dato en el resumen
+  porcentaje_ninas: null # Solo el resumen: no da edades ni niñas
+  resultados_por_sexo: false

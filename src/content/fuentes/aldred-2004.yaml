@@ -1,0 +1,16 @@
+titulo: 'A new social communication intervention for children with autism: pilot randomised controlled treatment study suggesting effectiveness'
+autoria: C. Aldred, J. Green y C. Adams
+anio: 2004
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/15482502/
+doi: 10.1111/j.1469-7610.2004.00848.x
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado piloto de PACT frente a atención habitual, contacto mensual 6 meses y consolidación 6 meses
+  muestra: 28
+  edades: Niñas y niños con autismo (el resumen no da el rango; Aldred 2012 dice de 2 a 5 años)
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

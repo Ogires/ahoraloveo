@@ -1,0 +1,16 @@
+titulo: 'Outcomes of the World Health Organization''s Caregiver Skills Training Program for Eritrean and Ethiopian parents of autistic children in the United States'
+autoria: S. Dababnah, W. A. Zeleke, Y. Chung y otros
+anio: 2025
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/40583305/
+doi: 10.1177/13623613251351345
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Piloto sin grupo de comparación del entrenamiento de la OMS por videollamada con madres etíopes y eritreas en Estados Unidos
+  muestra: 25
+  edades: De 2 a 9 años (25 madres)
+  porcentaje_ninas: null # El resumen no da el sexo de las niñas y los niños
+  resultados_por_sexo: false

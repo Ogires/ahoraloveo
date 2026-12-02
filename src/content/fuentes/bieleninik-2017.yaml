@@ -1,0 +1,16 @@
+titulo: 'Effects of Improvisational Music Therapy vs Enhanced Standard Care on Symptom Severity Among Children With Autism Spectrum Disorder: The TIME-A Randomized Clinical Trial'
+autoria: L. Bieleninik, M. Geretsegger, K. Mössler y otros
+anio: 2017
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5817481/
+doi: 10.1001/jama.2017.9478
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'ECA multicéntrico con evaluador a ciegas (TIME-A, 9 países): musicoterapia improvisacional más atención mejorada frente a atención mejorada, 5 meses y seguimiento a los 12'
+  muestra: 364
+  edades: De 4 a 6 años y 11 meses (media de 5,4)
+  porcentaje_ninas: 17 # 62 de 364 (el texto dice 302 niños)
+  resultados_por_sexo: false

@@ -1,0 +1,15 @@
+titulo: '[A communication intervention in autism spectrum disorder by means of the programme ''More than Words''. A case study]'
+autoria: I. Baixauli-Fortea, N. Gascon-Herranz, M. de Carlos-Isla y otros
+anio: 2018
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: es
+url: https://pubmed.ncbi.nlm.nih.gov/29516457/
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Estudio de caso en tres fases (antes, durante y después) de Hanen «More Than Words» en España
+  muestra: 1
+  edades: El resumen no da la edad
+  porcentaje_ninas: 0 # Un niño (el resumen dice «un niño»)
+  resultados_por_sexo: false

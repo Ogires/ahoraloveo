@@ -1,0 +1,16 @@
+titulo: 'Combined social communication therapy at home and in education for young autistic children in England (PACT-G): a parallel, single-blind, randomised controlled trial'
+autoria: J. Green, K. Leadbitter, C. Ellis y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9630149/
+doi: 10.1016/S2215-0366(22)00029-3
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado simple ciego de PACT-G en casa y en la escuela frente a atención habitual, 6 meses con medida a los 12
+  muestra: 248
+  edades: De 2 a 11 años (media de 4,0)
+  porcentaje_ninas: 21 # 51 de 248 (el texto); sin análisis por sexo
+  resultados_por_sexo: false

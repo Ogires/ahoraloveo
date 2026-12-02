@@ -1,0 +1,16 @@
+titulo: 'Preschool-based social communication treatment for children with autism: 12-month follow-up of a randomized trial'
+autoria: A. Kaale, M. W. Fagerland, E. W. Martinsen y otros
+anio: 2014
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/24472253/
+doi: 10.1016/j.jaac.2013.09.019
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Seguimiento a 12 meses del ensayo de Kaale 2012
+  muestra: 61
+  edades: De 29 a 60 meses al empezar
+  porcentaje_ninas: 21 # 13 de 61 por resta de los 48 varones que da el resumen
+  resultados_por_sexo: false

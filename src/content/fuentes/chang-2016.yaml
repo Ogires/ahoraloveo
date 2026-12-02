@@ -1,0 +1,16 @@
+titulo: 'Preschool Deployment of Evidence-Based Social Communication Intervention: JASPER in the Classroom'
+autoria: Y. C. Chang, S. Y. Shire, W. Shih y otros
+anio: 2016
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/26936161/
+doi: 10.1007/s10803-016-2752-2
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de JASPER aplicado por el profesorado en 12 aulas frente a lista de espera, 3 meses con seguimiento de 1 mes
+  muestra: 66
+  edades: Preescolar (el resumen no da el rango)
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

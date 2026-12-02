@@ -1,0 +1,16 @@
+titulo: 'Social referencing training in children with autism spectrum disorder: A randomized controlled study'
+autoria: M. Sivaraman, J. Virues-Ortega, L. Maes-Dhaeyere y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/35647715/
+doi: 10.1002/jaba.935
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'ECA simple ciego con línea base múltiple dentro del grupo tratado: entrenamiento de la referencia social. Solo el resumen'
+  muestra: 25
+  edades: Sin dato en el resumen
+  porcentaje_ninas: null # Solo el resumen: no da edades ni niñas
+  resultados_por_sexo: false

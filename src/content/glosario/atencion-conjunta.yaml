@@ -34,11 +34,18 @@ que_hacer: >
   Si os preocupa, contadlo a su pediatra. Entre los 16 y los 30 meses hay un
   cuestionario de cribado, el [M-CHAT-R/F](/diagnostico/m-chat-r-f/). Pregunta,
   entre otras cosas, si mira hacia donde señaláis y si señala para enseñaros
-  algo. La atención conjunta se puede trabajar. La guía ESCAP explica que los
+  algo. La atención conjunta se puede trabajar. Dos revisiones, de 2016 y de
+  2026, encuentran que las intervenciones dirigidas a ella la mejoran, sobre
+  todo en las niñas y niños más pequeños. La guía ESCAP explica que los
   programas con más pruebas para niñas y niños pequeños enseñan a las familias
   a responder a sus señales. Así crean ocasiones para compartir la atención. La
-  guía de la SEPEAP cita dos, JASPER y PACT. Y ESCAP añade que
-  también sirven los momentos de cada día, no solo las sesiones.
+  guía de la SEPEAP cita dos, [JASPER](/programas/jasper/) y [PACT](/programas/pact/). Y ESCAP añade que
+  también sirven los momentos de cada día, no solo las sesiones. Para esos
+  momentos, el manual de la OMS para familias de niñas y niños con retrasos del
+  desarrollo propone algunas ideas. Poneos delante, a su altura, con el juego
+  entre vosotros. Ofrecedle dos o tres cosas que le gusten y seguid la que
+  elija. Comentad lo que mira, señalándolo, y esperad unos segundos en silencio,
+  sin hacerle preguntas.
 escenas:
   - edad: 16 meses
     lugar: en el salón de casa
@@ -67,5 +74,5 @@ escenas:
       para compartirlo son dos gestos que pueden darse menos.
     imagen: ../../assets/escenas/atencion-conjunta-2.webp
 relacionados: []
-fuentes: [nice-cg128, sepeap-tea-2023, escap-2021, burrows-2025]
-revisado: 2026-11-18
+fuentes: [nice-cg128, sepeap-tea-2023, escap-2021, burrows-2025, murza-2016, song-2026b, oms-cst-2022]
+revisado: 2026-12-02

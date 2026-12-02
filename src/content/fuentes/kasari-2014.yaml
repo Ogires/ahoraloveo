@@ -1,0 +1,16 @@
+titulo: 'Caregiver-mediated intervention for low-resourced preschoolers with autism: an RCT'
+autoria: C. Kasari, K. Lawton, W. Shih y otros
+anio: 2014
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4531276/
+doi: 10.1542/peds.2013-3229
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de JASPER mediado por la familia en casa frente a educación en grupo para familias con pocos recursos, 12 semanas
+  muestra: 112
+  edades: Preescolar (el resumen no da el rango)
+  porcentaje_ninas: null # El resumen no da el sexo; el texto completo no se puede descargar
+  resultados_por_sexo: false

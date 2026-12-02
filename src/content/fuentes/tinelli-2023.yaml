@@ -1,0 +1,16 @@
+titulo: 'Economic analysis of early intervention for autistic children: findings from four case studies in England, Ireland, Italy, and Spain'
+autoria: M. Tinelli, A. Roddy, M. Knapp y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10594363/
+doi: 10.1192/j.eurpsy.2023.2449
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Simulación económica de PACT a 6 años en Inglaterra, Irlanda, Italia y España con datos del ensayo inglés
+  muestra: 152
+  edades: Preescolar (datos de Green 2010)
+  porcentaje_ninas: 9 # Sin participantes propios: usa los 152 del ensayo de Green 2010 (14 niñas)
+  resultados_por_sexo: false

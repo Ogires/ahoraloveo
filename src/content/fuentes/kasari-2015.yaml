@@ -1,0 +1,16 @@
+titulo: 'Randomized comparative efficacy study of parent-mediated interventions for toddlers with autism'
+autoria: C. Kasari, A. Gulsrud, T. Paparella y otros
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4755315/
+doi: 10.1037/a0039080
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de JASPER mediado por la familia frente a psicoeducación para la familia, 10 semanas con seguimiento de 6 meses
+  muestra: 86
+  edades: De 22 a 36 meses (media de 31,5)
+  porcentaje_ninas: 19 # 16 de 86 (tabla 1 del xml: 8 y 8); sin análisis por sexo
+  resultados_por_sexo: false

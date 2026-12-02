@@ -1,0 +1,16 @@
+titulo: 'Feasibility and acceptability of Hanen(®) More Than Words program for migrant Australian families'
+autoria: J. Smith, S. J. Turner, R. Davenport y otros
+anio: 2026
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/42411240/
+doi: 10.1080/17549507.2026.2693244
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Estudio mixto participativo de viabilidad de Hanen «More Than Words» con familias migrantes en Australia, sin grupo de control
+  muestra: 15
+  edades: El resumen no da las edades (15 familias)
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

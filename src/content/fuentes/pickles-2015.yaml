@@ -1,0 +1,16 @@
+titulo: 'Treatment mechanism in the MRC preschool autism communication trial: implications for study design and parent-focussed therapy for children'
+autoria: A. Pickles, V. Harris, J. Green y otros
+anio: 2015
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/25039961/
+doi: 10.1111/jcpp.12291
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Análisis de mediación del ensayo de Green 2010
+  muestra: 152
+  edades: De 2 a 4 años
+  porcentaje_ninas: 9 # Mismo ensayo que Green 2010: 14 de 152
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Randomized controlled caregiver mediated joint engagement intervention for toddlers with autism'
+autoria: C. Kasari, A. C. Gulsrud, C. Wong y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2922697/
+doi: 10.1007/s10803-010-0955-5
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado frente a lista de espera de una intervención de atención conjunta mediada por la familia, 24 sesiones en 8 semanas
+  muestra: 38
+  edades: De 21 a 36 meses
+  porcentaje_ninas: 24 # 9 de 38 (texto: 29 varones y 9 niñas); sin análisis por sexo
+  resultados_por_sexo: false

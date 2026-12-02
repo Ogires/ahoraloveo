@@ -1,0 +1,64 @@
+nombre: PACT
+en_ingles: Paediatric Autism Communication Therapy (antes, Preschool Autism Communication Trial)
+para_que: Una terapia en la que la familia ve vídeos de sus propios juegos para aprender a responder a cómo se comunica su hija o hijo.
+edades: De 2 a 11 años en los estudios
+edad_desde: 2
+edad_hasta: 11
+quien: >
+  Logopedas con formación especial en el programa. Trabajan con la familia, no directamente con la niña
+  o el niño. En una versión, también con el personal de apoyo del colegio.
+formato: >
+  Individual, con cada familia, casi siempre en el centro. La familia juega con su hija o hijo, se
+  graba, y después lo ve con la terapeuta. En la versión para casa y colegio, una parte es a distancia.
+duracion: >
+  En el primer ensayo grande, 18 sesiones de 2 horas en un año: cada dos semanas durante 6 meses y una
+  al mes otros 6. Entre sesiones, media hora de práctica al día en casa. La versión para casa y colegio
+  dura 6 meses.
+en_espana: >
+  La guía de la SEPEAP, de pediatría, lo nombra junto a JASPER, y la guía europea ESCAP también. Un
+  estudio de 2023 calculó lo que costaría en España, con datos del ensayo inglés. Sin datos sobre su
+  uso en España, ni estudios con niñas y niños españoles.
+peso: sin-beneficio
+que_es: >
+  PACT es una terapia de comunicación del Reino Unido para niñas y niños autistas pequeños. La
+  terapeuta trabaja con la familia, no directamente con la niña o el niño. Parte de la idea de que
+  responderá mejor a un estilo de comunicación adaptado a cómo se comunica. Primero se busca que la
+  familia note sus señales y responda a tiempo. Después se añaden recursos como juegos que se repiten,
+  frases conocidas y pausas para dejarle su turno.
+como_es: >
+  La familia juega un rato con su hija o hijo mientras se graba. Luego lo ve con la terapeuta, que se
+  fija en los momentos en que la familia respondió a lo que la niña o el niño hacía. Por ejemplo, si él
+  empuja un coche hacia su madre, ella puede devolvérselo, decir «brum» y esperar a ver qué hace. Así la
+  familia aprende a seguir su ritmo. Entre una sesión y otra, practica en casa.
+que_encontraron: >
+  Un primer ensayo piloto, con 28 niñas y niños, vio mejoras. El ensayo grande, de 2010, comparó PACT con
+  la atención habitual en 152 niñas y niños de 2 a 4 años. Su medida principal era cuánto se notaban los
+  rasgos del autismo en una prueba de observación, y no mejoró más que en el otro grupo. Sí cambió cómo
+  respondía la familia, y la niña o el niño empezaba más a comunicarse con ella. Sus autores escribieron
+  que no podían recomendarlo para reducir los rasgos del autismo. Al volver a ver a 121 de ellos, con
+  10 años y medio de media, no había diferencias en el lenguaje. Con otra forma de puntuar la misma
+  prueba, los rasgos del autismo eran algo menos marcados en el grupo de PACT, contando todos esos años.
+
+  En India y Pakistán se probó una versión aplicada por personal sanitario no especialista, con 65 niñas y niños. Mejoró la forma de responder de la familia, y la niña o el niño empezaba más a comunicarse. Pero bajó
+  el tiempo en que compartían la atención. La
+  versión para casa y colegio, en 2022, se probó con 248 niñas y niños de 2 a 11 años. Su medida
+  principal, la misma que en 2010, tampoco cambió. Mejoraron la forma de responder de la familia y del
+  personal de apoyo, y la comunicación de la niña o el niño con ellos. También, el bienestar de la
+  familia y la conducta en casa y en el colegio.
+en_ninas: >
+  Pocas niñas. Había 14 entre 152 en el ensayo de 2010, y 51 entre 248 en el de 2022. Ningún estudio miró
+  los resultados de las niñas por separado.
+limitaciones: >
+  La mejora se ve sobre todo en el juego con la familia, que es lo que se trabaja. A los 13 meses costaba
+  más que la atención habitual y no salía rentable. El estudio de 2023 calcula que, con los años, sí
+  ahorraría gastos. En la versión de India y Pakistán, sus autores llaman efecto negativo a que bajara el
+  tiempo de atención compartida. Los del ensayo de 2022 avisan de que cambiar cómo se aplica puede hacer
+  que no funcione igual. Dos de ellos cobran como directores de una entidad sin ánimo de lucro que forma
+  en PACT.
+que_preguntar:
+  - ¿Qué cambiaría en cómo jugamos y hablamos con ella en casa?
+  - ¿Cómo sabremos si le ayuda, y en qué?
+  - ¿Hay alguien cerca con formación en este programa?
+relacionados: [atencion-conjunta]
+fuentes: [aldred-2004, green-2010, pickles-2015, pickles-2016, rahman-2016, green-2022, byford-2015, tinelli-2023, escap-2021, sepeap-tea-2023]
+revisado: 2026-12-02

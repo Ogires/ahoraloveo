@@ -1,0 +1,16 @@
+titulo: 'Parent-mediated communication-focused treatment in children with autism (PACT): a randomised controlled trial'
+autoria: J. Green, T. Charman, H. McConachie y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2890859/
+doi: 10.1016/S0140-6736(10)60587-9
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de PACT frente a atención habitual en tres centros del Reino Unido, 12 meses con medida a los 13
+  muestra: 152
+  edades: De 2 años a 4 años y 11 meses
+  porcentaje_ninas: 9 # 14 de 152 (tabla 1 del xml: 6 de 77 y 8 de 75); sin análisis por sexo
+  resultados_por_sexo: false

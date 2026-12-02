@@ -1,0 +1,16 @@
+titulo: 'An illustration of using multiple imputation versus listwise deletion analyses: the effect of Hanen''s "More than words" on parenting stress'
+autoria: R. G. Lieberman-Betz, P. Yoder, W. L. Stone y otros
+anio: 2014
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/25148059/
+doi: 10.1352/1944-7558-119.5.472
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Análisis de datos perdidos (estrés de las familias) del ensayo de Hanen de Carter 2011
+  muestra: 62 # la del ensayo de Carter 2011, que reanaliza; el resumen no da la cifra
+  edades: Niñas y niños pequeños con síntomas de autismo
+  porcentaje_ninas: null # El resumen no da N ni sexo (mismo ensayo que Carter 2011)
+  resultados_por_sexo: false

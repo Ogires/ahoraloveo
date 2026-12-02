@@ -1,0 +1,16 @@
+titulo: 'Script fading to promote unscripted bids for joint attention in children with autism'
+autoria: J. S. Pollard, A. M. Betz y T. S. Higbee
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3405932/
+doi: 10.1901/jaba.2012.45-387
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Línea base múltiple con 3 niñas o niños: guiones que se van quitando para iniciar la atención conjunta'
+  muestra: 3
+  edades: De 4 a 7 años (7, 4 y 4)
+  porcentaje_ninas: 33 # 1 de 3 (una niña de 4 años)
+  resultados_por_sexo: false

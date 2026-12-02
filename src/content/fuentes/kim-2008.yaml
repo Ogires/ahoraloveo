@@ -1,0 +1,16 @@
+titulo: 'The effects of improvisational music therapy on joint attention behaviors in autistic children: a randomized controlled study'
+autoria: J. Kim, T. Wigram y C. Gold
+anio: 2008
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/18592368/
+doi: 10.1007/s10803-008-0566-6
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'ECA con comparación dentro de cada niño: musicoterapia improvisacional frente a juego con juguetes. Solo el resumen'
+  muestra: 15
+  edades: 39 a 71 meses (por la ficha de la revisión Cochrane)
+  porcentaje_ninas: 13 # 2 de 15 al entrar y ninguna entre los 10 analizados (ficha de la revisión Cochrane); el resumen de PubMed no lo dice
+  resultados_por_sexo: false

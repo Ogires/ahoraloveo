@@ -1,0 +1,16 @@
+titulo: 'See what I see, do as I do: promoting joint attention and imitation in preschoolers with autism spectrum disorder'
+autoria: P. Warreyn y H. Roeyers
+anio: 2014
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/24104513/
+doi: 10.1177/1362361313493834
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'ECA con dos grupos emparejados de 18 niñas y niños: programa de baja intensidad que busca promover la atención conjunta y la imitación, frente a la atención habitual. Solo el resumen'
+  muestra: 36
+  edades: Preescolares (el resumen no da el rango)
+  porcentaje_ninas: null # Solo el resumen: no da edades (dice «preescolares») ni cuántas niñas
+  resultados_por_sexo: false

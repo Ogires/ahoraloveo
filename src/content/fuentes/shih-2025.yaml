@@ -1,0 +1,16 @@
+titulo: 'Caregiver strategies before intervention moderate caregiver fidelity and maintenance in RCT of JASPER intervention with autistic toddlers'
+autoria: W. Shih, A. Gulsrud y C. Kasari
+anio: 2025
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11889649/
+doi: 10.1002/jcv2.12247
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Análisis de moderación de la fidelidad de la familia en el ensayo de Kasari 2015
+  muestra: 86
+  edades: Media de 31,5 meses (de 22 a 36)
+  porcentaje_ninas: 19 # 16 de 86 como en Kasari 2015
+  resultados_por_sexo: false

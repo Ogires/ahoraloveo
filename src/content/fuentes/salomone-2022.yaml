@@ -1,0 +1,16 @@
+titulo: 'Pilot Randomized Controlled Trial of the WHO Caregiver Skills Training in Public Health Services in Italy'
+autoria: E. Salomone, M. Settanni, H. McConachie y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9508213/
+doi: 10.1007/s10803-021-05297-x
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado piloto simple ciego del entrenamiento de la OMS frente a atención habitual mejorada (una sesión de psicoeducación) en Italia, 3 meses con seguimiento de 3
+  muestra: 86
+  edades: De 24 a 60 meses (media de 44,8)
+  porcentaje_ninas: 22 # 19 de 86 (67 niños, tabla 1 del xml: 34 y 33 de 43); sin análisis por sexo
+  resultados_por_sexo: false

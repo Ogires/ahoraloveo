@@ -1,0 +1,55 @@
+nombre: Musicoterapia
+en_ingles: Music therapy, improvisational music therapy
+para_que: Sesiones de juego con música, con una musicoterapeuta, que buscan mejorar la comunicación y la relación con los demás.
+edades: De 2 a 12 años en casi todos los estudios
+edad_desde: 2
+edad_hasta: 12
+quien: Musicoterapeutas con titulación.
+formato: >
+  Individual, en una consulta, en la escuela infantil o en casa, a veces con la familia en la sesión.
+  Algunos estudios la hicieron en grupo.
+duracion: >
+  En el ensayo más grande, sesiones de 30 minutos durante 5 meses, una o tres por semana.
+en_espana: >
+  La guía española de práctica clínica para atención primaria, de 2025, quitó la musicoterapia de una de
+  sus recomendaciones porque no había pruebas que la apoyaran. En la revisión Cochrane, el único estudio
+  español es con personas adultas. Sin datos sobre su uso en España con niñas y niños.
+peso: sin-beneficio
+que_es: >
+  La musicoterapia usa la música para trabajar la comunicación y la relación. La más estudiada en el
+  autismo es la improvisada. La musicoterapeuta sigue lo que le interesa a la niña o el niño, y crea con
+  él actividades de música compartida, cantando o tocando. Mirarse, esperar el turno o compartir la
+  atención aparecen dentro de la música que hacen juntos, sin practicarlos por separado.
+como_es: >
+  La musicoterapeuta responde con música a lo que hace la niña o el niño. Por ejemplo, si ella da golpes
+  en un tambor, la terapeuta sigue su ritmo con la guitarra, lo imita o lo acompaña, y espera a ver si
+  ella sigue. Poco a poco, el juego con la música se convierte en algo que hacen entre las dos.
+que_encontraron: >
+  El ensayo más grande, de 2017, sorteó a 364 niñas y niños de 4 a 6 años en 9 países. Comparó la
+  musicoterapia con la atención habitual más tres sesiones de orientación para las familias. Su medida
+  principal fueron los rasgos de comunicación social en una prueba de observación, con evaluadoras que no
+  sabían el grupo. A los 5 meses habían mejorado lo mismo en los dos grupos. Tampoco hubo diferencias en
+  el cuestionario que rellenaban las familias. Este ensayo no midió la atención conjunta.
+
+  Algunos estudios pequeños sí la midieron, grabando las sesiones. En uno, con 10 niños analizados, hubo
+  más atención conjunta en las sesiones de música que en las de juego con juguetes. En otro, con 17 niñas
+  y niños de 6 a 9 años en grupo, hubo más atención conjunta con los compañeros que en un grupo sin
+  música. La revisión Cochrane de 2022, con 26 estudios y 1.165 participantes, no encontró al terminar
+  una diferencia clara en la relación con los demás ni en la comunicación sin palabras. Sí vio, con una
+  certeza moderada, más probabilidad de una mejora general.
+en_ninas: >
+  Pocas niñas. En el ensayo de 2017 había 62 entre 364. En el de grupo, 4 entre 17. En el que comparó
+  con el juego con juguetes, 2 al empezar y ninguna entre quienes se analizaron. Ningún estudio miró los
+  resultados de las niñas por separado.
+limitaciones: >
+  Los estudios que miden la atención conjunta son pequeños y la miden dentro de la propia sesión de
+  música. Los autores del ensayo grande creen que la terapia y el seguimiento quizá fueron cortos. Cuatro
+  de los seis autores de la revisión Cochrane son musicoterapeutas, y tres participaron en el ensayo
+  grande. La guía europea ESCAP dice que las pruebas sobre la música son muy débiles.
+que_preguntar:
+  - ¿Qué objetivo concreto tendría, y cómo sabremos si se nota fuera de las sesiones?
+  - ¿Quien la da tiene titulación en musicoterapia y experiencia con niñas y niños autistas?
+  - ¿Cuántas sesiones serían, y cuánto cuestan?
+relacionados: [atencion-conjunta]
+fuentes: [bieleninik-2017, crawford-2017, kim-2008, lagasse-2014, geretsegger-2022, escap-2021, gpc-tea-2025]
+revisado: 2026-12-02

@@ -1,0 +1,16 @@
+titulo: 'Teaching Caregivers to Support Social Communication: Results From a Randomized Clinical Trial of Autistic Toddlers'
+autoria: M. Y. Roberts, Y. S. Stern, J. Grauzer y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10023141/
+doi: 10.1044/2022_AJSLP-22-00133
+comprobado: 2026-12-02
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: ECA de un híbrido de enseñanza de lenguaje (EMT) y JASPER, 2 sesiones por semana en casa durante 6 meses, frente a manejo de conducta; evaluador a ciegas en la medida principal
+  muestra: 120
+  edades: De 24 a 36 meses
+  porcentaje_ninas: 23 # 28 de 120 por la tabla 1 (15 de 58 y 13 de 62)
+  resultados_por_sexo: false

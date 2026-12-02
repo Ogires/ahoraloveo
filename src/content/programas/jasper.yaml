@@ -1,0 +1,71 @@
+nombre: JASPER
+en_ingles: Joint Attention, Symbolic Play, Engagement and Regulation
+para_que: Un programa de juego para que la niña o el niño comparta más la atención y el juego, aplicado por terapeutas, la familia o el profesorado.
+edades: De 1 a 8 años en los estudios
+edad_desde: 1
+edad_hasta: 8
+quien: >
+  Terapeutas con formación en el programa. También la familia o el profesorado de infantil, a quienes
+  una persona formada enseña y acompaña mientras juegan.
+formato: >
+  Individual y con juego. A veces la terapeuta juega con la niña o el niño. Otras veces guía a la familia
+  o a la maestra mientras juegan, en casa, en la consulta o en el aula.
+duracion: >
+  Varía mucho. Con familias, 24 sesiones de 45 minutos en 8 semanas en un ensayo, y dos sesiones de
+  30 minutos por semana durante 10 semanas en otro. En el colegio, una hora al día durante 4 meses.
+en_espana: >
+  La guía de la SEPEAP, de pediatría, lo nombra entre los programas que enseñan a las familias a
+  responder a las señales de su hija o hijo. La guía europea ESCAP, traducida al castellano, lo cuenta
+  entre los más estudiados. Sin datos sobre su uso en España, ni estudios con niñas y niños españoles.
+peso: ensayo
+que_es: >
+  JASPER es un programa de juego para niñas y niños autistas pequeños. Su nombre en inglés resume lo que
+  trabaja: la atención conjunta, el juego simbólico, el juego compartido y la regulación. Busca que la
+  niña o el niño pase más rato jugando con otra persona, pendientes los dos de lo mismo. Mezcla métodos
+  del desarrollo, como seguir su interés, con técnicas del análisis de conducta aplicado. Lo aplica una
+  terapeuta o, con su guía, la familia o el profesorado.
+como_es: >
+  La persona adulta se sienta cerca, a su altura, y juega con lo que la niña o el niño elige. Imita lo
+  que hace, pone palabras a su juego y repite y amplía lo que dice. Desde ahí propone pasos pequeños:
+  si está apilando bloques, puede añadir uno y esperar a que ponga el siguiente. Es la persona adulta
+  quien se acerca y busca su mirada. Usa técnicas del análisis de conducta, pero con premios naturales,
+  como seguir jugando, y turnos seguidos en vez de ejercicios sueltos. Cuando lo aplica la familia, una
+  persona formada la acompaña y le da indicaciones mientras juega.
+que_encontraron: >
+  Frente a esperar o a recibir solo información, los ensayos encuentran más juego compartido con quien
+  aprendió el programa. En uno de 2010, con 38 familias de niñas y niños de 21 a 36 meses, aumentó el
+  rato que jugaban juntos. Pero no aumentaron las veces que la niña o el niño iniciaba la atención
+  conjunta. En otro de 2015, con 86 familias, el juego compartido mejoró mucho más que con unas charlas
+  para la familia, también con la maestra en clase. Fue lo único que se mantuvo después. Con bebés de 12
+  a 22 meses y sus familias, en un ensayo de 2024 con 80, el juego compartido con la familia mejoró más
+  con JASPER. La atención conjunta, medida en una prueba aparte, mejoró más con las charlas. En aulas de
+  infantil, dos ensayos con 66 y 113 niñas y niños vieron más juego compartido, más atención conjunta y
+  mejor juego que con la lista de espera. En Noruega, un ensayo con 61 niñas y niños de 2 a 5 años
+  probó otra intervención de atención conjunta, aplicada por maestras de escuela infantil. Iniciaron
+  más la atención conjunta con ellas y jugaron más rato con sus madres. Al año la mejora seguía, pero
+  no en el lenguaje.
+
+  Los ensayos más grandes lo comparan con otro tratamiento, la enseñanza por ensayos repetidos. En uno
+  de 2023, con 164 niñas y niños de infantil con poco lenguaje, el lenguaje mejoró igual con los dos.
+  En los seis meses siguientes, el juego y el lenguaje avanzaron más con los ensayos repetidos. En otro
+  de 2025, con 194 de 5 a 8 años que hablaban muy poco, dio igual empezar por uno o por otro. Y en un
+  ensayo de 2023, enseñar a 120 familias una versión unida a un método de lenguaje no mejoró la
+  comunicación más que un curso sobre la conducta. Una revisión de 2021 lo ve prometedor para lo que se
+  trabaja en las sesiones, y dice que falta saber si ayuda en más cosas.
+en_ninas: >
+  Pocas niñas. Había 9 entre 38 en el ensayo de 2010, 13 entre 61 en el noruego, 27 entre 164 en el de
+  2023 y 40 entre 194 en el de 2025. Ningún estudio miró los resultados de las niñas por separado.
+limitaciones: >
+  La mejora se ve sobre todo en el juego con la persona que aprendió el programa. Se sabe menos de si
+  llega a otras situaciones y si dura. La revisión de 2021 encontró que ningún estudio cumplía todos los
+  criterios de calidad, y que casi todo lo que se medía era lo mismo que se trabajaba. Quienes crearon el
+  programa firman muchos de los ensayos y cobran parte de lo que se vende del manual. La guía británica
+  NICE no nombra programas: propone valorar una intervención de comunicación social basada en el juego,
+  con la familia y el profesorado.
+que_preguntar:
+  - ¿Quién lo aplicaría, y podríamos aprenderlo nosotros para jugar así en casa?
+  - ¿Qué objetivo concreto tendría, y cómo sabremos si se nota fuera de las sesiones?
+  - ¿Cuántas sesiones serían, y cuánto cuestan?
+relacionados: [atencion-conjunta]
+fuentes: [kasari-2010, kasari-2015, gulsrud-2024, chang-2016, shire-2017, kaale-2012, kaale-2014, kasari-2023, kasari-2025, roberts-2023, waddington-2021, kasari-2014, shih-2025, escap-2021, sepeap-tea-2023, nice-cg170]
+revisado: 2026-12-02
