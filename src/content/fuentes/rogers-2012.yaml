@@ -1,0 +1,16 @@
+titulo: 'Effects of a brief Early Start Denver model (ESDM)-based parent intervention on toddlers at risk for autism spectrum disorders: a randomized controlled trial'
+autoria: S. J. Rogers, A. Estes, C. Lord y otros
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3487718/
+doi: 10.1016/j.jaac.2012.08.003
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado en tres sedes de P-ESDM de 12 semanas (1 hora semanal de contacto) frente a atención habitual; tres autores cobran regalías
+  muestra: 98
+  edades: De 14 a 24 meses
+  porcentaje_ninas: 22 # unas 22 de 98, por los varones de la tabla 1 del xml (37 de 49 y 39 de 49; el porcentaje impreso del segundo no cuadra); sin análisis por sexo
+  resultados_por_sexo: false

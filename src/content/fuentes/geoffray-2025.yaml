@@ -1,0 +1,16 @@
+titulo: 'Early Start Denver Model effectiveness in young autistic children: a large multicentric randomised controlled trial in two European countries'
+autoria: M. M. Geoffray, M. J. Oreve, L. Jurek y otros
+anio: 2025
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12142086/
+doi: 10.1136/bmjment-2024-301424
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado multicéntrico (diseño de Zelen modificado) de ESDM (12 horas semanales programadas, 9,6 reales) más atención habitual frente a atención habitual sola, 24 meses, en Francia y Bélgica; autoría independiente de quien creó el modelo
+  muestra: 180 # 177 analizadas
+  edades: De 19 a 36 meses (resumen); los criterios dicen de 15 a 36 meses
+  porcentaje_ninas: 18 # 31 de 177 (13 de 60 y 18 de 117, tabla 1 del xml); sin análisis por sexo
+  resultados_por_sexo: false

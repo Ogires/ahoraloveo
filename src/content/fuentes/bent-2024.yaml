@@ -1,0 +1,16 @@
+titulo: 'Predictors of Developmental and Adaptive Behaviour Outcomes in Response to Early Intensive Behavioural Intervention and the Early Start Denver Model'
+autoria: C. Bent, S. Glencross, K. McKinnon y otros
+anio: 2024
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11286629/
+doi: 10.1007/s10803-023-05993-w
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Dos grupos emparejados en Australia, G-ESDM frente a intervención conductual intensiva, sin aleatorizar; predictores de respuesta'
+  muestra: 82
+  edades: Preescolares, media de 31,6 meses en G-ESDM
+  porcentaje_ninas: 20.7 # 17 niñas de 82 en la muestra retenida (11 en G-ESDM y 6 en EIBI, tabla 1)
+  resultados_por_sexo: true

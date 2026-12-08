@@ -1,0 +1,16 @@
+titulo: 'A Multisite Randomized Controlled Two-Phase Trial of the Early Start Denver Model Compared to Treatment as Usual'
+autoria: S. J. Rogers, A. Estes, C. Lord y otros
+anio: 2019
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12088912/
+doi: 10.1016/j.jaac.2019.01.004
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado simple ciego en tres universidades de ESDM (27 meses) frente a intervenciones de la comunidad; tres autores cobran regalías del manual
+  muestra: 118
+  edades: De 14 a 24 meses al cribado
+  porcentaje_ninas: 22 # 26 de 118 (14 en ESDM y 12 en comunidad, tabla 1 del xml); sin análisis por sexo
+  resultados_por_sexo: false

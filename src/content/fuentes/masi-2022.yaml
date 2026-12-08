@@ -1,0 +1,16 @@
+titulo: 'Dissemination of Early Intervention Program for Preschool Children on the Autism Spectrum into Community Settings: An Evaluation'
+autoria: A. Masi, S. I. Azim, F. Khan y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8909550/
+doi: 10.3390/ijerph19052555
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'G-ESDM en dos tipos de escuela infantil en Australia, no aleatorizado'
+  muestra: 47
+  edades: De 34 a 64 meses
+  porcentaje_ninas: 27.7 # 13 niñas de 47 (tabla 1)
+  resultados_por_sexo: true

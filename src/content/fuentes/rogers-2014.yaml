@@ -1,0 +1,16 @@
+titulo: 'Autism treatment in the first year of life: a pilot study of infant start, a parent-implemented intervention for symptomatic infants'
+autoria: S. J. Rogers, L. Vismara, A. L. Wagner y otros
+anio: 2014
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4951093/
+doi: 10.1007/s10803-014-2202-y
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Piloto no aleatorizado de Infant Start (12 sesiones semanales de una hora) con 7 bebés y cuatro grupos de comparación de una cohorte de hermanos; sin datos de conflictos de interés en el texto
+  muestra: 7
+  edades: Entre 7 y 15 meses (resumen de PubMed); 9 a 15 en el texto
+  porcentaje_ninas: 29 # 2 niñas y 5 niños (tabla 1 del xml); sin análisis por sexo
+  resultados_por_sexo: false

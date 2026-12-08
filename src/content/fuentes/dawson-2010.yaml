@@ -1,0 +1,16 @@
+titulo: 'Randomized, controlled trial of an intervention for toddlers with autism: the Early Start Denver Model'
+autoria: G. Dawson, S. Rogers, J. Munson y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4951085/
+doi: 10.1542/peds.2009-0958
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado de ESDM (2 años) frente a evaluación y derivación a los servicios de la comunidad; las dos primeras autoras cobran regalías del manual
+  muestra: 48
+  edades: De 18 a 30 meses al entrar
+  porcentaje_ninas: 22 # razón niños:niñas de 3,5:1 (texto); sin cifra y sin análisis por sexo
+  resultados_por_sexo: false

@@ -28,7 +28,7 @@ Cada programa tiene un `peso`, de esta lista. En la página y en la ficha se dic
 | `sin-estudios` | No hay estudios controlados | Se usa, pero nadie lo ha comparado con otra cosa |
 | `sin-beneficio` | Los estudios no encuentran beneficio | Los ensayos o las revisiones no ven mejora frente al grupo de comparación, o solo en la tarea entrenada |
 
-Si los resultados son mixtos, manda lo que digan las revisiones. Si no las hay, el ensayo más grande. «Qué encontraron» explica los matices.
+Si los resultados son mixtos, manda la medida principal del ensayo más grande que compara el programa con otro grupo, aunque alguna revisión vea mejoras en medidas concretas. Así se decidió en la integración sensorial, PACT, la musicoterapia y el modelo Denver. Si no hay un ensayo grande, mandan las revisiones. «Qué encontraron» explica los matices y lo que dicen las revisiones.
 
 ## Ejemplos
 

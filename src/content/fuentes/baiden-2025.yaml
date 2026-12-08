@@ -1,0 +1,16 @@
+titulo: 'The Social Validity of Behavioral Interventions: Seeking Input from Autistic Adults'
+autoria: K. M. P. Baiden, Z. J. Williams, R. K. Schuck y otros
+anio: 2025
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11933200/
+doi: 10.1007/s10803-024-06297-3
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Encuesta en línea a personas autistas adultas sobre las metas y las prácticas de la intervención conductual'
+  muestra: 235
+  edades: Adultos autistas, media de 34 años
+  porcentaje_ninas: null # Son adultos: 120 mujeres de 235 (l. 32). El campo habla de niñas
+  resultados_por_sexo: false

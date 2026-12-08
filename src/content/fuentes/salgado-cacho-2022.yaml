@@ -1,0 +1,16 @@
+titulo: 'Intensive Family Intervention as Support for Professional Treatment: Evolution of Symptoms in a Diagnosed Case of Autism Spectrum Disorder'
+autoria: J. M. Salgado-Cacho, M. D. P. Moreno-Jiménez, M. L. Ríos-Rodríguez
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8946976/
+doi: 10.3390/children9030400
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Caso único: un niño con atención temprana y un programa intensivo con la familia en España'
+  muestra: 1
+  edades: 22 meses al consultar
+  porcentaje_ninas: 0 # Un niño (l. 29)
+  resultados_por_sexo: false

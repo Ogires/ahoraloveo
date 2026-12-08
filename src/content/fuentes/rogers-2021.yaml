@@ -1,0 +1,16 @@
+titulo: 'A Multisite Randomized Controlled Trial Comparing the Effects of Intervention Intensity and Intervention Style on Outcomes for Young Children With Autism'
+autoria: S. J. Rogers, P. Yoder, A. Estes y otros
+anio: 2021
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8057785/
+doi: 10.1016/j.jaac.2020.06.013
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo aleatorizado en tres universidades, ESDM frente a enseñanza por ensayos discretos (EIBI), 15 o 25 horas semanales durante 12 meses, sin grupo sin tratamiento; Rogers cobra regalías
+  muestra: 87
+  edades: Media de 23,4 meses
+  porcentaje_ninas: 24 # 21 de 87 (tabla 2 del xml); sin análisis por sexo
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Long-Term Outcomes of Early Intervention in 6-Year-Old Children With Autism Spectrum Disorder'
+autoria: A. Estes, J. Munson, S. J. Rogers y otros
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4475272/
+doi: 10.1016/j.jaac.2015.04.005
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Seguimiento a los 6 años del ensayo de Dawson 2010, con evaluadores que no conocían el grupo; 39 de los 48 (21 ESDM y 18 comunidad)
+  muestra: 39
+  edades: Unos 6 años (media de 72,9 meses); 18 a 30 meses al entrar
+  porcentaje_ninas: 23 # 9 niñas y 30 niños (5 en ESDM y 4 en comunidad), texto; sin análisis por sexo
+  resultados_por_sexo: false

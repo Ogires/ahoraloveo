@@ -1,0 +1,16 @@
+titulo: 'Outcomes of children receiving Group-Early Start Denver Model in an inclusive versus autism-specific setting: A pilot randomized controlled trial'
+autoria: G. Vivanti, C. Dissanayake, E. Duncan y otros
+anio: 2019
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/30296845/
+doi: 10.1177/1362361318801341
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ensayo piloto aleatorizado de G-ESDM en aula inclusiva frente a aula solo de niñas y niños con autismo, un curso escolar; todos reciben G-ESDM
+  muestra: 44
+  edades: Preescolares
+  porcentaje_ninas: null # Solo el resumen, sin dato
+  resultados_por_sexo: false

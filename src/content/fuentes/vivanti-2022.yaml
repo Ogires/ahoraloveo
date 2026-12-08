@@ -1,0 +1,16 @@
+titulo: 'Characteristics of children on the autism spectrum who benefit the most from receiving intervention in inclusive versus specialised early childhood education settings'
+autoria: G. Vivanti, C. Bent, K. Capes y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9826059/
+doi: 10.1002/aur.2815
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: Ampliación del ensayo de Vivanti 2019 (G-ESDM en aula inclusiva frente a específica) con análisis de moderadores; todos reciben G-ESDM; Vivanti cobra regalías del libro
+  muestra: 58
+  edades: Preescolares
+  porcentaje_ninas: 34 # 20 de 58 (8 y 12, tabla 1 del xml); sin análisis por sexo
+  resultados_por_sexo: false

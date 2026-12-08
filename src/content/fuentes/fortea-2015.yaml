@@ -1,0 +1,16 @@
+titulo: 'Assessment of the efficacy of a program to improve the social communication and behavior of young children with autism spectrum disorders'
+autoria: M. del S. Fortea, M. O. Escandell y J. J. Castro
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://revistas.ucm.es/index.php/RLOG/article/view/58624
+doi: 10.5209/rlog.58624
+comprobado: 2026-12-04
+temas: [atencion-conjunta, programas]
+estudio:
+  diseno: 'Programa combinado de atención temprana (ABA intensiva, ESDM, TEACCH, comunicación aumentativa y formación de las familias) en Gran Canaria, antes y después, sin grupo de comparación'
+  muestra: 28
+  edades: De 17 a 74 meses
+  porcentaje_ninas: 7.1 # 2 niñas de 28 (l. 165)
+  resultados_por_sexo: false
