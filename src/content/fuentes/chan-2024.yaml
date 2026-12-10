@@ -1,0 +1,16 @@
+titulo: 'Enhancing emotion recognition in young autistic children with or without attention-deficit/hyperactivity disorder in Hong Kong using a Chinese App version of The Transporters'
+autoria: J. K. Chan, T. C. Cheung, C. W. Chan y otros
+anio: 2024
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/37522637/
+doi: 10.1177/13623613231187176
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'The Transporters en aplicación, en Hong Kong: 48 niñas y niños autistas con la aplicación, 24 autistas de comparación y 23 sin autismo'
+  muestra: 95
+  edades: 'De 4 a 6 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

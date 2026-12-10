@@ -1,0 +1,16 @@
+titulo: 'Exploring the social impact of being a typical peer model for included children with autism spectrum disorder'
+autoria: J. Locke, E. Rotheram-Fuller y C. Kasari
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/22215436/
+doi: 10.1007/s10803-011-1437-0
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Análisis de los compañeros que hicieron de modelo en el ensayo de Kasari 2012 (60 niñas y niños con autismo y sus compañeros de clase)'
+  muestra: 60
+  edades: 'De 6 a 11 años (niñas y niños con autismo del ensayo)'
+  porcentaje_ninas: null # análisis secundario; el resumen no da el sexo
+  resultados_por_sexo: false

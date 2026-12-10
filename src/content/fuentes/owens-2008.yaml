@@ -1,0 +1,16 @@
+titulo: 'LEGO therapy and the social use of language programme: an evaluation of two social skills interventions for children with high functioning autism and Asperger Syndrome'
+autoria: G. Owens, Y. Granader, A. Humphrey y otros
+anio: 2008
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/18566882/
+doi: 10.1007/s10803-008-0590-6
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Asignación al azar entre terapia LEGO y SULP (16 y 15, según Narzisi 2021) y un grupo sin intervención sin asignar; 1 hora a la semana durante 18 semanas'
+  muestra: 31 # muestra: los 31 asignados al azar; el grupo sin intervención se suma aparte
+  edades: 'De 6 a 11 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

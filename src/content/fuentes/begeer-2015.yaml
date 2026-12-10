@@ -1,0 +1,16 @@
+titulo: 'Effects and Moderators of a Short Theory of Mind Intervention for Children with Autism Spectrum Disorder: A Randomized Controlled Trial'
+autoria: S. Begeer, P. Howlin, E. Hoddenbach y otros
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/25847054/
+doi: 10.1002/aur.1489
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado del Mini-ToM frente a lista de espera; seguimiento a 6 meses solo del grupo con tratamiento y según las familias'
+  muestra: 97
+  edades: 'De 7 a 12 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

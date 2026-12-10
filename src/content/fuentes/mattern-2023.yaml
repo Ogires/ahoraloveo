@@ -1,0 +1,16 @@
+titulo: 'Sex differences in social and emotional insight in youth with and without autism'
+autoria: H. Mattern, M. Cola, K. G. Tena y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9985847/
+doi: 10.1186/s13229-023-00541-w
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Estudio transversal con cuatro grupos emparejados (16 niñas y 16 niños autistas, y otros tantos sin autismo): comprensión social y emocional en entrevistas'
+  muestra: 64
+  edades: 'De 5 a 17 años según el resumen (6,75 a 13,6 en la tabla 1)'
+  porcentaje_ninas: 50 # 32 de 64
+  resultados_por_sexo: true

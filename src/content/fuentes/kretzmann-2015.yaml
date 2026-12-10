@@ -1,0 +1,16 @@
+titulo: 'Improving peer engagement of children with autism on the school playground: a randomized controlled trial'
+autoria: M. Kretzmann, W. Shih y C. Kasari
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/25526832/
+doi: 10.1016/j.beth.2014.03.006
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Remaking Recess frente a lista de espera en 4 colegios'
+  muestra: 24
+  edades: 'Primaria (el resumen no da la edad)'
+  porcentaje_ninas: 25 # 6 niñas de 24 (2 en el grupo inmediato y 4 en la lista de espera)
+  resultados_por_sexo: false

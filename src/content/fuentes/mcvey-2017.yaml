@@ -1,0 +1,16 @@
+titulo: 'Brief Report: Does Gender Matter in Intervention for ASD? Examining the Impact of the PEERS(®) Social Skills Intervention on Social Behavior Among Females with ASD'
+autoria: A. J. McVey, H. Schiltz, A. Haendel y otros
+anio: 2017
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/28391452/
+doi: 10.1007/s10803-017-3121-5
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Análisis por sexo de la respuesta a PEERS en adolescentes y jóvenes adultos'
+  muestra: 177
+  edades: 'Adolescentes y jóvenes adultos'
+  porcentaje_ninas: null # el resumen no da cuántas son mujeres
+  resultados_por_sexo: true

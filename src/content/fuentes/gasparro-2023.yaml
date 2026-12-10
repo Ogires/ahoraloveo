@@ -1,0 +1,16 @@
+titulo: 'The Effect of the Secret Agent Society Group Program on Parent-Teacher Agreement Regarding Children''s Social Emotional Functioning'
+autoria: S. Gasparro, S. Bennett, K. Wyka y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10136208/
+doi: 10.3390/bs13040322
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Análisis del acuerdo entre familias y docentes en el ensayo de Secret Agent Society de Temkin 2022'
+  muestra: 89
+  edades: 'De 8 a 12 años'
+  porcentaje_ninas: 23.6 # 68 niños y 21 niñas (texto)
+  resultados_por_sexo: false

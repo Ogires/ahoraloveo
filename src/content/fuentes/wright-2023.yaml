@@ -1,0 +1,16 @@
+titulo: 'I-SOCIALISE: Results from a cluster randomised controlled trial investigating the social competence and isolation of children with autism taking part in LEGO(®) based therapy (''Play Brick Therapy'') clubs in school environments'
+autoria: B. Wright, E. Kingsley, C. Cooper y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10576908/
+doi: 10.1177/13623613231159699
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado por colegios de la terapia con LEGO frente a apoyo habitual; la medida principal es del profesorado, que sabía el grupo; una coautora escribió el manual y dirige una empresa que forma'
+  muestra: 250
+  edades: 'De 7 a 15 años'
+  porcentaje_ninas: 22.4 # 56 de 250 (25 y 31), tabla 1 del xml; el sexo es covariable, sin análisis aparte
+  resultados_por_sexo: false

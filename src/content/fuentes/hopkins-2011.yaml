@@ -1,0 +1,16 @@
+titulo: 'Avatar assistant: improving social skills in students with an ASD through a computer-based intervention'
+autoria: I. M. Hopkins, M. W. Gower, T. A. Perez y otros
+anio: 2011
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/21287255/
+doi: 10.1007/s10803-011-1179-z
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de FaceSay; el resumen no nombra el programa de comparación'
+  muestra: 49
+  edades: 'Edad escolar'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Theory of Mind training in children with autism: a randomized controlled trial'
+autoria: S. Begeer, C. Gevers, P. Clifford y otros
+anio: 2011
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3134713/
+doi: 10.1007/s10803-010-1121-9
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado del ToM-training de 16 sesiones frente a lista de espera; 36 analizados'
+  muestra: 40
+  edades: 'De 8 a 13 años'
+  porcentaje_ninas: 8.3 # 3 de 36 analizados (1 y 2), tabla 1 del xml; sin análisis por sexo
+  resultados_por_sexo: false

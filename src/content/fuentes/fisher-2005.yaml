@@ -1,0 +1,16 @@
+titulo: 'A training study of theory of mind and executive function in children with autistic spectrum disorders'
+autoria: N. Fisher y F. Happé
+anio: 2005
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/16283087/
+doi: 10.1007/s10803-005-0022-9
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Entrenamiento individual en teoría de la mente (10), en funciones ejecutivas (10) o ninguno (7), de 5 a 10 días; seguimiento a 2 meses'
+  muestra: 27
+  edades: 'No consta en el resumen (6 a 15 años según Begeer 2011)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

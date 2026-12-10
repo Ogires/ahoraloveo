@@ -1,0 +1,16 @@
+titulo: 'Brief Report: A Novel Digital Therapeutic that Combines Applied Behavior Analysis with Gaze-Contingent Eye Tracking to Improve Emotion Recognition in Children with Autism Spectrum Disorder'
+autoria: D. W. Sosnowski, C. O. Stough, M. J. Weiss y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/34060003/
+doi: 10.1007/s10803-021-05101-w
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Informe breve de un ensayo aleatorizado de Lookware frente a un videojuego de control'
+  muestra: 54
+  edades: 'De 4 a 14 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Individual differences in the efficacy of a short theory of mind intervention for children with autism spectrum disorder: a randomized controlled trial'
+autoria: E. Hoddenbach, H. M. Koot, P. Clifford y otros
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3551840/
+doi: 10.1186/1745-6215-13-206
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Protocolo del ensayo aleatorizado del Mini-ToM de 8 sesiones frente a lista de espera; sin resultados'
+  muestra: 100 # muestra prevista: 40 por grupo y 20 más para los moderadores
+  edades: 'De 7 a 12 años'
+  porcentaje_ninas: null # protocolo; sin cifra de niñas
+  resultados_por_sexo: false

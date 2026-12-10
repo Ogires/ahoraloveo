@@ -1,0 +1,16 @@
+titulo: 'A randomized controlled study of parent-assisted Children''s Friendship Training with children having autism spectrum disorders'
+autoria: F. Frankel, R. Myatt, C. Sugar y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2890979/
+doi: 10.1007/s10803-009-0932-z
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Children''s Friendship Training frente a tratamiento diferido, 12 semanas; 68 completaron'
+  muestra: 76
+  edades: 'De 2.º a 5.º de primaria'
+  porcentaje_ninas: 14.7 # 10 niñas y 58 niños entre los 68 que completaron
+  resultados_por_sexo: false

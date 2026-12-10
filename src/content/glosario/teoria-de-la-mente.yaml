@@ -30,8 +30,14 @@ no_confundir_con: >
   decir que a las personas autistas «les falta» teoría de la mente no se
   sostiene y hace daño.
 en_ninas: >
-  Sin datos sobre niñas. El metaanálisis de 2019 se hizo con adultos, y 3 de
-  cada 4 eran hombres. AETAPI señala que algunas mujeres autistas adultas
+  Hay pocos datos sobre niñas. El metaanálisis de 2019 se hizo con adultos, y 3
+  de cada 4 eran hombres. Un estudio de 2023 escuchó a 16 niñas y 16 niños
+  autistas de 5 a 17 años, y a otros tantos no autistas. Hablaron de emociones,
+  amistades y relaciones en una entrevista. Las niñas autistas mostraron
+  entender mejor que los niños autistas a los demás y el porqué de lo que pasa
+  entre personas. Lo mismo ocurría entre las niñas y los niños no autistas. En
+  conjunto, quienes eran autistas puntuaron por debajo de quienes no lo eran.
+  AETAPI señala que algunas mujeres autistas adultas
   entienden lo que sienten los demás, pero les cuesta reaccionar de forma
   espontánea, por ejemplo, consolar a alguien.
 que_hacer: >
@@ -39,9 +45,12 @@ que_hacer: >
   decir también lo que esperáis después: no solo «mira si tu hermano está en la ducha», sino «y
   luego ven a decírmelo». Tened cuidado con las bromas. Explicadle las normas
   que los demás dan por sabidas, sin esperar que las capte sola. AETAPI propone
-  ayudarla a pensar otras explicaciones de lo que hacen los demás. Y recordad
-  que entenderse es cosa de dos: también ayuda que los demás se esfuercen por
-  entenderla a ella.
+  ayudarla a pensar otras explicaciones de lo que hacen los demás. La NAS, la
+  asociación británica de autismo, explica que al principio quizá no se consiga
+  que entienda el punto de vista del otro. La meta puede ser que reconozca que
+  es distinto del suyo, y lo acepte. Y recordad que entenderse es cosa de dos:
+  también ayuda que los demás se esfuercen por entenderla a ella. La NAS propone
+  pedir al colegio una charla en clase sobre el autismo, como contamos en [la página de los programas para que la clase conozca el autismo](/programas/clase-que-conoce-el-autismo/).
 escenas:
   - edad: 5 años
     lugar: en casa
@@ -69,5 +78,5 @@ escenas:
       siguiente pregunta por el perro: no es que no quiera a su amigo.
     imagen: ../../assets/escenas/teoria-de-la-mente-2.webp
 relacionados: [doble-empatia, alexitimia]
-fuentes: [velikonja-2019, gernsbacher-2019, crompton-2020, alonso-autismo-2020, prizant-seres-humanos-unicos, aetapi-mujeres-tea]
-revisado: 2026-11-23
+fuentes: [velikonja-2019, gernsbacher-2019, crompton-2020, alonso-autismo-2020, prizant-seres-humanos-unicos, aetapi-mujeres-tea, mattern-2023, nas-making-friends]
+revisado: 2026-12-09

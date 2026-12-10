@@ -1,0 +1,16 @@
+titulo: 'Teaching theory of mind: a new approach to social skills training for individuals with autism'
+autoria: S. Ozonoff y J. N. Miller
+anio: 1995
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/7592252/
+doi: 10.1007/BF02179376
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Programa de habilidades sociales con enseñanza de teoría de la mente a 5 chicos frente a 4 sin tratamiento; el resumen no dice si hubo aleatorización'
+  muestra: 9
+  edades: 'Adolescentes (el resumen no da la edad)'
+  porcentaje_ninas: 0 # todos chicos
+  resultados_por_sexo: false

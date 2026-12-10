@@ -1,0 +1,16 @@
+titulo: 'Using animated vehicles with real emotional faces to improve emotion recognition in Chinese children with autism spectrum disorder'
+autoria: Y. Yan, C. Liu, L. Ye y otros
+anio: 2018
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6053156/
+doi: 10.1371/journal.pone.0200375
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Estudio sin placebo: 7 niñas y niños autistas con The Transporters en chino, 7 autistas de comparación y 7 de desarrollo típico; 6 semanas'
+  muestra: 21
+  edades: 'Edad media de 5,6 años (67,1 meses)'
+  porcentaje_ninas: 14.3 # 3 de 21 (2 autistas de 14 y 1 de 7), texto
+  resultados_por_sexo: false

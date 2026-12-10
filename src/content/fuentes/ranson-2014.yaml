@@ -1,0 +1,16 @@
+titulo: 'Promoting peer acceptance of females with higher-functioning autism in a mainstream education setting: a replication and extension of the effects of an autism anti-stigma program'
+autoria: N. J. Ranson y M. K. Byrne
+anio: 2014
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/24816870/
+doi: 10.1007/s10803-014-2139-1
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Programa contra el estigma sobre chicas autistas, de 8 sesiones, con clases aleatorizadas'
+  muestra: 273
+  edades: '7.º a 9.º (compañeras)'
+  porcentaje_ninas: 100 # todas son alumnas; no hay chicas autistas entre quienes participan
+  resultados_por_sexo: false

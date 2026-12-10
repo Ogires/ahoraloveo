@@ -1,0 +1,16 @@
+titulo: 'Social Skills Training for Children and Adolescents With Autism Spectrum Disorder: A Randomized Controlled Trial'
+autoria: N. Choque Olsson, O. Flygare, C. Coco y otros
+anio: 2017
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/28647010/
+doi: 10.1016/j.jaac.2017.05.001
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo pragmático aleatorizado de KONTAKT (12 sesiones) frente a atención habitual en 13 servicios de Suecia; medida principal: SRS de familias y docentes cegados'
+  muestra: 296
+  edades: 'De 8 a 17 años (172 niñas y niños, 124 adolescentes)'
+  porcentaje_ninas: 29.7 # 88 chicas de 296 (resumen de PubMed)
+  resultados_por_sexo: true

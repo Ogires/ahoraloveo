@@ -1,0 +1,16 @@
+titulo: 'Self-perceived bullying victimization in pre-adolescents on the autism spectrum: EPINED study'
+autoria: P. Morales-Hidalgo, N. Voltas y J. Canals
+anio: 2024
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/38623050/
+doi: 10.1177/13623613241244875
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Estudio EPINED de victimización por acoso autoinformada en preadolescentes de colegios de Tarragona (autismo, rasgos subumbrales y sin diferencias del neurodesarrollo)'
+  muestra: 323
+  edades: '11 y 12 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

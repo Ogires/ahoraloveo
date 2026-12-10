@@ -1,0 +1,16 @@
+titulo: 'RCT of a Comprehensive Outpatient Treatment for Children with Autism Spectrum Disorder'
+autoria: C. Lopata, M. L. Thomeer, J. D. Rodgers y otros
+anio: 2020 # número de 2021, en línea en 2020
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/32697104/
+doi: 10.1080/15374416.2020.1790380
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de MAXout, 18 semanas, frente a lista de espera'
+  muestra: 88
+  edades: 'De 7 a 12 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

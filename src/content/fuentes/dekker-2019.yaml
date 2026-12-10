@@ -1,0 +1,16 @@
+titulo: 'Social skills group training in children with autism spectrum disorder: a randomized controlled trial'
+autoria: V. Dekker, M. H. Nauta, M. E. Timmerman y otros
+anio: 2019
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6407743/
+doi: 10.1007/s00787-018-1205-1
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de tres ramas: ESTIA con o sin implicación de familias y docentes, y atención habitual (24)'
+  muestra: 122
+  edades: 'De 9 a 13 años'
+  porcentaje_ninas: 15.6 # 19 niñas y 103 niños
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Randomized comparative trial of a social cognitive skills group for children with autism spectrum disorder'
+autoria: L. V. Soorya, P. M. Siper, T. Beck y otros
+anio: 2015
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4346205/
+doi: 10.1016/j.jaac.2014.12.005
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Seaver-NETT frente a un grupo de juego facilitado, 12 sesiones; 34 en el seguimiento'
+  muestra: 69
+  edades: 'De 8 a 11 años'
+  porcentaje_ninas: null # el texto leído no da el sexo
+  resultados_por_sexo: false

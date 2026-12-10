@@ -1,0 +1,16 @@
+titulo: 'The moderating role of co-occurring attention-deficit hyperactivity disorder in social skills group training for autistic children and adolescents'
+autoria: A. Fridell, N. Choque Olsson, C. Coco y otros
+anio: 2025
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12255842/
+doi: 10.1177/13623613251331993
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Análisis de moderadores de dos ensayos pragmáticos de KONTAKT: efecto según el TDAH asociado'
+  muestra: 241
+  edades: 'De 7 a 18 años'
+  porcentaje_ninas: null # el texto no da el sexo del conjunto; 178 con TDAH y 63 sin él
+  resultados_por_sexo: false

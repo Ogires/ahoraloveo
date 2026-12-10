@@ -1,0 +1,16 @@
+titulo: 'Randomized Controlled Trial of a Video Gaming-Based Social Skills Program for Children on the Autism Spectrum'
+autoria: R. Beaumont, H. Walker, J. Weiss y otros
+anio: 2021
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7778851/
+doi: 10.1007/s10803-020-04801-z
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Secret Agent Society en casa con apoyo de las familias frente a un juego de entrenamiento cognitivo, 10 semanas'
+  muestra: 70
+  edades: 'De 7 a 12 años'
+  porcentaje_ninas: 14.3 # 10 niñas y 60 niños (texto)
+  resultados_por_sexo: false

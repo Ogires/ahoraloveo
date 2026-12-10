@@ -1,0 +1,16 @@
+titulo: 'Social engagement and loneliness in school-age autistic girls and boys'
+autoria: M. Dean, Y. C. Chang, W. Shih y otros
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10159247/
+doi: 10.1177/17455057231170973
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Análisis de datos de dos ensayos: implicación social y soledad en 58 estudiantes autistas, emparejados por edad y CI'
+  muestra: 58
+  edades: 'De 6 a 18 años'
+  porcentaje_ninas: 50 # 29 chicas de 58
+  resultados_por_sexo: true

@@ -1,0 +1,16 @@
+titulo: 'Short report: Evaluation of wider community support for a neurodiversity teaching programme designed using participatory methods'
+autoria: R. Zahir, A. M. Alcorn, S. McGeown y otros
+anio: 2024
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11134974/
+doi: 10.1177/13623613231211046
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Encuesta en línea sobre el plan de LEANS (programa para primaria); no evalúa el programa'
+  muestra: 111
+  edades: 'Adultos (media de 39 años)'
+  porcentaje_ninas: null # adultos: 79 % mujeres
+  resultados_por_sexo: false

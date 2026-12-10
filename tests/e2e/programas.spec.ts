@@ -33,7 +33,7 @@ test('la página de un programa muestra su carta, insignia de peso, índice y mi
 test('la portada de los programas tiene índice, insignias de peso, h3 mayor que el enlace y enlaces válidos', async ({ page, request }) => {
   await page.goto('/programas/');
   const indice = page.getByRole('navigation', { name: 'En esta página' });
-  await expect(indice.getByRole('link')).toHaveCount(6); // una por ficha con programas
+  await expect(indice.getByRole('link')).toHaveCount(8); // una por ficha con programas
   await expect(page.locator('.programa .peso[data-peso]').first()).toBeVisible();
 
   const tamanos = await page.evaluate(() => ({

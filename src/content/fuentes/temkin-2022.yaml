@@ -1,0 +1,16 @@
+titulo: 'Secret Agent Society: A Randomized Controlled Trial of a Transdiagnostic Youth Social Skills Group Treatment'
+autoria: A. B. Temkin, R. Beaumont, K. Wkya y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/35441908/
+doi: 10.1007/s10802-022-00919-z
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Secret Agent Society frente a atención habitual con niñas y niños con TDAH, autismo o ansiedad'
+  muestra: 89
+  edades: 'De 8 a 12 años'
+  porcentaje_ninas: 23.6 # 21 niñas de 89 según Gasparro 2023; el resumen no dice cuántos tienen autismo
+  resultados_por_sexo: false

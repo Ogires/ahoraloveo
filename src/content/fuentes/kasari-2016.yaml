@@ -1,0 +1,16 @@
+titulo: 'Children with autism spectrum disorder and social skills groups at school: a randomized trial comparing intervention approach and peer composition'
+autoria: C. Kasari, M. Dean, M. Kretzmann y otros
+anio: 2016
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/26391889/
+doi: 10.1111/jcpp.12460
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de grupos de habilidades sociales en el colegio, didáctico (SKILLS) frente a por actividades (ENGAGE), 8 semanas'
+  muestra: 137
+  edades: 'De infantil a 5.º de primaria'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

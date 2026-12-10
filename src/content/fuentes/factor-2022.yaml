@@ -1,0 +1,16 @@
+titulo: 'An Initial Pilot Study Examining Child Social Skills, Caregiver Styles, and Family Functioning in the PEERS® for Preschoolers Program for Young Autistic Children and their Caregivers'
+autoria: R. S. Factor, H. M. Rea, A. V. Dahiya y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/34942441/
+doi: 10.1016/j.ridd.2021.104152
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Piloto de PEERS para preescolares con línea base múltiple no concurrente'
+  muestra: 15
+  edades: 'Media de 4,9 años'
+  porcentaje_ninas: 26.7 # 11 niños y 4 niñas
+  resultados_por_sexo: false

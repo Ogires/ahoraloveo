@@ -1,0 +1,16 @@
+titulo: 'Teaching emotion recognition skills to young children with autism: a randomised controlled trial of an emotion training programme'
+autoria: B. T. Williams, K. M. Gray y B. J. Tonge
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/22881991/
+doi: 10.1111/j.1469-7610.2012.02593.x
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de The Transporters frente a otro DVD (Thomas the Tank Engine); 4 semanas y seguimiento a 3 meses'
+  muestra: 55
+  edades: 'De 4 a 7 años'
+  porcentaje_ninas: null # el resumen no da cifras de sexo; lo usan como covariable
+  resultados_por_sexo: false

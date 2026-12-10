@@ -1,0 +1,16 @@
+titulo: 'Enhancing emotion recognition in children with autism spectrum conditions: an intervention using animated vehicles with real emotional faces'
+autoria: O. Golan, E. Ashwin, Y. Granader y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/19763807/
+doi: 10.1007/s10803-009-0862-9
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Estudio con grupos de comparación sin aleatorizar: 20 niñas y niños autistas con The Transporters frente a 18 autistas y 18 de desarrollo típico sin intervención; 4 semanas'
+  muestra: 56
+  edades: 'De 4 a 7 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

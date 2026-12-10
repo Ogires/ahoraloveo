@@ -1,0 +1,16 @@
+titulo: 'The effects of a multi-component higher-functioning autism anti-stigma program on adolescent boys'
+autoria: J. J. Staniland y M. K. Byrne
+anio: 2013
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/23619951/
+doi: 10.1007/s10803-013-1829-4
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Programa contra el estigma de 6 sesiones con clases aleatorizadas'
+  muestra: 395
+  edades: '7.º a 9.º (compañeros)'
+  porcentaje_ninas: 0 # todos son chicos
+  resultados_por_sexo: false

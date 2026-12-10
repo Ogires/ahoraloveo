@@ -1,0 +1,16 @@
+titulo: 'Thought-bubbles help children with autism acquire an alternative to a theory of mind'
+autoria: H. M. Wellman, S. Baron-Cohen, R. Caswell y otros
+anio: 2002
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/12540127/
+doi: 10.1177/1362361302006004003
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Dos estudios de enseñanza con burbujas de pensamiento, de 7 y de 10 participantes autistas'
+  muestra: 17 # muestra: 7 + 10 de los dos estudios
+  edades: 'No consta en el resumen'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

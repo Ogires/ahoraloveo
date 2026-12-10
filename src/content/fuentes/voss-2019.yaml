@@ -1,0 +1,16 @@
+titulo: 'Effect of Wearable Digital Intervention for Improving Socialization in Children With Autism Spectrum Disorder: A Randomized Clinical Trial'
+autoria: C. Voss, J. Schwartz, J. Daniels y otros
+anio: 2019
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6503634/
+doi: 10.1001/jamapediatrics.2019.0285
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Superpower Glass más ABA frente a solo ABA, 6 semanas; varios autores tienen patente y vínculos con la empresa que lo licencia'
+  muestra: 71
+  edades: 'De 6 a 12 años'
+  porcentaje_ninas: 11.3 # 8 de 71 (63 niños, 89 %); sin análisis por sexo en el resumen
+  resultados_por_sexo: false

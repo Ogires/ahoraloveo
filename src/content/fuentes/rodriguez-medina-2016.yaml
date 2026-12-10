@@ -1,0 +1,16 @@
+titulo: 'Peer-Mediated Intervention for the Development of Social Interaction Skills in High-Functioning Autism Spectrum Disorder: A Pilot Study'
+autoria: J. Rodríguez-Medina, L. J. Martín-Antón, M. A. Carbonero y otros
+anio: 2016
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5179565/
+doi: 10.3389/fpsyg.2016.01986
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Diseño de caso único: un alumno de 2.º de primaria con 16 compañeros, 14 sesiones en el recreo (Valladolid)'
+  muestra: 1
+  edades: '8 años y 3 meses'
+  porcentaje_ninas: 0 # un niño; 16 compañeros (8 varones)
+  resultados_por_sexo: false

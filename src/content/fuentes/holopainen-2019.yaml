@@ -1,0 +1,16 @@
+titulo: 'Does Theory of Mind Training Enhance Empathy in Autism?'
+autoria: A. Holopainen, D. M. J. de Veld, E. Hoddenbach y otros
+anio: 2019
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6751147/
+doi: 10.1007/s10803-018-3671-1
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Mismo ensayo del Mini-ToM: respuesta empática observada y puntuada sin saber el grupo; 135 de los 178 participantes'
+  muestra: 135
+  edades: 'De 8 a 13 años'
+  porcentaje_ninas: 11.9 # 16 de 135 (9 y 7), tabla 1; sin análisis por sexo
+  resultados_por_sexo: false

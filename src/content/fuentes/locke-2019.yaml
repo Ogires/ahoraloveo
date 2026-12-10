@@ -1,0 +1,16 @@
+titulo: 'The impact of implementation support on the use of a social engagement intervention for children with autism in public schools'
+autoria: J. Locke, W. Shih, C. D. Kang-Yi y otros
+anio: 2019
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6312760/
+doi: 10.1177/1362361318787802
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo por colegios de Remaking Recess con y sin apoyo para aplicarlo; sin grupo sin programa; 28 adultos del colegio'
+  muestra: 31
+  edades: 'De infantil a 5.º de primaria'
+  porcentaje_ninas: null # mayoría varones, sin cifra en el texto leído
+  resultados_por_sexo: false

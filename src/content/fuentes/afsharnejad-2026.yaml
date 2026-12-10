@@ -1,0 +1,16 @@
+titulo: 'A double-masked randomised actively controlled trial of KONTAKT™ social skills toolbox for Australian autistic children'
+autoria: B. Afsharnejad, E. A. L. Lee, M. Hayden-Evans y otros
+anio: 2026
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/41692033/
+doi: 10.1177/13623613251414902
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado doble ciego de KONTAKT frente a un grupo de arte social, 16 sesiones de 75 minutos; medida principal: metas personales (GAS)'
+  muestra: 84
+  edades: 'De 8 a 12 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

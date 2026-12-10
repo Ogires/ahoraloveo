@@ -1,0 +1,16 @@
+titulo: 'Combined descriptive and explanatory information improves peers'' perceptions of autism'
+autoria: J. M. Campbell, J. E. Ferguson, C. V. Herzinger y otros
+anio: 2004
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/15193668/
+doi: 10.1016/j.ridd.2004.01.005
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de información descriptiva o descriptiva y explicativa sobre el autismo; los escolares ven vídeos de un niño'
+  muestra: 576
+  edades: 'Media de 10,06 años (escolares sin autismo)'
+  porcentaje_ninas: null # el resumen compara niñas y niños en intenciones académicas; no da cifras
+  resultados_por_sexo: true

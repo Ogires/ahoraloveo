@@ -1,0 +1,16 @@
+titulo: 'Lessons learnt about implementing LEGO based therapy (Play Brick Therapy) based on fidelity data and experience from a large school-based randomised controlled trial'
+autoria: K. Biggs, G. Gomez de la Cuesta, E. Kingsley y otros
+anio: 2026
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12872000/
+doi: 10.1371/journal.pone.0336952
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Cómo se aplicó la terapia con LEGO en I-SOCIALISE: fidelidad, dosis y elementos cumplidos; tres autores trabajan en la empresa que forma'
+  muestra: 98 # muestra: 98 colegios
+  edades: 'De 7 a 15 años (las niñas y niños del ensayo)'
+  porcentaje_ninas: null # no recoge el sexo
+  resultados_por_sexo: false

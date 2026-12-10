@@ -1,0 +1,16 @@
+titulo: 'Visual Perspective Taking Training Improves Theory of Mind in Autistic Children'
+autoria: M. Tian, S. Cao, X. Li y otros
+anio: 2026
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13471901/
+doi: 10.1002/aur.70309
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de entrenamiento de la perspectiva visual o de burbujas de pensamiento frente a control; 12 sesiones de 30 minutos'
+  muestra: 66 # 66 aleatorizados; 48 terminaron
+  edades: 'Edad media de 5,75 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

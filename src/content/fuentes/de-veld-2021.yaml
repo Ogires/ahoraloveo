@@ -1,0 +1,16 @@
+titulo: 'Sibling Configuration as a Moderator of the Effectiveness of a Theory of Mind Training in Children with Autism: a Randomized Controlled Trial'
+autoria: D. M. J. de Veld, A. M. Scheeren, P. Howlin y otros
+anio: 2021
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8084814/
+doi: 10.1007/s10803-020-04649-3
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Mismo ensayo del Mini-ToM: efecto de tener hermanos'
+  muestra: 141
+  edades: 'De 8 a 13 años'
+  porcentaje_ninas: 10.6 # 15 de 141 (8 y 7), tabla 1 del xml; los autores dicen que no se pudo explorar el sexo
+  resultados_por_sexo: false

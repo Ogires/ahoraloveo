@@ -1,0 +1,16 @@
+titulo: 'Using computerized games to teach face recognition skills to children with autism spectrum disorder: the Let''s Face It! program'
+autoria: J. W. Tanaka, J. M. Wolf, C. Klaiman y otros
+anio: 2010
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/20646129/
+doi: 10.1111/j.1469-7610.2010.02258.x
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado de Let''s Face It! (20 horas) frente a lista de espera: 42 y 37'
+  muestra: 79
+  edades: 'No consta en el resumen'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

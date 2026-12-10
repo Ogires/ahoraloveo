@@ -1,0 +1,16 @@
+titulo: 'Systemizing empathy: teaching adults with Asperger syndrome or high-functioning autism to recognize complex emotions using interactive multimedia'
+autoria: O. Golan y S. Baron-Cohen
+anio: 2006
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/16600069/
+doi: 10.1017/S0954579406060305
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Dos experimentos con adultos: Mind Reading en casa (19) o en casa con tutor semanal (13) frente a grupos de control sin intervención o con habilidades sociales, y grupos de población general; de 10 a 15 semanas'
+  muestra: 104 # muestra: 19+22+24 del experimento 1 y 13+13+13 del 2
+  edades: 'Adultos'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

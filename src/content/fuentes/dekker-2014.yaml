@@ -1,0 +1,16 @@
+titulo: 'A randomized controlled study of a social skills training for preadolescent children with autism spectrum disorders: generalization of skills by training parents and teachers?'
+autoria: V. Dekker, M. H. Nauta, E. J. Mulder y otros
+anio: 2014
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4100026/
+doi: 10.1186/1471-244X-14-189
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Protocolo del ensayo ESTIA (sin resultados)'
+  muestra: 120
+  edades: 'De 10 a 12 años'
+  porcentaje_ninas: null # muestra prevista
+  resultados_por_sexo: false

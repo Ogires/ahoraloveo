@@ -1,0 +1,16 @@
+titulo: 'Unique effects of The transporters animated series and of parental support on emotion recognition skills of children with ASD: Results of a randomized controlled trial'
+autoria: T. Gev, R. Rosenan y O. Golan
+anio: 2017
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/27809407/
+doi: 10.1002/aur.1717
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado 2 × 2 de The Transporters con o sin apoyo de la familia frente a otra serie; 8 semanas y seguimiento a 3 meses; además, 30 niñas y niños de desarrollo típico sin intervención'
+  muestra: 77
+  edades: 'De 4 a 7 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

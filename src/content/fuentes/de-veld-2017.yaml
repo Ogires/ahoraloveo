@@ -1,0 +1,16 @@
+titulo: 'Moderating Effects of Parental Characteristics on the Effectiveness of a Theory of Mind Training for Children with Autism: A Randomized Controlled Trial'
+autoria: D. M. J. de Veld, P. Howlin, E. Hoddenbach y otros
+anio: 2017
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5487759/
+doi: 10.1007/s10803-017-3117-1
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Mismo ensayo del Mini-ToM, 136 niñas y niños, para ver el efecto de las características de las familias'
+  muestra: 136
+  edades: 'De 8 a 13 años'
+  porcentaje_ninas: 10.3 # 14 de 136 (7 y 7), tabla 1 del xml; sin análisis por sexo
+  resultados_por_sexo: false

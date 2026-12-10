@@ -1,0 +1,16 @@
+titulo: 'Making the connection: randomized controlled trial of social skills at school for children with autism spectrum disorders'
+autoria: C. Kasari, E. Rotheram-Fuller, J. Locke y otros
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3238795/
+doi: 10.1111/j.1469-7610.2011.02493.x
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo factorial aleatorizado: compañeros entrenados (PEER) y entrenamiento al niño (CHILD) en el recreo; 12 sesiones en 6 semanas; 815 compañeros'
+  muestra: 60
+  edades: 'De 6 a 11 años (media 8,1)'
+  porcentaje_ninas: 10 # 6 niñas de 60 (90 % varones); 5 de ellas en el brazo de compañeros; el sexo se usa como covariable
+  resultados_por_sexo: false

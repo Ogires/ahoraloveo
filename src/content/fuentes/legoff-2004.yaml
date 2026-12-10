@@ -1,0 +1,16 @@
+titulo: 'Use of LEGO as a therapeutic medium for improving social competence'
+autoria: D. B. LeGoff
+anio: 2004
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/15628609/
+doi: 10.1007/s10803-004-2550-0
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Medidas repetidas con lista de espera de la terapia con LEGO, de 12 y 24 semanas'
+  muestra: 47
+  edades: 'De 6 a 16 años'
+  porcentaje_ninas: 27.7 # 13 de 47 (según Narzisi 2021); no halló diferencias por sexo
+  resultados_por_sexo: true

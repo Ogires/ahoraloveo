@@ -1,0 +1,16 @@
+titulo: 'Fostering socio-emotional competencies in children on the autism spectrum using a parent-assisted serious game: A multicenter randomized controlled trial'
+autoria: S. Kirst, R. Diehm, K. Bögl y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/35364333/
+doi: 10.1016/j.brat.2022.104068
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado multicéntrico de Zirkus Empathico frente a un control activo; 6 semanas y seguimiento de 3 meses'
+  muestra: 82
+  edades: 'De 5 a 10 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

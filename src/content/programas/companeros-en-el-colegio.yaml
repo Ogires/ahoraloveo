@@ -1,0 +1,68 @@
+nombre: Compañeros que ayudan en el colegio
+en_ingles: Peer-mediated intervention
+para_que: Se enseña a algunos compañeros de clase a invitar a jugar e incluir a quienes están solos, sobre todo en el recreo.
+edades: De 6 a 11 años en el ensayo más grande.
+edad_desde: 6
+edad_hasta: 11
+quien: >
+  Personas formadas del equipo de investigación o del colegio, que enseñan a los compañeros. En algunos
+  programas se forma también al personal que vigila el patio.
+formato: >
+  En el colegio, sobre todo en el recreo o a la hora de comer. Se elige a unos pocos compañeros de la
+  clase y se les enseña en grupo.
+duracion: En el ensayo más grande, 12 sesiones en 6 semanas.
+en_espana: >
+  Un estudio de Valladolid, de 2016, probó una intervención parecida en el recreo con un alumno autista de
+  8 años y sus 16 compañeros. Tras 14 sesiones cambió algo cómo empezaba y respondía al trato, y la familia
+  y el profesorado notaron mejoras. Es un solo alumno. AETAPI incluye la intervención apoyada en iguales
+  entre las prácticas con pruebas a favor, según una revisión de Estados Unidos.
+peso: ensayo
+que_es: >
+  En vez de trabajar solo con la niña o el niño autista, se enseña también a sus compañeros. Se elige a
+  unos pocos de la clase y se les enseña a fijarse en quién está solo y a invitarle a jugar. A veces es la
+  persona adulta quien organiza el recreo, por ejemplo con grupos de juego, y da apoyo cuando hace falta.
+  Así cambia el entorno, no solo la niña o el niño. La guía británica NICE propone «considerar» la ayuda
+  de compañeros en edad escolar, dentro de un apoyo más amplio con la familia y el profesorado.
+como_es: >
+  En el ensayo más grande, el equipo y el profesorado eligieron a 3 compañeros de cada clase, entre los que
+  más peso tenían en el grupo. Dos veces por semana, en el recreo, aprendían a incluir a quienes les cuesta
+  hacer amistades. Por ejemplo, a fijarse en quien se queda en un lado del patio, a invitarle a un juego que
+  ya ha empezado y a explicarle las reglas. En otro programa, Remaking Recess, se forma al personal del
+  patio para que ayude a jugar juntos.
+que_encontraron: >
+  El ensayo más grande se hizo en 30 colegios de Los Ángeles, con 60 niñas y niños autistas de 6 a 11 años
+  y 815 compañeros. Comparó cuatro grupos: formar a los compañeros, enseñar a la niña o el niño, las dos
+  cosas o ninguna. Se midió su lugar en la red de amistades de la clase, preguntando a toda la clase. Y su
+  juego en el patio, que observaban personas que no sabían el grupo. Al terminar, formar a los compañeros
+  mejoró mucho su lugar en la red de amistades. A los 3 meses, ese efecto ya no se veía con claridad. En el
+  patio, el tiempo que pasaban solos no cambió al terminar, pero sí bajó a los 3 meses con los compañeros
+  formados. Para entonces, 23 de los 60 habían cambiado de clase o de colegio.
+
+
+  Remaking Recess se probó con 24 niñas y niños en 4 colegios, frente a una lista de espera. Aumentó el
+  tiempo que pasaban jugando con otros, y se mantuvo. Pero el personal del patio no mantuvo lo que había
+  aprendido. Los compañeros que hacen de modelo no salen perjudicados: en un estudio, tenían más amistades y
+  se sentían menos solos que el resto de la clase.
+
+
+  No hemos encontrado una revisión que junte estos ensayos. AETAPI traduce una revisión de Estados Unidos
+  que cuenta 44 estudios a favor entre 1990 y 2017, sin decir cuántos comparaban con otro grupo.
+en_ninas: >
+  Pocas niñas. En el ensayo más grande había 6 niñas de 60, y 5 de ellas estaban en el grupo con compañeros
+  formados. Se tuvo en cuenta en los cálculos, pero no se miraron sus resultados aparte. En Remaking Recess
+  había 6 niñas de 24. Quienes hicieron otro estudio piden investigar más con niñas, porque en el colegio se
+  relacionan de otra forma que los niños autistas. Un estudio de 2023, con 58 estudiantes autistas de 6 a 18
+  años, la mitad chicas, encontró que en las niñas de primaria más juego compartido iba unido a más soledad.
+  Es una relación, no prueba que una cosa cause la otra.
+limitaciones: >
+  Hay pocos ensayos, con pocas niñas y niños, y casi todos de Estados Unidos. La mejora al terminar se
+  reduce a los 3 meses. Que siga depende del colegio: en un estudio, el personal del patio dejó de hacerlo.
+  Los ensayos que hemos leído miden si juega con otros, no si ella lo quiere así ni cómo se siente.
+que_preguntar:
+  - ¿Hay algo así en el colegio, como compañeros de patio o grupos de juego en el recreo?
+  - ¿Cómo se elige a los compañeros, y qué se les cuenta de ella?
+  - ¿Se le pregunta a ella cómo quiere pasar el recreo?
+  - ¿Quién se encarga de que siga cuando termine el programa?
+relacionados: [teoria-de-la-mente]
+fuentes: [kasari-2012b, kretzmann-2015, locke-2012, locke-2019, dean-2023, rodriguez-medina-2016, nice-cg170, aetapi-modelos-evidencia]
+revisado: 2026-12-09

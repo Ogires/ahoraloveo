@@ -1,0 +1,15 @@
+titulo: 'Theory of Mind in a child with autism: how to train her?'
+autoria: M. J. Martín García, I. Gómez Becerra y M. J. Garro Espín
+anio: 2012
+tipo: estudio
+nivel: estudios
+idioma: es
+url: https://pubmed.ncbi.nlm.nih.gov/23079349/
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Caso único: entrenamiento de la falsa creencia en una niña'
+  muestra: 1
+  edades: 'No consta en el resumen'
+  porcentaje_ninas: 100 # una niña, por el título
+  resultados_por_sexo: false

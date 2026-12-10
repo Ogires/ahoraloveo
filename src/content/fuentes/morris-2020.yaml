@@ -1,0 +1,16 @@
+titulo: 'Understanding Our Peers with Pablo: Exploring the Merit of an Autism Spectrum Disorder De-stigmatisation Programme Targeting Peers in Irish Early Education Mainstream Settings'
+autoria: S. Morris, G. O'Reilly y M. K. Byrne
+anio: 2020
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/32285233/
+doi: 10.1007/s10803-020-04464-w
+comprobado: 2026-12-09
+temas: [teoria-de-la-mente, programas]
+estudio:
+  diseno: 'Ensayo aleatorizado por clases de Understanding Our Peers with Pablo frente a lista de espera: mide a los compañeros, no a niñas o niños autistas'
+  muestra: 222
+  edades: 'Educación infantil (compañeros)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false
