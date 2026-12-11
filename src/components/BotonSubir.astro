@@ -1,0 +1,99 @@
+<button type="button" class="boton-subir" data-boton-subir data-pagefind-ignore hidden>
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m18 15-6-6-6 6"></path>
+  </svg>
+  <span>Volver arriba</span>
+</button>
+
+<script>
+  const UMBRAL = 480;
+  const boton = document.querySelector<HTMLButtonElement>('[data-boton-subir]');
+
+  if (boton) {
+    const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)');
+    const actualizar = () => {
+      boton.hidden = window.scrollY <= UMBRAL;
+    };
+
+    actualizar();
+    window.addEventListener('scroll', actualizar, { passive: true });
+
+    boton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: sinMovimiento.matches ? 'auto' : 'smooth' });
+      // Mueve el foco a la cabecera (no a .saltar, que aparecería al hacer clic) para que el siguiente Tab llegue al logo y al menú.
+      document.querySelector<HTMLElement>('header.cabecera')?.focus({ preventScroll: true });
+    });
+  }
+</script>
+
+<style>
+  .boton-subir {
+    position: fixed;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem;
+    border-radius: 999px;
+    border: 2px solid var(--acento);
+    background: var(--superficie);
+    color: var(--acento);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    animation: fundido-subir 0.2s ease-out;
+  }
+  .boton-subir[hidden] {
+    display: none;
+  }
+  .boton-subir:hover {
+    background: var(--acento);
+    color: var(--sobre-acento);
+  }
+  @keyframes fundido-subir {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @media (max-width: 63.99rem) {
+    .boton-subir span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+  @media (min-width: 64rem) {
+    .boton-subir {
+      right: 1.75rem;
+      bottom: 1.75rem;
+      padding: 0.5rem 1rem;
+    }
+  }
+  @media (forced-colors: active) {
+    .boton-subir {
+      background: ButtonFace;
+      color: ButtonText;
+      border-color: ButtonText;
+    }
+    .boton-subir:hover {
+      background: Highlight;
+      color: HighlightText;
+      border-color: Highlight;
+    }
+  }
+  @media print {
+    .boton-subir {
+      display: none;
+    }
+  }
+</style>

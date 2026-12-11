@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/lexend';
 import '../styles/global.css';
+import BotonSubir from '../components/BotonSubir.astro';
 import Rueda from '../components/Rueda.astro';
 import SelectorTema from '../components/SelectorTema.astro';
 import { SITIO } from '../config';
@@ -65,7 +66,7 @@ const enlaces = [
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
-    <header class="cabecera contenedor">
+    <header class="cabecera contenedor" tabindex="-1">
       <a class="marca" href="/">
         <Rueda tamano={34} />
         <span>{SITIO.nombre}</span>
@@ -110,6 +111,7 @@ const enlaces = [
         <a href="/aviso-legal/" aria-current={ruta.startsWith('/aviso-legal/') ? 'page' : undefined}>Aviso legal y privacidad</a>
       </p>
     </footer>
+    <BotonSubir />
     <script>
       const navMovil = document.querySelector<HTMLDetailsElement>('.nav-movil');
       const resumen = navMovil?.querySelector('summary');
