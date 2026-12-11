@@ -74,11 +74,13 @@ La familia no ve el nivel de la fuente: lo nota en cómo está escrito el texto.
 | 1. Consenso | «Las guías clínicas coinciden en que…», «Según la guía NICE…» | — |
 | 2. Estudio | «Un estudio de 2023 con 120 niñas encontró que…», «Hay pocos estudios, y pequeños, pero apuntan a…» | «Los estudios demuestran…» o «está demostrado» con un solo estudio |
 | 3. Entidad | «Autismo España recomienda…» | Presentarlo como evidencia clínica |
-| 4. Divulgación | «La psicóloga Isabel Paula explica que…», «Barry Prizant propone…» | Presentarlo como consenso, o sacar una cifra del libro sin ir al estudio que cita |
+| 4. Divulgación | «Isabel Paula, profesora de la Universidad de Barcelona especializada en autismo, explica que…», «Barry Prizant, especialista en autismo, propone…» | Presentarlo como consenso, o sacar una cifra del libro sin ir al estudio que cita |
 | Oficial | «Según la web de la Generalitat (comprobado en octubre de 2026)…» | Plazos o importes sin fuente ni fecha |
 | Experiencia | «Muchas mujeres autistas cuentan que…», «En nuestra casa…» | Presentarla como un dato |
 
 Toda afirmación que no sea de sentido común lleva su fuente (el id del catálogo), y toda cifra también. Si dos fuentes no coinciden, dilo.
+
+Cuando cites a una persona, di quién es la primera vez que sale en cada apartado: así se entiende aunque se lea suelto. Usa un cargo o una profesión comprobados, no supuestos. «Doctora», sin más, se entiende como médica: úsalo solo si lo es.
 
 Lo que dice un manual o una norma (el DSM-5, la CIE-11, un BOE, un protocolo) se comprueba en el propio documento o en una fuente posterior a su versión vigente. Una guía puede haberse quedado atrás: la de ESCAP, de 2020, decía que la CIE-11 no incluye lo sensorial, y la versión final sí lo incluye (Greaves-Lord y otros, 2022).
 
