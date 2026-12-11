@@ -46,7 +46,7 @@ test('lo marcado se guarda, sale en «Lo que habéis reconocido» y se puede bor
   await page.goto('/escenas/#escena-meltdown-1');
   const reconocido = page.getByRole('region', { name: 'Lo que habéis reconocido' });
   await expect(reconocido.getByText('Todavía no habéis marcado ninguna escena.')).toBeVisible();
-  await expect(reconocido.getByText('se guarda solo en este navegador')).toBeVisible();
+  await expect(reconocido.locator('[data-nota]')).toBeHidden();
 
   const marcar = page.locator('#escena-meltdown-1').getByRole('button', { name: 'Esto lo hemos visto' });
   await marcar.click();
@@ -103,9 +103,10 @@ test('si falla guardar al marcar, avisa en «Lo que habéis reconocido» y manti
   });
   await page.goto('/escenas/');
   const nota = page.getByRole('region', { name: 'Lo que habéis reconocido' }).locator('[data-nota]');
-  await expect(nota).toContainText('se guarda solo en este navegador');
+  await expect(nota).toBeHidden();
   await page.locator('[data-tarjeta]:visible').getByRole('button', { name: 'Esto lo hemos visto' }).click();
   await expect(progreso(page)).toContainText('Habéis marcado 1');
+  await expect(nota).toBeVisible();
   await expect(nota).toHaveText(
     'Este navegador no deja guardar lo que marcáis: lo veréis mientras tengáis la página abierta, pero se perderá al cerrarla.',
   );
@@ -130,12 +131,27 @@ test('las escenas de elegir son una tarjeta más, sin «Esto lo hemos visto»', 
   expect(await tarjeta.getAttribute('class')).not.toMatch(/\bf-/);
   await expect(tarjeta.locator('[data-nota-elegir]')).toHaveText('Esta escena es para pensar, así que no se marca.');
   const enlaceFicha = tarjeta.getByRole('link', { name: /^Leer la ficha de / });
-  await expect(enlaceFicha).toHaveCount(1);
-  await expect(enlaceFicha.locator('.visualmente-oculto')).toHaveCount(0);
+  await expect(enlaceFicha).toHaveCount(0);
+  await expect(tarjeta.locator('[data-ficha-elegir]')).toBeHidden();
   await expect(page.locator('.barra-progreso').getByRole('link', { name: 'Ver lo que habéis reconocido' })).toHaveAttribute('href', '#reconocido');
   await tarjeta.locator('summary').first().click();
   await expect(tarjeta.locator('.explicacion').first()).toBeVisible();
+  await expect(enlaceFicha).toHaveCount(1);
+  await expect(enlaceFicha).toBeVisible();
+  await expect(enlaceFicha.locator('.visualmente-oculto')).toHaveCount(0);
+  // Al cerrar la opción elegida, el enlace a la ficha sigue visible.
+  await tarjeta.locator('summary').first().click();
+  await expect(enlaceFicha).toBeVisible();
   await expect(progreso(page)).toHaveText(`Escena ${indice + 1} de ${TOTAL} · Habéis marcado 0`);
+});
+
+test('una dirección con % mal escrito abre la primera escena sin romper el visor, y la nota tiene role="status"', async ({ page }) => {
+  await page.goto('/escenas/#escena-%E0');
+  await expect(page.locator(`#escena-${ORDEN_ESCENAS[0]}`)).toBeVisible();
+  await expect(page.locator('[data-tarjeta]:visible')).toHaveCount(1);
+  await expect(page.getByRole('button', { name: 'Siguiente' })).toBeVisible();
+  await expect(progreso(page)).toHaveText(`Escena 1 de ${TOTAL} · Habéis marcado 0`);
+  await expect(page.locator('[data-nota]')).toHaveAttribute('role', 'status');
 });
 
 test('una escena de elegir abierta cumple WCAG 2.2 AA en claro y en oscuro', async ({ page }) => {

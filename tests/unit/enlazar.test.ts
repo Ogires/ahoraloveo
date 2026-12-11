@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { enlacesInternos, enlazarEntidades, type Entidad, type Trozo } from '../../src/lib/enlazar';
+import { enlacesInternos, enlazarEntidades, parrafosDe, type Entidad, type Trozo } from '../../src/lib/enlazar';
 
 const aetapi: Entidad = { nombres: ['AETAPI'], web: 'https://aetapi.org/', idioma: 'es' };
 const nas: Entidad = {
@@ -89,6 +89,29 @@ describe('enlaces a otras páginas de la web', () => {
     expect(enlacesInternos('En [alexitimia](/glosario/alexitimia/) y [doble empatía](/glosario/doble-empatia/).')).toEqual([
       { texto: 'alexitimia', href: '/glosario/alexitimia/' },
       { texto: 'doble empatía', href: '/glosario/doble-empatia/' },
+    ]);
+  });
+});
+
+describe('párrafos con enlaces', () => {
+  it('con dos párrafos que nombran la misma entidad, solo se enlaza la primera vez', () => {
+    const texto = 'Primer párrafo con AETAPI.\nSegundo párrafo con AETAPI otra vez.\n';
+    const parrafos = parrafosDe(enlazarEntidades(texto, [aetapi]));
+    expect(parrafos).toHaveLength(2);
+    expect(enlazados(parrafos[0])).toEqual(['AETAPI']);
+    expect(enlazados(parrafos[1])).toEqual([]);
+    expect(unido(parrafos[0])).toBe('Primer párrafo con AETAPI.');
+    expect(unido(parrafos[1])).toBe('Segundo párrafo con AETAPI otra vez.');
+  });
+
+  it('mantiene un enlace interno [texto](/ruta/) dentro de un párrafo y después sigue sin repetir entidades', () => {
+    const texto = 'Según AETAPI.\nMás en [esta ficha](/glosario/masking/) y en AETAPI.';
+    const parrafos = parrafosDe(enlazarEntidades(texto, [aetapi]));
+    expect(parrafos).toHaveLength(2);
+    expect(parrafos[1]).toEqual([
+      { texto: 'Más en ' },
+      { texto: 'esta ficha', enlace: { href: '/glosario/masking/' } },
+      { texto: ' y en AETAPI.' },
     ]);
   });
 });

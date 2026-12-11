@@ -42,7 +42,7 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
             <EscenaElegir escenario={tarjeta.escenario} nivel={2} />
             <p class="nota" data-nota-elegir hidden>Esta escena es para pensar, así que no se marca.</p>
             {terminosDe(tarjeta.escenario.data.terminos).map((termino) => (
-              <p>
+              <p data-ficha-elegir>
                 <a href={`/glosario/${termino.id}/`}>Leer la ficha de <span lang={tituloEnIngles(termino.data) ? 'en' : undefined}>{termino.data.termino}</span></a>
               </p>
             ))}
@@ -95,7 +95,7 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
           <li data-termino={t.id} hidden><a href={`/glosario/${t.id}/`}><NombreTermino datos={t.data} /></a></li>
         ))}
       </ul>
-      <p class="nota" data-nota>Lo que marcáis se guarda solo en este navegador y no sale de aquí. Si compartís el móvil o el ordenador, borradlo al terminar.</p>
+      <p class="nota" data-nota role="status" hidden></p>
       <button type="button" class="borrar" data-borrar hidden>Borrar lo marcado</button>
     </section>
   </div>
@@ -132,11 +132,18 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
     const marcables = ids.filter((_, i) => tarjetas[i].querySelector('[data-marcar]'));
     const marcadas = new Set(leerMarcadas(leer(CLAVE_MARCADAS), marcables));
     // Un enlace a /escenas/#escena-meltdown-2 abre esa tarjeta; recargar la página también.
-    const escenaDelEnlace = () => ids.indexOf(decodeURIComponent(location.hash).replace(/^#escena-/, ''));
+    const escenaDelEnlace = () => {
+      try {
+        return ids.indexOf(decodeURIComponent(location.hash).replace(/^#escena-/, ''));
+      } catch {
+        return -1;
+      }
+    };
     const desdeEnlace = escenaDelEnlace();
     let actual = Math.max(desdeEnlace, 0);
 
     const avisarSinAlmacen = () => {
+      notaAlmacen.hidden = false;
       notaAlmacen.textContent = NOTA_SIN_ALMACEN;
     };
 
@@ -192,6 +199,16 @@ const terminosDe = (ids: { id: string }[]) => ids.map((r) => porId.get(r.id)!);
       detras?.addEventListener('toggle', () => {
         if (detras.open) tarjeta.querySelector<HTMLElement>('[data-nombre]')!.focus();
       });
+      // En las escenas de elegir, el enlace a la ficha se oculta con JS hasta que se abre una opción.
+      const fichasElegir = [...tarjeta.querySelectorAll<HTMLElement>('[data-ficha-elegir]')];
+      if (fichasElegir.length > 0) {
+        fichasElegir.forEach((p) => (p.hidden = true));
+        tarjeta.querySelectorAll<HTMLDetailsElement>('details.opcion').forEach((opcion) => {
+          opcion.addEventListener('toggle', () => {
+            if (opcion.open) fichasElegir.forEach((p) => (p.hidden = false));
+          });
+        });
+      }
       const marcar = tarjeta.querySelector<HTMLButtonElement>('[data-marcar]');
       if (!marcar) return;
       marcar.hidden = false;

@@ -71,3 +71,27 @@ export function enlazarEntidades(texto: string, entidades: Entidad[]): Trozo[] {
   trozos.push(...enlazarTramo(texto.slice(desde), entidades, yaEnlazadas));
   return trozos;
 }
+
+// Parte en párrafos los trozos ya enlazados, para que cada entidad siga enlazándose una sola vez
+// por apartado y no en cada párrafo. El YAML en estilo «>» mete un «\n» entre párrafos y otro al final.
+export function parrafosDe(trozos: Trozo[]): Trozo[][] {
+  const parrafos: Trozo[][] = [];
+  let actual: Trozo[] = [];
+  const cerrar = () => {
+    if (actual.some((t) => t.enlace || t.texto.trim())) parrafos.push(actual);
+    actual = [];
+  };
+  for (const trozo of trozos) {
+    if (trozo.enlace) {
+      actual.push(trozo);
+      continue;
+    }
+    const partes = trozo.texto.split(/\n+/);
+    for (let i = 0; i < partes.length; i++) {
+      if (i > 0) cerrar();
+      if (partes[i]) actual.push({ texto: partes[i] });
+    }
+  }
+  cerrar();
+  return parrafos;
+}

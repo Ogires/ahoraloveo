@@ -58,3 +58,30 @@ test('la ficha muestra sus programas agrupados por edades, y una que no tiene no
   await page.goto('/glosario/alexitimia/');
   await expect(page.getByRole('region', { name: 'Programas estudiados' })).toHaveCount(0);
 });
+
+test('los apartados largos de un programa se dividen en párrafos y las fuentes no españolas llevan lang', async ({ page }) => {
+  await page.goto('/programas/grupos-habilidades-sociales/');
+  await expect(page.locator('section[aria-labelledby="que-encontraron"] p')).toHaveCount(4);
+  await expect(page.locator('section[aria-labelledby="limitaciones"] p')).toHaveCount(2);
+
+  const fuenteEn = page.getByRole('link', {
+    name: 'Social Skills Training for Children and Adolescents With Autism Spectrum Disorder: A Randomized Controlled Trial',
+    exact: true,
+  });
+  await expect(fuenteEn).toHaveAttribute('lang', 'en');
+
+  const fuenteEs = page.getByRole('link', {
+    name: 'Guía de Práctica Clínica para la Atención del Trastorno del Espectro Autista en la Infancia en Atención Primaria. Actualización',
+    exact: true,
+  });
+  await expect(fuenteEs).not.toHaveAttribute('lang');
+});
+
+test('el texto de los programas del glosario separa la descripción del peso con un espacio', async ({ page }) => {
+  await page.goto('/glosario/funciones-ejecutivas/');
+  const item = page.locator('section[aria-labelledby="programas"] .programas li').first();
+  const textoItem = (await item.textContent()) ?? '';
+  const textoPeso = (await item.locator('.peso').textContent()) ?? '';
+  expect(textoPeso.length).toBeGreaterThan(0);
+  expect(textoItem).toContain(` ${textoPeso}`);
+});

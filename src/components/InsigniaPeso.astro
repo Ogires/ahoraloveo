@@ -8,7 +8,8 @@ interface Props {
 const { peso } = Astro.props;
 ---
 
-<span class="peso" data-peso={peso}>{PESOS[peso]}</span>
+{/* El espacio separa el peso del texto anterior en extractos de búsqueda y textContent; en pantalla es block. */}
+{' '}<span class="peso" data-peso={peso}>{PESOS[peso]}</span>
 
 <style>
   .peso {

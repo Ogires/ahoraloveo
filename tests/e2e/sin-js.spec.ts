@@ -34,6 +34,9 @@ test('las escenas se leen sin JavaScript, todas a la vez y cada una con su rever
   const tarjeta = page.locator('#escena-meltdown-1');
   await tarjeta.getByText('¿Qué hay detrás?').click();
   await expect(tarjeta.getByText('Detrás puede haber:')).toBeVisible();
+  // En las escenas de elegir sin JS, «Leer la ficha de…» se ve desde el principio.
+  const tarjetaElegir = page.locator('[data-tarjeta]:has([data-ficha-elegir])').first();
+  await expect(tarjetaElegir.locator('[data-ficha-elegir] a')).toBeVisible();
 });
 
 test('las escenas de elegir de una ficha se abren sin JavaScript', async ({ page }) => {
