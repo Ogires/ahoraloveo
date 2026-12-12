@@ -1,0 +1,15 @@
+titulo: 'Prompt Response, Cues-Pause-Point Therapies and Gender on Management of Echolalia among Children with Autism Spectrum Disorder'
+autoria: U. S. Jacob, G. O. Adigwe, J. Pillay y otros
+anio: 2024
+tipo: estudio
+nivel: estudios # Solo el resumen (Crossref); el editor bloquea el texto completo. No está en PubMed
+idioma: en
+doi: 10.6000/2292-2598.2024.12.03.4
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Cuasi-experimento con tres grupos (respuesta con indicación, cues-pause-point y control), sin asignación al azar; análisis 3 × 2 con el sexo'
+  muestra: 90
+  edades: 'De 3 a 5 años'
+  porcentaje_ninas: 51.1 # 46 niñas y 44 niños según el resumen; GLM dice 50 niñas en una tabla, sin comprobar
+  resultados_por_sexo: true

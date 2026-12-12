@@ -1,0 +1,15 @@
+titulo: 'Conversations on echolalia: A qualitative inquiry into autistic adults’ views on echolalia, language, and music'
+autoria: M. K. Marom, A. Gilboa y E. Bodner
+anio: 2024
+tipo: estudio
+nivel: estudios # Solo el resumen (OpenAlex). En línea en 2023
+idioma: en
+doi: 10.1080/08098131.2023.2268690
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Estudio cualitativo: entrevistas a 5 adultos autistas'
+  muestra: 5
+  edades: 'Adultos'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,15 @@
+titulo: 'The effectiveness of Cues – Pause – Point method for overcoming echolalia in Arabic-Speaking children with autism'
+autoria: A. M. Al-Dawaideh
+anio: 2014
+tipo: estudio
+nivel: estudios # Life Science Journal 11(1):72-82. Sin DOI, no está en PubMed. Texto completo del PDF
+idioma: en
+url: http://lifesciencesite.com/lsj/life1101/010_22424life1101_72_82.pdf
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Ensayo con asignación aleatoria de dos grupos de 10 (cues-pause-point frente a un grupo control del que no se dice qué hizo); prueba de 30 preguntas; seguimiento a las 4 semanas solo del grupo tratado'
+  muestra: 20
+  edades: 'De 7 a 14 años'
+  porcentaje_ninas: 0 # los 20 son varones, según el artículo
+  resultados_por_sexo: false

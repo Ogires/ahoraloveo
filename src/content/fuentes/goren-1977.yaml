@@ -1,0 +1,15 @@
+titulo: 'A Functional Analysis of Echolalic Speech'
+autoria: E. R. Goren, R. G. Romanczyk y S. L. Harris
+anio: 1977
+tipo: estudio
+nivel: estudios # Solo el resumen (Crossref)
+idioma: en
+doi: 10.1177/014544557714003
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Dos experimentos de caso único: antecedentes (4 niños «atípicos») y consecuencias (2 de ellos): refuerzo, castigo y los dos'
+  muestra: 4
+  edades: 'Sin datos en el resumen'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

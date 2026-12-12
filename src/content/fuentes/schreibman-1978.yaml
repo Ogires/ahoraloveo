@@ -1,0 +1,16 @@
+titulo: 'Elimination of echolalic responding to questions through the training of a generalized verbal response'
+autoria: L. Schreibman y E. G. Carr
+anio: 1978
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/730631/
+doi: 10.1901/jaba.1978.11-453
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Línea base múltiple entre dos niños ecolálicos (uno esquizofrénico y otro con discapacidad intelectual)'
+  muestra: 2
+  edades: 'Sin datos en el resumen'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

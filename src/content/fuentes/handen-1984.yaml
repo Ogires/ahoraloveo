@@ -1,0 +1,16 @@
+titulo: 'Use of differential reinforcement of low rates of behavior to decrease repetitive speech in an autistic adolescent'
+autoria: B. L. Handen, P. M. Apolito y G. B. Seltzer
+anio: 1984
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/6526947/
+doi: 10.1016/0005-7916(84)90102-2
+comprobado: 2026-12-12
+temas: [ecolalia, programas]
+estudio:
+  diseno: 'Caso único con retirada: refuerzo diferencial de tasas bajas con fichas durante 18 meses'
+  muestra: 1
+  edades: '16 años (Blackburn 2023)'
+  porcentaje_ninas: 0 # Blackburn 2023 lo da como varón
+  resultados_por_sexo: false
