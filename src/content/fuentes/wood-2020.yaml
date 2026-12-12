@@ -1,0 +1,16 @@
+titulo: 'Cognitive Behavioral Treatments for Anxiety in Children With Autism Spectrum Disorder: A Randomized Clinical Trial'
+autoria: J. J. Wood, P. C. Kendall, K. S. Wood y otros
+anio: 2020
+tipo: estudio
+nivel: estudios # Solo el resumen; el editor no deja bajar el texto completo de PMC
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6902190/
+doi: 10.1001/jamapsychiatry.2019.4160
+comprobado: 2026-12-12
+temas: [comorbilidad, programas]
+estudio:
+  diseno: 'ECA de BIACA, Coping Cat y atención habitual (esperar 16 semanas); evaluadores independientes a ciegas; medida principal, la escala PARS'
+  muestra: 167
+  edades: 'De 7 a 13 años'
+  porcentaje_ninas: 20.5 # 34 de 167
+  resultados_por_sexo: false

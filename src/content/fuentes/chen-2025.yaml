@@ -1,0 +1,16 @@
+titulo: 'How well can commonly used anxiety scales detect treatment outcomes in the context of autism?'
+autoria: H. Chen, J. J. Wood, C. M. Kerns y otros
+anio: 2025
+tipo: estudio
+nivel: estudios # Texto completo de PMC; análisis secundario del ensayo de Wood 2020, no es otro ensayo
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12360284/
+doi: 10.1177/13623613251349929
+comprobado: 2026-12-12
+temas: [comorbilidad, programas]
+estudio:
+  diseno: 'Análisis secundario del ensayo de Wood 2020: cuánto detectan las escalas de ansiedad la recuperación (212 evaluados al empezar, 167 aleatorizados)'
+  muestra: 167
+  edades: 'De 7 a 13 años'
+  porcentaje_ninas: 20.5 # 34 niñas
+  resultados_por_sexo: true

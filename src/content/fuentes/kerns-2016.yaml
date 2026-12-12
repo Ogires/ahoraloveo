@@ -1,0 +1,16 @@
+titulo: 'The Treatment of Anxiety in Autism Spectrum Disorder (TAASD) Study: Rationale, Design and Methods'
+autoria: C. M. Kerns, J. J. Wood, P. C. Kendall y otros
+anio: 2016
+tipo: estudio
+nivel: estudios # Protocolo del ensayo de Wood 2020 (TAASD); sin resultados
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5523838/
+doi: 10.1007/s10826-016-0372-2
+comprobado: 2026-12-12
+temas: [comorbilidad, programas]
+estudio:
+  diseno: 'Protocolo del ensayo TAASD: 16 semanas de BIACA, Coping Cat o atención habitual, evaluadores a ciegas, seguimiento previsto de 6 meses'
+  muestra: 180 # prevista, no real
+  edades: 'De 7 a 13 años'
+  porcentaje_ninas: null # protocolo
+  resultados_por_sexo: false

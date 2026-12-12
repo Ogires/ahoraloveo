@@ -1,0 +1,16 @@
+titulo: 'Efficacy of an internet-based CBT program for children with comorbid High Functioning Autism Spectrum Disorder and anxiety: A randomised controlled trial'
+autoria: R. J. Conaughton, C. L. Donovan y S. March
+anio: 2017
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/28477505/
+doi: 10.1016/j.jad.2017.04.032
+comprobado: 2026-12-12
+temas: [comorbilidad, programas]
+estudio:
+  diseno: 'ECA de BRAVE-ONLINE (TCC por internet) frente a lista de espera; seguimiento a 3 meses'
+  muestra: 42
+  edades: 'De 8 a 12 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false
