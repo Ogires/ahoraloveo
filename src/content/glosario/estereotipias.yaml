@@ -39,6 +39,13 @@ que_hacer: >
   menos desorden. También propone buscar con ella otra forma de calmarse, como
   apretar una pelota en vez de dar golpes con los dedos, o enseñarle dónde y
   cuándo hacerlas.
+
+  Los juguetes para apretar o para tener entre las manos son otra forma de
+  moverse. En una encuesta de 2023, 33 de 53 familias de niñas y niños
+  autistas contaban que les bajaban la ansiedad. De las demás familias, lo
+  decían 17 de 76. Es lo que ven las familias, no algo que se haya medido.
+  Para atender en clase, una revisión de 2026 con 15 estudios, no solo de
+  niñas y niños autistas, concluye que no hay pruebas de que ayuden.
 escenas:
   - edad: 7 años
     lugar: en clase
@@ -76,5 +83,5 @@ escenas:
       dar placer, y pueden salir más en una espera aburrida.
     imagen: ../../assets/escenas/estereotipias-3.webp
 relacionados: [masking, neurodiversidad]
-fuentes: [ambitious-estereotipias, aetapi-mujeres-tea, prizant-seres-humanos-unicos, paula-ansiedad-2015, hull-2017]
-revisado: 2026-11-05
+fuentes: [ambitious-estereotipias, aetapi-mujeres-tea, prizant-seres-humanos-unicos, paula-ansiedad-2015, hull-2017, roche-2023, pereira-2026]
+revisado: 2026-12-12

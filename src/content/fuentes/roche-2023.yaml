@@ -1,0 +1,16 @@
+titulo: Parental perspectives on the use of fidget toys and sensory-seeking profiles in autistic and neurotypical children
+autoria: M. A. Roche, E. Back y J. Van Herwegen
+anio: 2023
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://link.springer.com/article/10.1007/s12144-023-05483-3
+doi: 10.1007/s12144-023-05483-3
+comprobado: 2026-12-12
+temas: [estereotipias]
+estudio:
+  diseno: 'Encuesta en línea a familias sobre los juguetes para manipular: lo que perciben las familias, no una medida. 53 familias de niñas y niños autistas y 76 de no autistas'
+  muestra: 129
+  edades: De 3 a 16 años (media de 9,9 en el grupo autista)
+  porcentaje_ninas: 41.1 # 15 de 53 en el grupo autista y 38 de 76 en el otro (tabla 1)
+  resultados_por_sexo: false
