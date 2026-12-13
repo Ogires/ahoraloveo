@@ -1,0 +1,16 @@
+titulo: 'Communication interventions for minimally verbal children with autism: a sequential multiple assignment randomized trial'
+autoria: C. Kasari, A. Kaiser, K. Goods y otros
+anio: 2014
+tipo: estudio
+nivel: estudios # Texto completo de PMC (manuscrito de autor)
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4030683/
+doi: 10.1016/j.jaac.2014.01.019
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'ECA adaptativo (SMART) de JASP + EMT con o sin comunicador con voz desde el principio, 6 meses y seguimiento de 3; medida principal, los enunciados comunicativos espontáneos en una muestra de lenguaje de 20 minutos; no se llegó a la muestra prevista (97)'
+  muestra: 61
+  edades: 'De 5 a 8 años'
+  porcentaje_ninas: 16.4 # 10 de 61, tabla 1 del xml
+  resultados_por_sexo: false

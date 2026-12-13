@@ -1,0 +1,16 @@
+titulo: 'La comunicación como derecho: Estado actual de la comunicación aumentativa en la atención sanitaria'
+autoria: R. Rossich-Verdés, P. Muyo-Hernandez, T. Cabanillas-Montferrer y otros
+anio: 2025
+tipo: estudio
+nivel: estudios # Texto completo de PMC, en español
+idioma: es
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12270617/
+doi: 10.1016/j.aprim.2025.103310
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Estudio transversal descriptivo: cuestionario electrónico a profesionales de pediatría y enfermería de Cataluña sobre qué conocen y usan de la comunicación aumentativa'
+  muestra: 338
+  edades: 'Profesionales (adultos)'
+  porcentaje_ninas: null # No es un estudio con menores
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Long-term effects of PECS on social-communicative skills of children with autism spectrum disorders: a follow-up study'
+autoria: A. Lerna, D. Esposito, M. Conson y otros
+anio: 2014
+tipo: estudio
+nivel: estudios # Solo el resumen; seguimiento del estudio de Lerna 2012
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/24655345/
+doi: 10.1111/1460-6984.12079
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Seguimiento a los 12 meses de dos grupos (PECS y logopedia convencional) del estudio de 2012; sin que el resumen diga que fuera al azar'
+  muestra: 14
+  edades: 'Preescolar'
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

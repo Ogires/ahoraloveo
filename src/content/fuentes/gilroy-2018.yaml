@@ -1,0 +1,16 @@
+titulo: 'A pilot community-based randomized comparison of speech generating devices and the picture exchange communication system for children diagnosed with autism spectrum disorder'
+autoria: S. P. Gilroy, G. Leader y J. P. McCleery
+anio: 2018
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/30475454/
+doi: 10.1002/aur.2025
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'ECA piloto en clase: comunicador con voz en una tableta (aplicación gratuita y de código abierto) frente a tarjetas de PECS, 4 meses; sin grupo sin tratamiento; las medidas son destrezas que enseña PECS'
+  muestra: 35
+  edades: 'Escolar (el resumen no da el rango)'
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

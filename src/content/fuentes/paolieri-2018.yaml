@@ -1,0 +1,16 @@
+titulo: 'Norms for a Pictographic System: The Aragonese Portal of Augmentative/Alternative Communication (ARASAAC) System'
+autoria: D. Paolieri y A. Marful
+anio: 2018
+tipo: estudio
+nivel: estudios # Texto completo de PMC; no se probó con niñas ni niños autistas
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6305113/
+doi: 10.3389/fpsyg.2018.02538
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Normas de 295 pictogramas de ARASAAC (cómo los nombran, cuánto se parecen a la imagen mental, qué complejidad tienen) con estudiantes universitarios; no se probó con niñas ni niños autistas'
+  muestra: 219
+  edades: 'Estudiantes universitarios (adultos)'
+  porcentaje_ninas: null # No es un estudio con menores
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'The effectiveness of Picture Exchange Communication System (PECS) training for teachers of children with autism: a pragmatic, group randomised controlled trial'
+autoria: P. Howlin, R. K. Gordon, G. Pasco y otros
+anio: 2007
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/17501728/
+doi: 10.1111/j.1469-7610.2006.01707.x
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'ECA por grupos con tres ramas (formación de los maestros en PECS inmediata, retrasada o ninguna), 5 meses; se medían las iniciativas, el uso de PECS y el habla en clase, el ADOS y pruebas de lenguaje'
+  muestra: 84
+  edades: 'De 4 a 11 años (media de 6,8)'
+  porcentaje_ninas: 13.1 # 11 de 84 (73 niños, según Brignell 2018); el resumen de Howlin no da el sexo
+  resultados_por_sexo: false

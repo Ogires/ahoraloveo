@@ -1,0 +1,15 @@
+titulo: 'Desarrollo temprano del lenguaje en niños pequeños con trastorno del espectro autista mediante el uso de sistemas alternativos'
+autoria: M. S. Fortea-Sevilla, M. O. Escandell-Bermúdez, J. J. Castro-Sánchez y otros
+anio: 2015
+tipo: estudio
+nivel: estudios # Solo el resumen (en español, del editor)
+idioma: es
+url: https://pubmed.ncbi.nlm.nih.gov/25726821/
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Un solo grupo, sin comparación: comunicación total por parte de la terapeuta y entrenamiento en PECS; el lenguaje oral se valoró al año'
+  muestra: 30
+  edades: 'Diagnosticados entre los 18 y los 30 meses'
+  porcentaje_ninas: 16.7 # 5 niñas de 30, según el resumen
+  resultados_por_sexo: false

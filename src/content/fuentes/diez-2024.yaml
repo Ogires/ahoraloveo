@@ -1,0 +1,16 @@
+titulo: 'Transparency and translucency indices for 1,525 pictograms from the Aragonese Portal of Augmentative and Alternative Communication'
+autoria: E. Díez, A. M. Díez-Álamo, M. A. Alonso y otros
+anio: 2024
+tipo: estudio
+nivel: estudios # Texto completo de PMC; no se probó con niñas ni niños autistas
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11533329/
+doi: 10.3389/fpsyg.2024.1467796
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Normas de 1.525 pictogramas de ARASAAC con estudiantes universitarios (adivinar qué representan y valorar cuánto casa el pictograma con su palabra); no se probó con niñas ni niños autistas'
+  muestra: 248
+  edades: 'Estudiantes universitarios (adultos)'
+  porcentaje_ninas: null # No es un estudio con menores; 248 en la tarea de transparencia (199 mujeres) y otra muestra en la de translucidez
+  resultados_por_sexo: false

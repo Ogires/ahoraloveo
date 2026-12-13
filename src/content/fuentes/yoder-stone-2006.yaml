@@ -1,0 +1,16 @@
+titulo: 'Randomized comparison of two communication interventions for preschoolers with autism spectrum disorders'
+autoria: P. Yoder y W. L. Stone
+anio: 2006
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/16822100/
+doi: 10.1037/0022-006X.74.3.426
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'ECA de PECS frente a RPMT (enseñanza prelingüística en el juego), 3 sesiones de 20 minutos por semana durante 6 meses'
+  muestra: 36
+  edades: 'Preescolar (de 18 a 60 meses, según Yoder y Lieberman 2010)'
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false

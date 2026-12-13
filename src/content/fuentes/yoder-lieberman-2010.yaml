@@ -1,0 +1,16 @@
+titulo: 'Brief Report: Randomized test of the efficacy of picture exchange communication system on highly generalized picture exchanges in children with ASD'
+autoria: P. J. Yoder y R. G. Lieberman
+anio: 2010
+tipo: estudio
+nivel: estudios # Texto completo de PMC (manuscrito de autor); mismo ensayo que Yoder y Stone 2006
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4136745/
+doi: 10.1007/s10803-009-0897-y
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'ECA de PECS (19) frente a RPMT (17); medida principal, los intercambios de imágenes en una situación de transferencia lejana (otro adulto, otros materiales), con evaluadores que no sabían el grupo'
+  muestra: 36
+  edades: 'De 18 a 60 meses'
+  porcentaje_ninas: null # El texto y su tabla 1 no dan el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'Social-communicative effects of the Picture Exchange Communication System (PECS) in autism spectrum disorders'
+autoria: A. Lerna, D. Esposito, M. Conson y otros
+anio: 2012
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/22938071/
+doi: 10.1111/j.1460-6984.2012.00172.x
+comprobado: 2026-12-12
+temas: [comunicacion, programas]
+estudio:
+  diseno: 'Dos grupos, PECS (fases I a IV) y logopedia convencional, 3 sesiones de 30 minutos por semana durante 6 meses; el resumen dice «assigned», no que fuera al azar'
+  muestra: 18
+  edades: 'Preescolar (media de 38,8 meses)'
+  porcentaje_ninas: null # El resumen no da el sexo
+  resultados_por_sexo: false
