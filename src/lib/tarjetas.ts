@@ -28,6 +28,7 @@ export const ORDEN_ESCENAS = [
   'elegir-crisis-o-rabieta-2', // emociones · 3 años · a la salida de la guardería
   'masking-1', // social · 10 años · en un cumpleaños
   'interocepcion-1', // sensorial · 7 años · en una excursión
+  'socializacion-periferica-1', // social · 7 años · en la plaza del barrio
   'rigidez-y-rutinas-1', // pensamiento · 5 años · en su cuarto
   'shutdown-1', // emociones · 8 años · en la sala de espera del dentista
   'elegir-repite-o-quiere-decir-algo-1', // social · 5 años · en la cola de la panadería
@@ -44,6 +45,7 @@ export const ORDEN_ESCENAS = [
   'funciones-ejecutivas-2', // pensamiento · 9 años · en su cuarto
   'ecolalia-2', // social · 6 años · en el baño de casa
   'pensamiento-dicotomico-2', // pensamiento · 10 años · en el comedor de casa
+  'socializacion-periferica-2', // social · 10 años · en la fiesta de fin de curso
   'burnout-autista-1', // emociones · 12 años · en casa
   'elegir-camuflaje-o-timidez-1', // social · 8 años · en su primera clase de teatro
   'interocepcion-2', // sensorial · 2 años · en la biblioteca

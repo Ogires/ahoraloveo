@@ -1,0 +1,16 @@
+titulo: 'The peer relationships of girls with ASD at school: comparison to boys and girls with and without ASD'
+autoria: M. Dean, C. Kasari, W. Shih y otros
+anio: 2014
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4269475/
+doi: 10.1111/jcpp.12242
+comprobado: 2026-12-14
+temas: [socializacion-periferica, genero]
+estudio:
+  diseno: 'Nominaciones de compañeros en el aula (con quién les gusta estar, mejores amigos y con quién no) en colegios ordinarios de EE. UU.; datos de antes de dos ensayos'
+  muestra: 100 # 25 niñas y 25 niños autistas, cada uno con un compañero de clase sin autismo
+  edades: 'De 6 a 10 años (1.º a 5.º de primaria)'
+  porcentaje_ninas: 50 # 25 niñas autistas y 25 sin autismo; CI de 70 o más
+  resultados_por_sexo: true

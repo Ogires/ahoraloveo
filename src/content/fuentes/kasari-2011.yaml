@@ -1,0 +1,16 @@
+titulo: 'Social networks and friendships at school: comparing children with and without ASD'
+autoria: C. Kasari, J. Locke, A. Gulsrud y otros
+anio: 2011
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3076578/
+doi: 10.1007/s10803-010-1076-x
+comprobado: 2026-12-14
+temas: [socializacion-periferica, amistad]
+estudio:
+  diseno: 'Redes sociales del aula (nominaciones de compañeros), informes propios y del profesorado, y observación del recreo, en 30 colegios ordinarios de Los Ángeles'
+  muestra: 120 # 60 niñas y niños autistas y 60 compañeros de su clase emparejados; 815 compañeros respondieron a las nominaciones
+  edades: '1.º a 5.º de primaria (media de 8,1 años)'
+  porcentaje_ninas: 10 # «predominantly male (90%)»: unas 6 niñas autistas; el texto no da la cifra exacta
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: 'The art of camouflage: Gender differences in the social behaviors of girls and boys with autism spectrum disorder'
+autoria: M. Dean, R. Harwood y C. Kasari
+anio: 2017 # en línea en noviembre de 2016; volumen 21 (2017) de Autism
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/27899709/
+doi: 10.1177/1362361316671845
+comprobado: 2026-12-14
+temas: [socializacion-periferica, camuflaje, genero]
+estudio:
+  diseno: 'Métodos mixtos: observación del recreo en colegios ordinarios de EE. UU. Solo el resumen: el texto completo es de pago'
+  muestra: 96 # 24 niñas y 24 niños autistas, y 48 sin autismo emparejados por sexo, edad y ciudad
+  edades: 'Primaria (el resumen no da edades)'
+  porcentaje_ninas: 50 # 24 niñas autistas y 24 sin autismo; CI de 70 o más
+  resultados_por_sexo: true
