@@ -121,14 +121,10 @@ describe('esquema del glosario', () => {
     por_que: 'Puede que el ruido de la fiesta la desborde.',
   };
 
-  it('acepta de una a tres escenas, y ninguna', () => {
+  it('acepta las escenas que haga falta, y ninguna', () => {
     expect(valido(esquemaTermino, { ...termino, escenas: [escena] })).toBe(true);
-    expect(valido(esquemaTermino, { ...termino, escenas: [escena, escena, escena] })).toBe(true);
+    expect(valido(esquemaTermino, { ...termino, escenas: [escena, escena, escena, escena, escena] })).toBe(true);
     expect(valido(esquemaTermino, termino)).toBe(true);
-  });
-
-  it('rechaza más de tres escenas', () => {
-    expect(valido(esquemaTermino, { ...termino, escenas: [escena, escena, escena, escena] })).toBe(false);
   });
 
   it('rechaza una escena de más de 60 palabras', () => {

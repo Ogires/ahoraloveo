@@ -150,7 +150,8 @@ export const crearEsquemaTermino = <F extends z.ZodType, G extends z.ZodType, I 
     no_confundir_con: z.string().optional(),
     en_ninas: texto(), // texto, o «Sin datos sobre niñas» con su explicación
     que_hacer: z.string().optional(),
-    escenas: z.array(crearEsquemaEscena(referencias.imagen)).max(3, 'Una ficha tiene tres escenas como mucho').default([]),
+    // Sin tope: cada escena muestra un aspecto distinto del término (Sergio, 2026-12-15).
+    escenas: z.array(crearEsquemaEscena(referencias.imagen)).default([]),
     relacionados: z.array(referencias.glosario).default([]),
     fuentes: z.array(referencias.fuentes).min(1, 'Cada término necesita al menos una fuente'),
     revisado: fecha(),

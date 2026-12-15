@@ -46,17 +46,18 @@ que_hacer: >
   recomiendan frases como «primero te pones los zapatos y luego salimos». Usad los mismos apoyos en casa y en el colegio. Son consejos
   de entidades y especialistas, no resultados de estudios.
 escenas:
-  - edad: 4 años
-    lugar: en casa
+  - edad: 6 años
+    lugar: en clase de plástica
     protagonista: nina
     texto: >
-      Cada mañana se viste con la ropa que su padre le deja en la silla. Hoy la
-      camiseta de siempre está en la lavadora, y se queda parada con el pantalón
-      puesto, mirando la silla. Cuando su padre le da otra, termina de vestirse.
+      A mitad del dibujo, se le rompe la punta del lápiz. Se queda quieta,
+      mirándolo, con el sacapuntas en el estuche abierto, mientras el resto de la
+      clase sigue pintando. Cuando la maestra le dice que le saque punta, lo hace
+      enseguida y sigue.
     por_que: >
-      Falta la camiseta de siempre y se queda parada, aunque sabe vestirse. En
-      cuanto su padre le da otra, sigue. Puede costarle cambiar de plan cuando
-      algo no sale: no es pereza ni desobediencia.
+      Se le rompe el lápiz y se queda quieta, aunque tiene el sacapuntas al lado
+      y sabe usarlo: en cuanto la maestra se lo dice, sigue. Puede costarle
+      cambiar de plan cuando algo no sale. No es pereza.
     imagen: ../../assets/escenas/funciones-ejecutivas-1.webp
   - edad: 9 años
     lugar: en su cuarto
@@ -70,6 +71,32 @@ escenas:
       otra vez por la cantimplora. Puede costarle tener en la cabeza lo que está
       haciendo, sobre todo en tareas de varios pasos.
     imagen: ../../assets/escenas/funciones-ejecutivas-2.webp
+  - edad: 8 años
+    lugar: en casa
+    protagonista: nina
+    texto: >
+      Quiere hacerle una tarjeta a su abuela por su cumpleaños. Saca las tijeras,
+      las cartulinas, las pegatinas y la purpurina, y va de una cosa a otra.
+      Cuando su padre la llama a cenar, la mesa está llena y la tarjeta, sin
+      empezar.
+    por_que: >
+      Tiene ganas y todo el material, pero va de una cosa a otra y la tarjeta
+      sigue sin empezar. Puede costarle planificar los pasos para conseguir algo.
+      No es pereza.
+    imagen: ../../assets/escenas/funciones-ejecutivas-3.webp
+  - edad: 5 años
+    lugar: en la escuela infantil
+    protagonista: nina
+    texto: >
+      Antes del patio, la maestra pide a la clase que guarde el cuaderno, coja el
+      abrigo y se ponga en la fila. Ella guarda el cuaderno y se queda sentada
+      mientras los demás se ponen en la fila. Cuando la maestra le dice solo que
+      coja el abrigo, lo coge y va a la fila.
+    por_que: >
+      Con tres instrucciones seguidas, hace la primera y se queda sentada; con
+      una sola, sigue enseguida. Puede costarle tener en la cabeza varios pasos a
+      la vez. No es desobediencia.
+    imagen: ../../assets/escenas/funciones-ejecutivas-4.webp
 relacionados: [meltdown, rigidez-y-rutinas]
 fuentes: [demetriou-2018, white-2017, alonso-autismo-2020, paula-ansiedad-2015, prizant-seres-humanos-unicos, nas-crisis, nas-organising, nas-preference, nas-pupils, autismo-cyl-profesores, aetapi-mujeres-tea]
-revisado: 2026-11-23
+revisado: 2026-12-15

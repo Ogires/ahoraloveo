@@ -18,7 +18,7 @@ export const ORDEN_ESCENAS = [
   'alexitimia-1', // emociones · 11 años · en el coche
   'hiper-e-hiposensibilidad-1', // sensorial · 5 años · en el patio del cole
   'elegir-crisis-o-rabieta-1', // emociones · 5 años · en el vestuario de la piscina
-  'funciones-ejecutivas-1', // pensamiento · 4 años · en casa
+  'funciones-ejecutivas-1', // pensamiento · 6 años · en clase de plástica
   'teoria-de-la-mente-2', // social · 11 años · en el parque
   'elegir-interes-u-obsesion-1', // pensamiento · 6 años · en el salón de casa
   'meltdown-1', // emociones · 3 años · en casa de sus abuelos
@@ -46,8 +46,10 @@ export const ORDEN_ESCENAS = [
   'ecolalia-2', // social · 6 años · en el baño de casa
   'pensamiento-dicotomico-2', // pensamiento · 10 años · en el comedor de casa
   'socializacion-periferica-2', // social · 10 años · en la fiesta de fin de curso
+  'funciones-ejecutivas-3', // pensamiento · 8 años · en casa
   'burnout-autista-1', // emociones · 12 años · en casa
   'elegir-camuflaje-o-timidez-1', // social · 8 años · en su primera clase de teatro
+  'funciones-ejecutivas-4', // pensamiento · 5 años · en la escuela infantil
   'interocepcion-2', // sensorial · 2 años · en la biblioteca
   'coherencia-central-2', // pensamiento · 10 años · en clase
   'doble-empatia-1', // social · 9 años · de camino a casa

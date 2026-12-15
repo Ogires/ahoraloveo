@@ -27,7 +27,7 @@ Una escena es una situación cotidiana corta que muestra un término del glosari
 
 ## En el YAML
 
-Cada ficha del glosario puede tener de una a tres escenas:
+Cada ficha del glosario puede tener las escenas que haga falta, sin tope, siempre que cada una muestre un aspecto distinto del término:
 
 ```yaml
 escenas:
@@ -110,5 +110,5 @@ Una escena puede llevar una ilustración: la niña o el niño, en dibujo sencill
 
 ## Lo que se comprueba solo
 
-- **El esquema** rechaza una escena sin edad o sin lugar, con una edad fuera de 0 a 12 años, con más de 60 palabras, sin «Por qué es un ejemplo» o con uno de más de 40, o con un protagonista que no sea `nina` o `nino`, y una ficha con más de tres escenas.
+- **El esquema** rechaza una escena sin edad o sin lugar, con una edad fuera de 0 a 12 años, con más de 60 palabras, sin «Por qué es un ejemplo» o con uno de más de 40, o con un protagonista que no sea `nina` o `nino`.
 - **Una prueba** (`npm test`) avisa cuando hay seis escenas o más y más de un tercio comparte edad o lugar, o ninguna tiene a un niño de protagonista.
