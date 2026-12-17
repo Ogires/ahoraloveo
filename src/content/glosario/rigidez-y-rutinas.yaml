@@ -91,6 +91,32 @@ escenas:
       quejarse. Puede necesitar que las cosas estén «justo así»: lo conocido
       puede ayudarle a estar tranquilo.
     imagen: ../../assets/escenas/rigidez-y-rutinas-2.webp
+  - edad: 6 años
+    lugar: en el parque
+    protagonista: nina
+    texto: >
+      Estrena un parque nuevo: tobogán, columpios y tirolina, por ese orden. Una
+      semana después, vuelven. Baja por el tobogán y corre a los columpios, pero
+      están ocupados. Su madre le dice que vaya a la tirolina, que está libre.
+      Ella grita que no, que ahora tocan los columpios, y se tira al suelo llorando.
+    por_que: >
+      Parece un capricho por un columpio. Pero la tirolina está libre y no la
+      quiere: lo que le cuesta es que el orden cambie. Puede necesitar que todo
+      sea «igual» que la primera vez.
+    imagen: ../../assets/escenas/rigidez-y-rutinas-3.webp
+  - edad: 7 años
+    lugar: de camino al cole
+    protagonista: nina
+    texto: >
+      De camino al cole, se pone a decir sus películas favoritas. No dice tres ni
+      cuatro: dice las diecisiete que ha visto, en orden. Cuando va por la once,
+      su abuela le pregunta por el almuerzo. Le contesta y, tan contenta, vuelve a
+      empezar por la primera. En la puerta del cole, no entra hasta decir la última.
+    por_que: >
+      Parece una charla sobre sus películas, pero tiene sus reglas: todas, en
+      orden y sin cortes. Si la interrumpen, vuelve al principio, y lo hace a
+      gusto. Puede ser un ritual que la ayuda a estar tranquila.
+    imagen: ../../assets/escenas/rigidez-y-rutinas-4.webp
 relacionados: [funciones-ejecutivas, pensamiento-dicotomico, meltdown, comorbilidad]
 fuentes: [escap-2021, nas-crisis, nas-que-es, nas-preference, paula-ansiedad-2015, nice-cg128, prizant-seres-humanos-unicos, sepeap-tea-2023, aetapi-mujeres-tea, edwards-2024, antezana-2019, autismo-cyl-profesores, nas-organising, nas-starting-school]
-revisado: 2026-11-30
+revisado: 2026-12-17

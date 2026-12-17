@@ -23,6 +23,7 @@ export const ORDEN_ESCENAS = [
   'elegir-interes-u-obsesion-1', // pensamiento · 6 años · en el salón de casa
   'meltdown-1', // emociones · 3 años · en casa de sus abuelos
   'estereotipias-1', // sensorial · 7 años · en clase
+  'rigidez-y-rutinas-3', // pensamiento · 6 años · en el parque
   'atencion-conjunta-1', // social · 16 meses · en el salón de casa
   'coherencia-central-1', // pensamiento · 6 años · al volver del zoo
   'elegir-crisis-o-rabieta-2', // emociones · 3 años · a la salida de la guardería
@@ -38,6 +39,7 @@ export const ORDEN_ESCENAS = [
   'teoria-de-la-mente-1', // social · 5 años · en casa
   'pensamiento-dicotomico-1', // pensamiento · 8 años · en el parque
   'meltdown-2', // emociones · 9 años · en el comedor del cole
+  'rigidez-y-rutinas-4', // pensamiento · 7 años · de camino al cole
   'atencion-conjunta-2', // social · 4 años · en la playa
   'coherencia-central-3', // pensamiento · 3 años · en la escuela infantil
   'estereotipias-2', // sensorial · 2 años · en el parque
