@@ -33,7 +33,7 @@ test('la página de un programa muestra su carta, insignia de peso, índice y mi
 test('la portada de los programas tiene índice, insignias de peso, h3 mayor que el enlace y enlaces válidos', async ({ page, request }) => {
   await page.goto('/programas/');
   const indice = page.getByRole('navigation', { name: 'En esta página' });
-  await expect(indice.getByRole('link')).toHaveCount(9); // una por ficha con programas
+  await expect(indice.getByRole('link')).toHaveCount(11); // una por ficha con programas
   await expect(page.locator('.programa .peso[data-peso]').first()).toBeVisible();
 
   const tamanos = await page.evaluate(() => ({
@@ -55,7 +55,7 @@ test('la ficha muestra sus programas agrupados por edades, y una que no tiene no
   await expect(apartado.getByRole('heading', { level: 3 }).first()).toBeVisible();
   await expect(apartado.locator('a[href^="/programas/"]').first()).toBeVisible();
   await expect(apartado).toContainText('Que existan no quiere decir que haya que hacerlos');
-  await page.goto('/glosario/alexitimia/');
+  await page.goto('/glosario/neurodiversidad/');
   await expect(page.getByRole('region', { name: 'Programas estudiados' })).toHaveCount(0);
 });
 

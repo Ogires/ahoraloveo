@@ -1,0 +1,16 @@
+titulo: 'Alexithymia in children with and without autism spectrum disorders'
+autoria: C. Griffin, M. V. Lombardo y B. Auyeung
+anio: 2016
+tipo: estudio
+nivel: estudios # Leído el manuscrito aceptado del repositorio de la Universidad de Edimburgo (en abierto); el artículo del editor no lo está
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/26426084/
+doi: 10.1002/aur.1569
+comprobado: 2026-12-23
+temas: [alexitimia, emociones]
+estudio:
+  diseno: 'Transversal con grupo de comparación: alexitimia por autoinforme (CAQ-SR) y por informe de las familias (CAM-PR) en niñas y niños autistas y sin autismo'
+  muestra: 56 # 24 autistas y 32 sin autismo
+  edades: 'De 8 a 13 años (media de 10)'
+  porcentaje_ninas: 33.9 # 19 de 56: 2 de 24 autistas y 17 de 32 sin autismo
+  resultados_por_sexo: false # el sexo entra solo como covariable

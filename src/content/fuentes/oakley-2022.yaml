@@ -1,0 +1,17 @@
+titulo: 'Alexithymia in autism: cross-sectional and longitudinal associations with social-communication difficulties, anxiety and depression symptoms'
+autoria: B. F. M. Oakley, E. J. H. Jones, D. Crawley y otros
+anio: 2022 # en línea en 2020
+tipo: estudio
+nivel: estudios # Texto completo de PMC. Estudio europeo EU-AIMS LEAP
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9226426/
+doi: 10.1017/S0033291720003244
+licencia: CC BY 4.0
+comprobado: 2026-12-23
+temas: [alexitimia, emociones]
+estudio:
+  diseno: 'Transversal con seguimiento a los 12-24 meses (135 personas): alexitimia por autoinforme (TAS-20), comunicación social, ansiedad y depresión, en personas autistas y no autistas'
+  muestra: 337 # 179 autistas
+  edades: 'De 12 a 30 años (mediana de 19,6 en el grupo autista)'
+  porcentaje_ninas: 32.6 # 110 mujeres de 337: 55 de 179 autistas y 55 de 158 no autistas
+  resultados_por_sexo: true # alexitimia por encima del corte en el 47,3 % de las autistas y el 21,0 % de los autistas (comparación descriptiva)

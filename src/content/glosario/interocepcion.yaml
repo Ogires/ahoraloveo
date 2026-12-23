@@ -33,12 +33,19 @@ en_ninas: >
   con palabras lo que se nota.
 que_hacer: >
   Si os parece que no nota el hambre, la sed o el cansancio, apuntad ejemplos
-  concretos y comentadlo con su pediatra. Y si se queja de algo del cuerpo, que
-  lo valore también: no deis por hecho que son nervios ni que exagera. Barry
-  Prizant propone hacer de detective cuando el comportamiento cambia sin motivo
-  aparente: preguntarse si viene de dentro, como un dolor o un malestar. Muchas
-  veces, la niña o el niño no sabe explicarlo con palabras, y las pistas las
-  tienen quienes están cerca.
+  concretos y comentadlo con su pediatra. Mientras tanto, la guía de AETAPI
+  sobre la alimentación propone no fiarlo todo a que note la señal. Ayuda
+  combinarla con horarios flexibles, apoyos visuales y planes pactados con ella.
+
+  Y si se queja de algo del cuerpo, que lo valore también: no deis por hecho
+  que son nervios ni que exagera. AETAPI insiste en lo mismo: una molestia hay
+  que valorarla, sin achacarla sin más a la ansiedad o al autismo. Barry
+  Prizant, especialista en autismo, propone hacer de detective cuando el
+  comportamiento cambia sin motivo aparente: preguntarse si viene de dentro,
+  como un dolor o un malestar. La guía clínica española pide lo mismo a los
+  profesionales de atención primaria: estar atentos a los cambios de conducta,
+  porque pueden esconder un dolor. Muchas veces, la niña o el niño no sabe
+  explicarlo con palabras, y las pistas las tienen quienes están cerca.
 escenas:
   - edad: 7 años
     lugar: en una excursión
@@ -67,5 +74,5 @@ escenas:
       Encogerse y apretarse la tripa son pistas.
     imagen: ../../assets/escenas/interocepcion-2.webp
 relacionados: [alexitimia, hiper-e-hiposensibilidad]
-fuentes: [klein-2025, paula-ansiedad-2015, prizant-seres-humanos-unicos]
-revisado: 2026-11-05
+fuentes: [klein-2025, paula-ansiedad-2015, prizant-seres-humanos-unicos, aetapi-alimentacion-2026, gpc-tea-2025]
+revisado: 2026-12-23

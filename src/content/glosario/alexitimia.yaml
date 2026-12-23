@@ -9,8 +9,11 @@ que_es: >
   personas autistas, frente a 1 de cada 20 no autistas.
 como_se_ve: >
   En las más pequeñas es difícil de ver, porque a esas edades todas las
-  criaturas están aprendiendo aún a ponerle nombre a lo que sienten. Más
-  adelante puede notarse en que contesta «no sé» o «bien» cuando le preguntáis
+  criaturas están aprendiendo aún a ponerle nombre a lo que sienten. Y hay pocos
+  estudios con menores de 12 años. Una revisión de 2021 encontró que, en lo que
+  contaban de sí mismos, las niñas y los niños autistas de esa edad no se
+  diferenciaban de los demás. Pero eran solo 4 estudios, y cuando respondían las
+  familias sí había diferencias. Más adelante puede notarse en que contesta «no sé» o «bien» cuando le preguntáis
   cómo está, aunque lleve toda la tarde irritable. O en que no distingue unas
   emociones de otras, y todo es «estoy mal». A veces cuenta con detalle lo que
   pasó en el patio, pero no cómo se sintió. No es que no sienta: le cuesta saber
@@ -20,17 +23,27 @@ no_confundir_con: >
   les cuesta es reconocerlas y nombrarlas. Y no todas las personas autistas
   tienen alexitimia: en la revisión de 15 estudios, la tenía la mitad.
 en_ninas: >
-  Sin datos sobre niñas. La revisión reunió estudios con adolescentes y
-  adultos, en su mayoría varones, y no pudo comparar por sexo. No incluía niñas
-  pequeñas: se mide con un cuestionario que cada persona responde sobre sí
-  misma.
+  Sin datos sobre niñas pequeñas. La revisión de 15 estudios reunió sobre todo
+  a varones, adolescentes y adultos, y no pudo comparar por sexo. Un estudio
+  europeo de 2022, con 179 personas autistas de 12 a 30 años, sí lo hizo.
+  Tenían puntuaciones altas de alexitimia casi la mitad de las mujeres (26 de
+  55) y 1 de cada 5 hombres (26 de 124). En el grupo no autista no hubo diferencia
+  entre sexos.
 que_hacer: >
   Si os parece que le pasa a menudo, apuntad ejemplos concretos: qué ocurrió,
-  qué dijo ella y qué visteis vosotros. Os servirán para hablarlo con su
-  pediatra o con quien la atiende. Y si se queja de que le duele algo, que lo
-  valore su pediatra: no deis por hecho que son nervios. Sobre qué apoyos
-  funcionan mejor, la revisión que usamos dice que todavía hace falta
-  investigar.
+  qué dijo ella y qué visteis vosotros. En un estudio con niñas y niños de 8 a
+  13 años, lo que contaban ellos y lo que contaban sus familias no iba de la
+  mano. Por eso sirven las dos cosas. Os ayudarán a hablarlo con su pediatra o con
+  quien la atiende. Y si se queja de que le duele algo, que lo valore su
+  pediatra: no deis por hecho que son nervios.
+
+  Para hablar de lo que siente, la guía de AETAPI sobre la alimentación sugiere
+  empezar por lo concreto. Por ejemplo, por lo que nota en el cuerpo y por lo
+  que ha pasado, en vez de pedirle que explique cómo se siente. También ayudan las preguntas cerradas,
+  como «¿te duele la tripa?», las escalas con dibujos y los registros breves. O
+  su [sistema de comunicación aumentativa](/programas/comunicacion-aumentativa/),
+  si lo usa. Sobre qué apoyos funcionan mejor, la revisión de 15 estudios dice
+  que todavía hace falta investigar.
 escenas:
   - edad: 11 años
     lugar: en el coche
@@ -45,5 +58,5 @@ escenas:
       reconocerlo y ponerle nombre.
     imagen: ../../assets/escenas/alexitimia-1.webp
 relacionados: [interocepcion]
-fuentes: [kinnaird-2019]
-revisado: 2026-11-20
+fuentes: [kinnaird-2019, huggins-2021, griffin-2016, oakley-2022, aetapi-alimentacion-2026]
+revisado: 2026-12-23

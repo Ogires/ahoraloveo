@@ -1,0 +1,16 @@
+titulo: 'An Interoception-Based Intervention for Improving Emotional Regulation in Children in a Special Education Classroom: Feasibility Study'
+autoria: K. Mahler, K. Hample, C. Ensor y otros
+anio: 2024
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/38375672/
+doi: 10.1080/07380577.2024.2313527
+comprobado: 2026-12-23
+temas: [interocepcion, programas]
+estudio:
+  diseno: 'Viabilidad, un solo grupo antes y después: 7 semanas del currículo de interocepción en un aula de educación especial, con alumnado de varios diagnósticos; autoinforme y profesorado'
+  muestra: 9
+  edades: 'Secundaria (de 11 a 14 años, según Pliatsika 2026)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

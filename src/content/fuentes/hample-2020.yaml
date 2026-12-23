@@ -1,0 +1,15 @@
+titulo: 'An Interoception-Based Intervention for Children with Autism Spectrum Disorder: A Pilot Study'
+autoria: K. Hample, K. Mahler y A. Amspacher
+anio: 2020
+tipo: estudio
+nivel: estudios # Solo el resumen, de OpenAlex y Semantic Scholar; no está en PubMed ni en abierto
+idioma: en
+doi: 10.1080/19411243.2020.1743221
+comprobado: 2026-12-23
+temas: [interocepcion, programas]
+estudio:
+  diseno: 'Piloto sin grupo de comparación: 8 semanas de una parte del currículo de interocepción en aulas para alumnado autista; mide la interocepción con el cuestionario CQIA y el autoinforme (según Clark 2025)'
+  muestra: 8
+  edades: 'De 6 a 13 años (media de 11,6, según Clark 2025)'
+  porcentaje_ninas: 37.5 # 3 de 8 (38 % de mujeres en la tabla 1 de Clark 2025); el resumen no da el sexo
+  resultados_por_sexo: false

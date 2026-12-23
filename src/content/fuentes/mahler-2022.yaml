@@ -1,0 +1,17 @@
+titulo: 'Impact of an Interoception-Based Program on Emotion Regulation in Autistic Children'
+autoria: K. Mahler, K. Hample, C. Jones y otros
+anio: 2022
+tipo: estudio
+nivel: estudios # Texto completo de PMC. Mahler creó el programa y el cuestionario CQIA-2 y cobra por ellos
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9045986/
+doi: 10.1155/2022/9328967
+licencia: CC BY # «Creative Commons Attribution License», sin número de versión
+comprobado: 2026-12-23
+temas: [interocepcion, programas]
+estudio:
+  diseno: 'Un solo grupo antes y después, análisis retrospectivo: 25 semanas del currículo de interocepción en un colegio para alumnado autista; el CQIA-2 y el BRIEF-2 los rellenó el personal del colegio, sin seguimiento'
+  muestra: 14 # 20 empezaron
+  edades: 'De 9 a 19 años (media de 13,9)'
+  porcentaje_ninas: 21.4 # 3 de 14
+  resultados_por_sexo: false
