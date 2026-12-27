@@ -15,6 +15,7 @@ import { comprobarEscenarios, escenariosDe } from '../../lib/elegir';
 import { enlazarEntidades } from '../../lib/enlazar';
 import { cargarEntidades } from '../../lib/entidades';
 import { mitosDe } from '../../lib/mitos';
+import { preocupacionesDe } from '../../lib/casa-y-cole';
 import { programasDe } from '../../lib/programas';
 import { exigirTodas } from '../../lib/referencias';
 import { migasJsonLd, tituloTermino, type PasoMiga } from '../../lib/seo';
@@ -44,6 +45,7 @@ const relacionados = exigirTodas(
   origen,
 );
 const mitos = mitosDe(termino.id, await getCollection('mitos'));
+const preocupaciones = preocupacionesDe(termino.id, await getCollection('casa-y-cole'));
 // Los programas estudiados que nombran esta ficha, agrupados por la edad en que empiezan.
 const programas = programasDe(termino.id, await getCollection('programas'));
 const escenarios = escenariosDe(termino.id, await getCollection('escenarios'));
@@ -70,6 +72,7 @@ const enEstaPagina = [
   ...(texto.no_confundir_con ? [{ id: 'no-confundir', texto: 'No confundir con' }] : []),
   { id: 'en-ninas', texto: 'En niñas' },
   ...(texto.que_hacer ? [{ id: 'que-hacer', texto: 'Qué podéis hacer' }] : []),
+  ...(preocupaciones.length > 0 ? [{ id: 'casa-y-cole', texto: 'En casa y en el cole' }] : []),
   ...(programas.length > 0 ? [{ id: 'programas', texto: 'Programas estudiados' }] : []),
   ...(mitos.length > 0 ? [{ id: 'mitos', texto: 'Mitos sobre esto' }] : []),
   ...(relacionados.length > 0 ? [{ id: 'relacionados', texto: 'Términos relacionados' }] : []),
@@ -162,6 +165,14 @@ const pasos: PasoMiga[] = [
       <section aria-labelledby="que-hacer">
         <h2 id="que-hacer">Qué podéis hacer</h2>
         <p><TextoEnlazado trozos={texto.que_hacer} /></p>
+      </section>
+    )}
+    {preocupaciones.length > 0 && (
+      <section aria-labelledby="casa-y-cole" data-pagefind-ignore>
+        <h2 id="casa-y-cole">En casa y en el cole</h2>
+        <ul class="relacionados">
+          {preocupaciones.map((p) => <li><a href={`/casa-y-cole/${p.id}/`}>{p.data.titulo}</a></li>)}
+        </ul>
       </section>
     )}
     {programas.length > 0 && (

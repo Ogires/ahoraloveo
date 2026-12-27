@@ -1,0 +1,16 @@
+titulo: 'Parent Training for Feeding Problems in Children With Autism Spectrum Disorder: Initial Randomized Trial'
+autoria: C. R. Johnson, K. Brown, S. L. Hyman y otros
+anio: 2019
+tipo: estudio
+nivel: estudios # Texto completo de PMC
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6365095/
+doi: 10.1093/jpepsy/jsy063
+comprobado: 2026-12-27
+temas: [alimentacion, programas]
+estudio:
+  diseno: 'ECA inicial en Estados Unidos, 20 semanas: 11 sesiones con la familia frente a lista de espera'
+  muestra: 42
+  edades: 'De 2 a 7 años'
+  porcentaje_ninas: 4.8 # 2 de 42
+  resultados_por_sexo: false

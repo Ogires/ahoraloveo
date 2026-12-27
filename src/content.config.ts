@@ -7,6 +7,7 @@ import {
   crearEsquemaHerramienta,
   crearEsquemaMito,
   crearEsquemaPaso,
+  crearEsquemaPreocupacion,
   crearEsquemaPrograma,
   crearEsquemaTermino,
   esquemaEntidad,
@@ -64,6 +65,12 @@ const programas = defineCollection({
   schema: crearEsquemaPrograma({ fuentes: reference('fuentes'), glosario: reference('glosario') }),
 });
 
+// Lo que preocupa a las familias en el día a día: una página cada una en /casa-y-cole/.
+const casaYCole = defineCollection({
+  loader: glob({ pattern: '**/*.{yaml,yml}', base: './src/content/casa-y-cole' }),
+  schema: crearEsquemaPreocupacion({ fuentes: reference('fuentes'), glosario: reference('glosario') }),
+});
+
 const organizaciones = defineCollection({
   loader: glob({ pattern: '**/*.{yaml,yml}', base: './src/content/organizaciones' }),
   schema: esquemaOrganizacion,
@@ -84,6 +91,7 @@ export const collections = {
   apartados,
   escenarios,
   programas,
+  'casa-y-cole': casaYCole,
   organizaciones,
   acudir,
 };

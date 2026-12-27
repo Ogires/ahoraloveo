@@ -1,0 +1,104 @@
+titulo: Come muy pocas cosas
+otro_nombre: selectividad alimentaria
+resumen: Muchas niñas y niños autistas comen muy pocas cosas, y no es un capricho. A menudo tiene que ver con cómo notan los sabores, los olores y las texturas.
+detras:
+  texto: >
+    Compráis su yogur de otra marca y no lo quiere. A vosotros os sabe igual. Para ella puede ser un
+    alimento distinto.
+
+    Una revisión de 29 estudios encontró que lo que más se repite es la relación con
+    [los sentidos](/glosario/hiper-e-hiposensibilidad/). También pasa más cuando le cuestan
+    [los cambios](/glosario/rigidez-y-rutinas/). La guía sobre alimentación de AETAPI, de 2026, añade otras
+    causas:
+  causas:
+    - No nota bien el hambre. Lo contamos en [la ficha de la interocepción](/glosario/interocepcion/).
+    - Tiene miedo, por ejemplo después de atragantarse o de vomitar.
+    - 'Algo le duele o le sienta mal: estreñimiento, reflujo, una alergia o un problema en los dientes.'
+    - Le cuesta masticar o tragar.
+se_le_pasara: >
+  Los estudios no coinciden del todo. Una revisión de 29 ve que suele durar. En uno con 396 niñas y
+  niños autistas, seguidos desde antes de primaria, los problemas con la comida fueron a menos en la mayoría.
+  En 8 de cada 100 eran graves y duraban.
+
+  Otro estudio siguió a 18, desde los 6 años hasta los 13. Rechazaban menos alimentos, pero no comían más variado.
+  AETAPI pide no dar por hecho que se resolverá solo.
+en_ninas: >
+  Hay pocos datos. Un estudio de Suecia con 192 gemelas y gemelos, adolescentes y adultos, vio que a las chicas
+  y mujeres autistas les costaba más comer con otras personas. En los chicos y hombres no lo vio. Pero ellas
+  eran solo 15. Otro estudio preguntó a las familias de 190 niñas y niños autistas de 4 a 17 años. Ellas comían de más
+  por cómo se sentían más a menudo que ellos.
+
+  La guía ESCAP avisa de otra cosa. El diagnóstico tardío, la falta de apoyos y el esfuerzo por parecerse a las
+  demás aumentan el riesgo de un trastorno de la alimentación. AETAPI explica que puede aparecer en alguien que
+  ya comía muy pocas cosas. Fijaos en si hay algo nuevo: miedo a engordar, reglas sobre lo que se puede comer o
+  comidas que se salta. Si lo veis, contadlo en la consulta sin esperar.
+que_hacer:
+  texto: 'Son ideas de la guía de AETAPI:'
+  ideas:
+    - idea: Que siempre haya algo que come.
+      texto: Probar cosas nuevas no debe quitarle lo que ya la alimenta.
+    - idea: Sin obligar, engañar ni castigar.
+      texto: Tampoco con premios por comer.
+    - idea: Avisadla antes
+      texto: de qué hay, a qué hora y quién estará. A algunas les ayuda ver el menú escrito o en una foto.
+    - idea: Pasos muy pequeños, y pactados.
+      texto: Puede empezar por mirar, tocar u oler un alimento, sin tener que comérselo.
+    - idea: Mirad también el sitio.
+      texto: El ruido, la luz o los olores pueden ponérselo más difícil.
+    - idea: No comentéis
+      texto: cuánto come ni su cuerpo, y pedid a los demás que tampoco lo hagan.
+    - idea: En el cole,
+      texto: acordad quién la ayuda en el comedor y qué hacer si cambia el menú, sin señalarla delante del grupo.
+    - idea: En un cumpleaños,
+      texto: puede pasarlo bien con las demás aunque no coma lo mismo.
+consultar:
+  texto: 'Contadlo en pediatría si:'
+  motivos:
+    - cada vez come menos cosas, o ha dejado grupos enteros, como la fruta y la verdura;
+    - pierde peso, no crece como antes o está muy cansada;
+    - se atraganta a menudo, o tose o le cambia la voz al comer;
+    - le duele la tripa muchas veces o está estreñida;
+    - deja de ir a cumpleaños, excursiones o al comedor por la comida.
+  ademas: >
+    Si se desmaya o está deshidratada, necesita atención urgente.
+
+    Que tenga buen peso no quiere decir que no le falte nada. Un estudio revisó los historiales de 70 niñas y
+    niños autistas que comían muy pocas cosas. A 78 de cada 100 podían faltarles cinco nutrientes o más, y su
+    crecimiento no lo reflejaba. La guía NICE pide valorar su alimentación y, si hace falta, hacer un análisis
+    de sangre.
+
+    Llevad apuntado qué come, de qué marca, cómo se prepara y qué le ayuda.
+si_os_hablan_de:
+  nombre: TERIA o ARFID
+  texto: >
+    Son las siglas, en español y en inglés, del trastorno por evitación o restricción de la ingesta de alimentos.
+    Quiere decir que come tan poco, o tan poco variado, que afecta a su salud o a su vida diaria. Y no lo hace por
+    adelgazar.
+
+    Una revisión de 2025 calcula que lo tienen unas 11 de cada 100 personas autistas. Pero solo encontró tres
+    estudios para calcularlo, así que la cifra es poco segura.
+que_se_ha_probado: >
+  Hay programas que enseñan a las familias a organizar las comidas y a ofrecer alimentos nuevos. En dos ensayos de
+  Estados Unidos, con 38 y 42 niñas y niños de 2 a 7 años, mejoró cerca de la mitad. En los grupos con los que se
+  comparaban, casi nadie. Son estudios pequeños y casi sin niñas: había 6 en uno y 2 en el otro.
+
+  Lo demás que se ha publicado son sobre todo estudios de cinco participantes o menos. No hemos encontrado ninguno
+  de estos programas probado en España.
+relacionados: [hiper-e-hiposensibilidad, interocepcion, rigidez-y-rutinas, comorbilidad]
+fuentes:
+  - aetapi-alimentacion-2026
+  - nice-cg170
+  - escap-2021
+  - sharp-2013
+  - page-2022
+  - sader-2025
+  - marshall-2015
+  - peverill-2019
+  - bandini-2017
+  - lundin-remnelius-2022
+  - wallace-2021
+  - sharp-2018
+  - sharp-2019
+  - johnson-2019
+orden: 1
+revisado: 2026-12-27

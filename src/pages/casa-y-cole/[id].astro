@@ -1,0 +1,127 @@
+---
+import { getCollection, getEntries } from 'astro:content';
+import IndicePagina from '../../components/IndicePagina.astro';
+import ListaFuentes from '../../components/ListaFuentes.astro';
+import Migas from '../../components/Migas.astro';
+import NombreTermino from '../../components/NombreTermino.astro';
+import PieRevision from '../../components/PieRevision.astro';
+import TextoEnlazado from '../../components/TextoEnlazado.astro';
+import Base from '../../layouts/Base.astro';
+import { SITIO } from '../../config';
+import { ordenarPreocupaciones } from '../../lib/casa-y-cole';
+import { enlazarEntidades, parrafosDe } from '../../lib/enlazar';
+import { cargarEntidades } from '../../lib/entidades';
+import { exigirTodas } from '../../lib/referencias';
+import { migasJsonLd, type PasoMiga } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  // ordenarPreocupaciones para la compilación si dos páginas comparten orden.
+  const preocupaciones = ordenarPreocupaciones(await getCollection('casa-y-cole'));
+  return preocupaciones.map((preocupacion) => ({ params: { id: preocupacion.id }, props: { preocupacion } }));
+}
+
+const { preocupacion } = Astro.props;
+const d = preocupacion.data;
+const origen = `La página «${preocupacion.id}» de «En casa y en el cole»`;
+const fuentes = exigirTodas(await getEntries(d.fuentes), d.fuentes.map((r) => `fuentes/${r.id}`), origen);
+const relacionados = exigirTodas(
+  await getEntries(d.relacionados),
+  d.relacionados.map((r) => `glosario/${r.id}`),
+  origen,
+);
+const entidades = await cargarEntidades();
+// Cada apartado enlaza la primera vez que nombra cada entidad, para que se pueda leer suelto.
+const linea = (t: string) => enlazarEntidades(t, entidades);
+const parrafos = (t: string) => parrafosDe(linea(t));
+const enEstaPagina = [
+  { id: 'que-hay-detras', texto: 'Qué puede haber detrás' },
+  ...(d.se_le_pasara ? [{ id: 'se-le-pasara', texto: '¿Se le pasará?' }] : []),
+  { id: 'en-ninas', texto: 'En niñas' },
+  { id: 'que-hacer', texto: 'Qué podéis hacer' },
+  { id: 'cuando-consultar', texto: 'Cuándo consultar' },
+  ...(d.si_os_hablan_de ? [{ id: 'si-os-hablan-de', texto: `Si os hablan de ${d.si_os_hablan_de.nombre}` }] : []),
+  { id: 'que-se-ha-probado', texto: 'Qué se ha probado' },
+  { id: 'relacionados', texto: 'Términos relacionados' },
+  { id: 'fuentes', texto: 'Fuentes' },
+];
+const pasos: PasoMiga[] = [
+  { texto: 'Inicio', href: '/' },
+  { texto: 'En casa y en el cole', href: '/casa-y-cole/' },
+  { texto: d.titulo, href: `/casa-y-cole/${preocupacion.id}/` },
+];
+---
+
+<Base titulo={d.titulo} descripcion={d.resumen}>
+  <script is:inline type="application/ld+json" slot="cabeza" set:html={JSON.stringify(migasJsonLd(pasos, SITIO.url))} />
+  <article class="ficha" data-pagefind-body>
+    {/* La navegación no se indexa, como en el glosario. */}
+    <Migas pasos={pasos} />
+    <header>
+      <h1>{d.titulo}</h1>
+      {/* Pesa como el título en la búsqueda: es como lo llaman en consulta. */}
+      {d.otro_nombre && <p class="otro-nombre" data-pagefind-weight="7">También lo llaman {d.otro_nombre}.</p>}
+      <p class="resumen">{d.resumen}</p>
+    </header>
+
+    <IndicePagina enlaces={enEstaPagina} />
+
+    <section aria-labelledby="que-hay-detras">
+      <h2 id="que-hay-detras">Qué puede haber detrás</h2>
+      {parrafos(d.detras.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      {d.detras.causas.length > 0 && (
+        <ul class="lista">{d.detras.causas.map((c) => <li><TextoEnlazado trozos={linea(c)} /></li>)}</ul>
+      )}
+    </section>
+    {d.se_le_pasara && (
+      <section aria-labelledby="se-le-pasara">
+        <h2 id="se-le-pasara">¿Se le pasará?</h2>
+        {parrafos(d.se_le_pasara).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      </section>
+    )}
+    <section class="en-ninas" aria-labelledby="en-ninas">
+      <h2 id="en-ninas">En niñas</h2>
+      {parrafos(d.en_ninas).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+    </section>
+    <section aria-labelledby="que-hacer">
+      <h2 id="que-hacer">Qué podéis hacer</h2>
+      {parrafos(d.que_hacer.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      <ul class="lista">
+        {d.que_hacer.ideas.map((i) => <li><strong>{i.idea}</strong>{' '}<TextoEnlazado trozos={linea(i.texto)} /></li>)}
+      </ul>
+    </section>
+    <section aria-labelledby="cuando-consultar">
+      <h2 id="cuando-consultar">Cuándo consultar</h2>
+      {parrafos(d.consultar.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      <ul class="lista">{d.consultar.motivos.map((m) => <li><TextoEnlazado trozos={linea(m)} /></li>)}</ul>
+      {d.consultar.ademas && parrafos(d.consultar.ademas).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+    </section>
+    {d.si_os_hablan_de && (
+      <section aria-labelledby="si-os-hablan-de">
+        <h2 id="si-os-hablan-de">Si os hablan de {d.si_os_hablan_de.nombre}</h2>
+        {parrafos(d.si_os_hablan_de.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      </section>
+    )}
+    <section aria-labelledby="que-se-ha-probado">
+      <h2 id="que-se-ha-probado">Qué se ha probado</h2>
+      {parrafos(d.que_se_ha_probado).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+    </section>
+    <section aria-labelledby="relacionados" data-pagefind-ignore>
+      <h2 id="relacionados">Términos relacionados</h2>
+      <ul class="relacionados">
+        {relacionados.map((r) => <li><a href={`/glosario/${r.id}/`}><NombreTermino datos={r.data} /></a></li>)}
+      </ul>
+    </section>
+    <section aria-labelledby="fuentes" data-pagefind-ignore>
+      <h2 id="fuentes">Fuentes</h2>
+      <ListaFuentes fuentes={fuentes} />
+    </section>
+    <PieRevision revisado={d.revisado} pagina={d.titulo} />
+  </article>
+</Base>
+
+<style>
+  .otro-nombre { font-size: 1.3125rem; color: var(--tinta-suave); }
+  .resumen { font-size: 1.3125rem; font-weight: 500; background: var(--resaltado); border-radius: 14px; padding: 0.75rem 1rem; }
+  .lista { display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1.5rem; }
+  .lista strong { font-weight: 600; }
+</style>

@@ -7,6 +7,7 @@ import {
   crearEsquemaHerramienta,
   crearEsquemaMito,
   crearEsquemaPaso,
+  crearEsquemaPreocupacion,
   crearEsquemaPrograma,
   crearEsquemaTermino,
   esquemaEntidad,
@@ -429,6 +430,41 @@ describe('esquema de los mitos', () => {
   it('exige un tema válido', () => {
     expect(esquemaMito.safeParse({ ...mito, tema: 'ninas' }).success).toBe(true);
     expect(esquemaMito.safeParse({ ...mito, tema: 'otro' }).success).toBe(false);
+  });
+});
+
+const esquemaPreocupacion = crearEsquemaPreocupacion({ fuentes: z.string(), glosario: z.string() });
+
+const preocupacion = {
+  titulo: 'Come muy pocas cosas',
+  resumen: 'Muchas niñas y niños autistas comen muy pocas cosas, y no es un capricho.',
+  detras: { texto: 'Explicación.' },
+  en_ninas: 'Hay pocos datos.',
+  que_hacer: { texto: 'Son ideas de una guía:', ideas: [{ idea: 'Sin obligar.', texto: 'Tampoco con premios.' }] },
+  consultar: { texto: 'Contadlo en pediatría si:', motivos: ['pierde peso;'] },
+  que_se_ha_probado: 'Hay dos ensayos pequeños.',
+  relacionados: ['interocepcion'],
+  fuentes: ['escap-2021'],
+  orden: 1,
+  revisado: '2026-12-27',
+};
+
+describe('esquema de «En casa y en el cole»', () => {
+  it('acepta una página completa, sin los campos opcionales', () => {
+    expect(esquemaPreocupacion.parse(preocupacion).detras.causas).toEqual([]);
+  });
+
+  it('exige fuentes, una ficha del glosario y cuándo consultar', () => {
+    expect(esquemaPreocupacion.safeParse({ ...preocupacion, fuentes: [] }).success).toBe(false);
+    expect(esquemaPreocupacion.safeParse({ ...preocupacion, relacionados: [] }).success).toBe(false);
+    const sinMotivos = { ...preocupacion, consultar: { ...preocupacion.consultar, motivos: [] } };
+    expect(esquemaPreocupacion.safeParse(sinMotivos).success).toBe(false);
+  });
+
+  it('el resumen tiene 40 palabras como mucho', () => {
+    const resumen = (n: number) => Array.from({ length: n }, () => 'palabra').join(' ');
+    expect(esquemaPreocupacion.safeParse({ ...preocupacion, resumen: resumen(40) }).success).toBe(true);
+    expect(esquemaPreocupacion.safeParse({ ...preocupacion, resumen: resumen(41) }).success).toBe(false);
   });
 });
 

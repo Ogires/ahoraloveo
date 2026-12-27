@@ -331,6 +331,38 @@ export const crearEsquemaMito = <F extends z.ZodType, G extends z.ZodType>(refer
     revisado: fecha(),
   });
 
+// Una preocupación de la familia («Come muy pocas cosas»), con su página en /casa-y-cole/. El título va
+// como lo diría una familia y los apartados son siempre los mismos, en el mismo orden.
+export const crearEsquemaPreocupacion = <F extends z.ZodType, G extends z.ZodType>(referencias: {
+  fuentes: F;
+  glosario: G;
+}) =>
+  z.object({
+    titulo: texto(),
+    otro_nombre: texto().optional(), // cómo lo llaman en consulta: sale debajo del título
+    // Lo más importante. También es la descripción de la página y la línea de la portada de la sección.
+    resumen: texto().refine((t) => contarPalabras(t) <= 40, 'El resumen tiene 40 palabras como mucho'),
+    detras: z.object({ texto: texto(), causas: z.array(texto()).default([]) }),
+    se_le_pasara: texto().optional(), // no en todas tiene sentido preguntarlo
+    en_ninas: texto(), // texto, o «Sin datos sobre niñas» con su explicación
+    que_hacer: z.object({
+      texto: texto(),
+      // La idea va en negrita y el texto la sigue, para que la lista se pueda leer por encima.
+      ideas: z.array(z.object({ idea: texto(), texto: texto() })).min(1),
+    }),
+    consultar: z.object({
+      texto: texto(),
+      motivos: z.array(texto()).min(1, 'Cada preocupación dice cuándo consultar'),
+      ademas: texto().optional(),
+    }),
+    si_os_hablan_de: z.object({ nombre: texto(), texto: texto() }).optional(), // un diagnóstico que quizá oigan
+    que_se_ha_probado: texto(),
+    relacionados: z.array(referencias.glosario).min(1, 'Cada preocupación va con al menos una ficha del glosario'),
+    fuentes: z.array(referencias.fuentes).min(1, 'Cada preocupación necesita al menos una fuente'),
+    orden: z.number().int().min(1),
+    revisado: fecha(),
+  });
+
 // Una escena de elegir no es un examen: la explicación dice qué encaja mejor y por qué.
 const PALABRAS_DE_EXAMEN = /(^|[^\p{L}])(correct[oa]s?|incorrect[oa]s?|aciert[oa]s?|acertad[oa]s?|fallo|fallad[oa]s?|error|equivocad[oa]s?)(?![\p{L}])/iu;
 

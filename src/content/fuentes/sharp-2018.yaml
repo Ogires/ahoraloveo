@@ -1,0 +1,16 @@
+titulo: 'Dietary Intake, Nutrient Status, and Growth Parameters in Children with Autism Spectrum Disorder and Severe Food Selectivity: An Electronic Medical Record Review'
+autoria: W. G. Sharp, V. Postorino, C. E. McCracken y otros
+anio: 2018
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/30005820/
+doi: 10.1016/j.jand.2018.05.005
+comprobado: 2026-12-26
+temas: [alimentacion]
+estudio:
+  diseno: 'Revisión de historiales de una consulta especializada en alimentación de Estados Unidos, sin grupo de comparación'
+  muestra: 70
+  edades: 'De 2 a 17 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,16 @@
+titulo: Developmental Trajectories of Feeding Problems in Children with Autism Spectrum Disorder
+autoria: S. Peverill, I. M. Smith, E. Duku y otros
+anio: 2019
+tipo: estudio
+nivel: estudios # Texto completo de PMC
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6705712/
+doi: 10.1093/jpepsy/jsz033
+comprobado: 2026-12-27
+temas: [alimentacion]
+estudio:
+  diseno: 'Seguimiento en Canadá desde el diagnóstico hasta los seis años, con cuatro cuestionarios a las familias sobre los problemas con la comida'
+  muestra: 396
+  edades: 'De unos 3 años a 6 y medio'
+  porcentaje_ninas: 15.7 # 334 niños de 396
+  resultados_por_sexo: true # el sexo no se asoció a ningún grupo de evolución

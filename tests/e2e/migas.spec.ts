@@ -57,6 +57,15 @@ test('el JSON-LD de cada tipo de ficha tiene BreadcrumbList con tres elementos a
       ],
     },
     {
+      ruta: '/casa-y-cole/come-muy-pocas-cosas/',
+      nombres: ['Inicio', 'En casa y en el cole', 'Come muy pocas cosas'],
+      urls: [
+        'https://ahoraloveo.es/',
+        'https://ahoraloveo.es/casa-y-cole/',
+        'https://ahoraloveo.es/casa-y-cole/come-muy-pocas-cosas/',
+      ],
+    },
+    {
       ruta: '/diagnostico/m-chat-r-f/',
       nombres: ['Inicio', 'Diagnóstico', 'M-CHAT-R/F'],
       urls: [
@@ -82,7 +91,7 @@ test('el JSON-LD de cada tipo de ficha tiene BreadcrumbList con tres elementos a
 });
 
 test('las páginas de primer nivel no muestran migas de pan', async ({ page }) => {
-  for (const ruta of ['/', '/glosario/', '/programas/', '/mitos/', '/diagnostico/']) {
+  for (const ruta of ['/', '/glosario/', '/programas/', '/mitos/', '/casa-y-cole/', '/diagnostico/']) {
     await page.goto(ruta);
     await expect(page.getByRole('navigation', { name: 'Migas de pan' })).toHaveCount(0);
   }

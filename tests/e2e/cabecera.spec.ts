@@ -4,6 +4,7 @@ import { expect, test } from '@playwright/test';
 const ENLACES_ESPERADOS = [
   'Glosario',
   'Escenas',
+  'En casa y en el cole',
   'Diagnóstico',
   'Mitos',
   'Programas',
@@ -38,7 +39,7 @@ test.describe('móvil (390×844)', () => {
     await expect(page.locator('.nav-escritorio')).toBeHidden();
   });
 
-  test('al pulsar «Menú» se ven los 7 enlaces en orden, son alcanzables con Tab y Escape cierra', async ({ page }) => {
+  test('al pulsar «Menú» se ven los 8 enlaces en orden, son alcanzables con Tab y Escape cierra', async ({ page }) => {
     await page.goto('/escenas/');
     const resumen = page.locator('.nav-movil > summary');
     await resumen.click();
@@ -86,7 +87,7 @@ test('a 320×640 (zoom 400 % en 1280 px) sale el menú móvil y cabe sin desbord
   expect(ancho).toBeLessThanOrEqual(320);
 });
 
-for (const ancho of [1024, 1200, 1440]) {
+for (const ancho of [1024, 1151, 1152, 1200, 1440]) {
   for (const esquema of ['light', 'dark'] as const) {
     test(`en escritorio (${ancho} px, ${esquema}) toda la cabecera va en una fila`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: esquema });
@@ -114,6 +115,14 @@ for (const ancho of [1024, 1200, 1440]) {
 
       const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
       expect(scrollWidth).toBeLessThanOrEqual(ancho);
+
+      // En pantallas anchas la fila puede salirse de su columna sin que haya scroll: se mira aparte.
+      const columna = await page.locator('main.contenedor').evaluate((el) => {
+        const caja = el.getBoundingClientRect();
+        return caja.right - parseFloat(getComputedStyle(el).paddingRight);
+      });
+      expect(boxTema!.x + boxTema!.width).toBeLessThanOrEqual(columna + 1);
+      expect(boxPrimero!.x - (boxMarca!.x + boxMarca!.width)).toBeGreaterThanOrEqual(12);
     });
   }
 }

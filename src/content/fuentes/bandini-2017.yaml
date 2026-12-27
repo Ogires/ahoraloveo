@@ -1,0 +1,16 @@
+titulo: Changes in Food Selectivity in Children with Autism Spectrum Disorder
+autoria: L. G. Bandini, C. Curtin, S. Phillips y otros
+anio: 2017
+tipo: estudio
+nivel: estudios # Texto completo de PMC (manuscrito de autor)
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5310968/
+doi: 10.1007/s10803-016-2963-6
+comprobado: 2026-12-26
+temas: [alimentacion]
+estudio:
+  diseno: 'Seguimiento de unos seis años en Estados Unidos; la familia cuenta qué alimentos rechaza y qué ha comido en tres días'
+  muestra: 18
+  edades: 'De media, 6,8 años al empezar y 13,3 al acabar'
+  porcentaje_ninas: 11.1 # 2 de 18
+  resultados_por_sexo: false

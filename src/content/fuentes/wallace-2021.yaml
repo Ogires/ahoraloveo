@@ -1,0 +1,16 @@
+titulo: 'Increased emotional eating behaviors in children with autism: Sex differences and links with dietary variety'
+autoria: G. L. Wallace, E. Richard, A. Wolff y otros
+anio: 2021
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/32744061/
+doi: 10.1177/1362361320942087
+comprobado: 2026-12-26
+temas: [alimentacion, genero]
+estudio:
+  diseno: 'Cuestionario a las familias de 190 niñas y niños autistas y de 119 no autistas'
+  muestra: 309
+  edades: 'De 4 a 17 años'
+  porcentaje_ninas: null # el resumen no da el número de niñas
+  resultados_por_sexo: true

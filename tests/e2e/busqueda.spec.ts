@@ -18,7 +18,7 @@ test('otro nombre en inglés también encuentra la ficha', async ({ page }) => {
 test('sin resultados, lo dice en el tono de la web y ofrece el glosario debajo', async ({ page }) => {
   await page.goto('/buscar/');
   await expect(page.locator('.entradilla')).toHaveText(
-    'Podéis buscar en el glosario, el diagnóstico, los mitos, los programas y A quién acudir.',
+    'Podéis buscar en el glosario, «En casa y en el cole», el diagnóstico, los mitos, los programas y «A quién acudir».',
   );
   const respaldo = page.locator('[data-respaldo]');
   await expect(respaldo).toHaveText('¿No encontráis lo que buscáis? Tenéis todos los términos en el glosario.');
@@ -35,6 +35,12 @@ test('«cribado» encuentra la sección del diagnóstico', async ({ page }) => {
   await page.goto('/buscar/');
   await page.locator('pagefind-input input').fill('cribado');
   await expect(page.locator('pagefind-results a[href*="/diagnostico/"]').first()).toBeVisible(ESPERA);
+});
+
+test('como lo diría una familia («come muy pocas cosas»), encuentra la página de la comida', async ({ page }) => {
+  await page.goto('/buscar/');
+  await page.locator('pagefind-input input').fill('come muy pocas cosas');
+  await expect(page.locator('pagefind-results a[href*="/casa-y-cole/come-muy-pocas-cosas/"]').first()).toBeVisible(ESPERA);
 });
 
 test('los ejemplos de búsqueda son 6, no son interruptores y todos devuelven resultados con controles ≥ 44 px', async ({ page }) => {

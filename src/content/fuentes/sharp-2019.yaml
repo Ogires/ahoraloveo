@@ -1,0 +1,16 @@
+titulo: 'The Autism Managing Eating Aversions and Limited Variety Plan vs Parent Education: A Randomized Clinical Trial'
+autoria: W. G. Sharp, T. L. Burrell, R. C. Berry y otros
+anio: 2019
+tipo: estudio
+nivel: estudios # Texto completo de PMC (manuscrito de autor)
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6661002/
+doi: 10.1016/j.jpeds.2019.03.046
+comprobado: 2026-12-26
+temas: [alimentacion, programas]
+estudio:
+  diseno: 'ECA piloto en Estados Unidos, 16 semanas: programa para familias en grupo frente a sesiones informativas; quien valoraba la mejora no sabía en qué grupo estaba cada familia'
+  muestra: 38
+  edades: 'De 3 a 7 años'
+  porcentaje_ninas: 15.8 # 6 de 38
+  resultados_por_sexo: false

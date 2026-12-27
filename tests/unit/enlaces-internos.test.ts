@@ -34,6 +34,7 @@ const RUTAS = new Set([
   ...ids('mitos').map((id) => `/mitos/${id}/`),
   ...ids('herramientas').map((id) => `/diagnostico/${id}/`),
   ...ids('programas').map((id) => `/programas/${id}/`),
+  ...ids('casa-y-cole').map((id) => `/casa-y-cole/${id}/`),
 ]);
 
 // Las anclas a las que se puede enlazar. Si hace falta otra, se añade aquí.
@@ -53,6 +54,19 @@ const CAMPOS_CON_ENLACES: Record<string, string[]> = {
   proceso: ['que_pasa', 'que_hacer', 'comunitat_valenciana.texto'],
   apartados: ['parrafos', 'que_hacer', 'comunitat_valenciana.parrafos'],
   programas: ['que_es', 'como_es', 'que_encontraron', 'en_ninas', 'limitaciones'],
+  'casa-y-cole': [
+    'detras.texto',
+    'detras.causas',
+    'se_le_pasara',
+    'en_ninas',
+    'que_hacer.texto',
+    'que_hacer.ideas.texto',
+    'consultar.texto',
+    'consultar.motivos',
+    'consultar.ademas',
+    'si_os_hablan_de.texto',
+    'que_se_ha_probado',
+  ],
   acudir: ['camino_publico.parrafos', 'aviso_entidades', 'mujeres_ninas.texto'],
 };
 
