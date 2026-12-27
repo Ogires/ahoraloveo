@@ -1,0 +1,16 @@
+titulo: 'Parental expectations and perceptions of augmentative and alternative communication: A Sri Lankan perspective'
+autoria: S. Hettiarachchi, S. Nizar, G. Kitnasamy y otros
+anio: 2025
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/39587840/
+doi: 10.1177/13623613241298061
+comprobado: 2026-12-24
+temas: [mitos, comunicacion]
+estudio:
+  diseno: 'Estudio cualitativo: un grupo de discusión y entrevistas a madres y padres de niñas y niños con dificultades importantes para comunicarse, no solo autistas'
+  muestra: 16
+  edades: 'Madres y padres (adultos)'
+  porcentaje_ninas: null # No es un estudio con menores
+  resultados_por_sexo: false
