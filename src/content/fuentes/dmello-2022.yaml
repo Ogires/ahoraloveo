@@ -1,0 +1,17 @@
+titulo: 'Exclusion of females in autism research: Empirical evidence for a "leaky" recruitment-to-research pipeline'
+autoria: Anila M. D'Mello, Isabelle R. Frosch, Cindy E. Li y otros
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9804357/
+doi: 10.1002/aur.2795
+licencia: CC BY-NC-ND 4.0
+comprobado: 2026-12-26
+temas: [mitos, genero, diagnostico, herramientas]
+estudio:
+  diseno: Repaso de una base de datos de una universidad de Estados Unidos, con personas ya diagnosticadas a las que se les pasó el ADOS
+  muestra: 145 # 95 hombres y 50 mujeres; hablan con fluidez (módulo 4). No llegaron al corte 25 mujeres (50 %) y 18 hombres (19 %); con el algoritmo de 2014, 20 de 49 (41 %) y 17 de 93 (18 %)
+  edades: De 16 a 65 años
+  porcentaje_ninas: 34 # 50 mujeres de 145
+  resultados_por_sexo: true

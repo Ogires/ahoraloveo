@@ -1,0 +1,15 @@
+titulo: Autistic disturbances of affective contact
+autoria: Leo Kanner
+anio: 1943
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/4880460/ # reedición de 1968 en Acta Paedopsychiatrica; el original es Nervous Child 2, 217-250
+comprobado: 2026-12-26
+temas: [mitos, genero, diagnostico]
+estudio:
+  diseno: Descripción de los casos vistos en una clínica de Estados Unidos
+  muestra: 11
+  edades: Niñas y niños
+  porcentaje_ninas: 27 # 3 de 11: «eight boys and three girls», p. 241
+  resultados_por_sexo: false
