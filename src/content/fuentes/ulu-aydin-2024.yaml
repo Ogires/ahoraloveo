@@ -1,0 +1,16 @@
+titulo: 'The Power Card Strategy: Strength-Based Intervention Against Bullying for Children with Autism Spectrum Disorder'
+autoria: 'H. Ulu Aydin, I. Cifci Tekinarslan y Y. Gulec Aslan'
+anio: 2024
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/37964015/
+doi: 10.1007/s10803-023-06161-w
+comprobado: 2026-12-28
+temas: [acoso, programas]
+estudio:
+  diseno: 'Diseño de caso único: aprender a responder al acoso con tarjetas de sus personajes o intereses favoritos'
+  muestra: 3
+  edades: 'Edad escolar (el resumen no da las edades)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

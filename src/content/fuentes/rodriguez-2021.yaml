@@ -1,0 +1,16 @@
+titulo: 'Cross-lagged model of bullying victimization and mental health problems in children with autism in middle to older childhood'
+autoria: 'G. Rodriguez, K. Drastal y S. L. Hartley'
+anio: 2021
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8515912/
+doi: 10.1177/1362361320947513
+comprobado: 2026-12-28
+temas: [acoso, ansiedad]
+estudio:
+  diseno: 'Cuestionarios a las madres y al profesorado de niñas y niños autistas, dos veces con un año de diferencia (Estados Unidos). 26 de las 187 familias no siguieron'
+  muestra: 187
+  edades: 'De 5 a 12 años'
+  porcentaje_ninas: 14
+  resultados_por_sexo: false

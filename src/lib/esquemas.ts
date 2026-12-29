@@ -331,8 +331,12 @@ export const crearEsquemaMito = <F extends z.ZodType, G extends z.ZodType>(refer
     revisado: fecha(),
   });
 
+// La idea va en negrita y el texto la sigue, para que se pueda leer por encima.
+const ideaConTexto = () => z.object({ idea: texto(), texto: texto() });
+
 // Una preocupación de la familia («Come muy pocas cosas»), con su página en /casa-y-cole/. El título va
-// como lo diría una familia y los apartados son siempre los mismos, en el mismo orden.
+// como lo diría una familia y los apartados son siempre los mismos, en el mismo orden. Los opcionales solo
+// salen en las páginas que los necesitan.
 export const crearEsquemaPreocupacion = <F extends z.ZodType, G extends z.ZodType>(referencias: {
   fuentes: F;
   glosario: G;
@@ -342,18 +346,27 @@ export const crearEsquemaPreocupacion = <F extends z.ZodType, G extends z.ZodTyp
     otro_nombre: texto().optional(), // cómo lo llaman en consulta: sale debajo del título
     // Lo más importante. También es la descripción de la página y la línea de la portada de la sección.
     resumen: texto().refine((t) => contarPalabras(t) <= 40, 'El resumen tiene 40 palabras como mucho'),
+    lo_primero: z.array(ideaConTexto()).min(1).optional(), // qué hacer hoy y mañana, si hay prisa
     detras: z.object({ texto: texto(), causas: z.array(texto()).default([]) }),
+    // Las señales no van nunca solas: «ademas» recuerda qué quieren decir y qué no.
+    notarlo: z.object({ senales: z.array(texto()).min(1), ademas: texto() }).optional(),
     se_le_pasara: texto().optional(), // no en todas tiene sentido preguntarlo
+    se_le_pasara_titulo: texto().default('¿Se le pasará?'), // «¿Parará solo?», si no es algo de ella
     en_ninas: texto(), // texto, o «Sin datos sobre niñas» con su explicación
     que_hacer: z.object({
       texto: texto(),
-      // La idea va en negrita y el texto la sigue, para que la lista se pueda leer por encima.
-      ideas: z.array(z.object({ idea: texto(), texto: texto() })).min(1),
+      ideas: z.array(ideaConTexto()).min(1),
     }),
+    pedir_al_colegio: z
+      .object({ texto: texto(), peticiones: z.array(texto()).min(1), ademas: texto().optional() })
+      .optional(),
+    si_no_actua: texto().optional(), // el siguiente paso, si el colegio no hace nada
     consultar: z.object({
+      urgente: z.array(ideaConTexto()).default([]), // lo que no puede esperar, antes que lo demás
       texto: texto(),
       motivos: z.array(texto()).min(1, 'Cada preocupación dice cuándo consultar'),
       ademas: texto().optional(),
+      para_ella: ideaConTexto().optional(), // por si quien lee es la niña
     }),
     si_os_hablan_de: z.object({ nombre: texto(), texto: texto() }).optional(), // un diagnóstico que quizá oigan
     que_se_ha_probado: texto(),

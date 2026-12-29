@@ -461,6 +461,33 @@ describe('esquema de «En casa y en el cole»', () => {
     expect(esquemaPreocupacion.safeParse(sinMotivos).success).toBe(false);
   });
 
+  it('acepta los apartados opcionales de una página que pide actuar pronto', () => {
+    const paso = { idea: 'Hoy,', texto: 'escuchadla.' };
+    const datos = esquemaPreocupacion.parse({
+      ...preocupacion,
+      lo_primero: [paso],
+      notarlo: { senales: ['No quiere ir al cole.'], ademas: 'Una señal sola no lo dice.' },
+      se_le_pasara: 'Muchas veces no.',
+      se_le_pasara_titulo: '¿Parará solo?',
+      pedir_al_colegio: { texto: 'Preguntad por:', peticiones: ['una fecha.'] },
+      si_no_actua: 'Escribid a la dirección.',
+      consultar: { ...preocupacion.consultar, urgente: [paso], para_ella: paso },
+    });
+    expect(datos.se_le_pasara_titulo).toBe('¿Parará solo?');
+    expect(datos.consultar.urgente).toEqual([paso]);
+  });
+
+  it('sin título propio, el apartado se llama «¿Se le pasará?», y no hay nada urgente', () => {
+    const datos = esquemaPreocupacion.parse(preocupacion);
+    expect(datos.se_le_pasara_titulo).toBe('¿Se le pasará?');
+    expect(datos.consultar.urgente).toEqual([]);
+  });
+
+  it('una lista de señales dice siempre qué quieren decir y qué no', () => {
+    const notarlo = { senales: ['No quiere ir al cole.'] };
+    expect(esquemaPreocupacion.safeParse({ ...preocupacion, notarlo }).success).toBe(false);
+  });
+
   it('el resumen tiene 40 palabras como mucho', () => {
     const resumen = (n: number) => Array.from({ length: n }, () => 'palabra').join(' ');
     expect(esquemaPreocupacion.safeParse({ ...preocupacion, resumen: resumen(40) }).success).toBe(true);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { enlacesInternos, enlazarEntidades, parrafosDe, type Entidad, type Trozo } from '../../src/lib/enlazar';
+import { enlacesEscritos, enlazarEntidades, parrafosDe, type Entidad, type Trozo } from '../../src/lib/enlazar';
 
 const aetapi: Entidad = { nombres: ['AETAPI'], web: 'https://aetapi.org/', idioma: 'es' };
 const nas: Entidad = {
@@ -79,14 +79,22 @@ describe('enlaces a otras páginas de la web', () => {
   });
 
   it.each(['[sin ruta]', '[externa](https://aetapi.org/)', '[rota](glosario/masking/)'])(
-    'deja «%s» como texto: solo enlaza rutas que empiezan por «/»',
+    'deja «%s» como texto: solo enlaza rutas que empiezan por «/» y teléfonos',
     (texto) => {
       expect(enlazarEntidades(texto, [])).toEqual([{ texto }]);
     },
   );
 
-  it('enlacesInternos() lista los enlaces de un texto, para comprobarlos', () => {
-    expect(enlacesInternos('En [alexitimia](/glosario/alexitimia/) y [doble empatía](/glosario/doble-empatia/).')).toEqual([
+  it('un teléfono se enlaza para llamar con un toque', () => {
+    expect(enlazarEntidades('Llamad al [900 018 018](tel:900018018).', [])).toEqual([
+      { texto: 'Llamad al ' },
+      { texto: '900 018 018', enlace: { href: 'tel:900018018' } },
+      { texto: '.' },
+    ]);
+  });
+
+  it('enlacesEscritos() lista los enlaces de un texto, para comprobarlos', () => {
+    expect(enlacesEscritos('En [alexitimia](/glosario/alexitimia/) y [doble empatía](/glosario/doble-empatia/).')).toEqual([
       { texto: 'alexitimia', href: '/glosario/alexitimia/' },
       { texto: 'doble empatía', href: '/glosario/doble-empatia/' },
     ]);

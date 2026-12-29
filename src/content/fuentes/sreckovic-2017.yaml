@@ -1,0 +1,16 @@
+titulo: 'Examining the Efficacy of Peer Network Interventions on the Social Interactions of High School Students with Autism Spectrum Disorder'
+autoria: 'M. A. Sreckovic, K. Hume y H. Able'
+anio: 2017
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/28567546/
+doi: 10.1007/s10803-017-3171-8
+comprobado: 2026-12-28
+temas: [acoso, programas]
+estudio:
+  diseno: 'Diseño de caso único: un grupo de compañeros que acompaña a cada estudiante autista (Estados Unidos)'
+  muestra: 3
+  edades: 'Secundaria (el resumen no da las edades)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

@@ -1,0 +1,15 @@
+titulo: '‘Why single me out?’ Peer mentoring, autism and inclusion in mainstream secondary schools'
+autoria: 'Ryan Bradley'
+anio: 2016
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+doi: 10.1111/1467-8578.12136
+comprobado: 2026-12-28
+temas: [acoso, programas]
+estudio:
+  diseno: 'Cuestionarios y entrevistas en un programa de mentoría entre iguales: 12 estudiantes autistas y 36 sin autismo de cinco colegios de Inglaterra'
+  muestra: 48
+  edades: 'Secundaria (el resumen no da las edades)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

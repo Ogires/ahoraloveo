@@ -2,7 +2,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse } from 'yaml';
 import { expect, it } from 'vitest';
-import { enlacesInternos } from '../../src/lib/enlazar';
+import { enlacesEscritos } from '../../src/lib/enlazar';
 import { ORDEN_ESCENAS } from '../../src/lib/tarjetas';
 
 // Los enlaces a otras páginas que se escriben en los YAML: «[la ficha del masking](/glosario/masking/)».
@@ -43,6 +43,7 @@ const ANCLAS: Record<string, string[]> = {
   '/diagnostico/': ['colegio', 'criterios', 'que-mide', 'fuentes', ...ordenesDePasos.map((o) => `paso-${o}`)],
   '/escenas/': ORDEN_ESCENAS.map((id) => `escena-${id}`),
   '/a-quien-acudir/': ['resto-de-espana'],
+  '/casa-y-cole/se-meten-con-ella/': ['lo-primero', 'cuando-consultar'],
 };
 
 // Los campos que la web pinta con enlazarEntidades(). Los demás se usan también como texto plano
@@ -55,15 +56,24 @@ const CAMPOS_CON_ENLACES: Record<string, string[]> = {
   apartados: ['parrafos', 'que_hacer', 'comunitat_valenciana.parrafos'],
   programas: ['que_es', 'como_es', 'que_encontraron', 'en_ninas', 'limitaciones'],
   'casa-y-cole': [
+    'lo_primero.texto',
     'detras.texto',
     'detras.causas',
+    'notarlo.senales',
+    'notarlo.ademas',
     'se_le_pasara',
     'en_ninas',
     'que_hacer.texto',
     'que_hacer.ideas.texto',
+    'pedir_al_colegio.texto',
+    'pedir_al_colegio.peticiones',
+    'pedir_al_colegio.ademas',
+    'si_no_actua',
+    'consultar.urgente.texto',
     'consultar.texto',
     'consultar.motivos',
     'consultar.ademas',
+    'consultar.para_ella.texto',
     'si_os_hablan_de.texto',
     'que_se_ha_probado',
   ],
@@ -87,7 +97,7 @@ const enlaces = readdirSync(CONTENIDO, { withFileTypes: true })
       const fichero = `${d.name}/${id}.yaml`;
       const crudo = readFileSync(join(CONTENIDO, fichero), 'utf8');
       return textos(parse(crudo)).flatMap(({ campo, texto }) =>
-        enlacesInternos(texto).map((e) => ({ ...e, fichero, coleccion: d.name, campo, crudo })),
+        enlacesEscritos(texto).map((e) => ({ ...e, fichero, coleccion: d.name, campo, crudo })),
       );
     }),
   );
@@ -98,10 +108,18 @@ it('hay enlaces internos en el contenido (si no, esta prueba no comprueba nada)'
 
 it('cada enlace interno lleva a una página que existe', () => {
   const rotos = enlaces.filter(({ href }) => {
+    if (href.startsWith('tel:')) return false;
     const [ruta, ancla] = href.split('#');
     return !RUTAS.has(ruta) || (ancla !== undefined && !ANCLAS[ruta]?.includes(ancla));
   });
   expect(rotos.map((e) => `${e.fichero}: ${e.href}`)).toEqual([]);
+});
+
+it('cada teléfono llama al número que se lee', () => {
+  const telefonos = enlaces.filter(({ href }) => href.startsWith('tel:'));
+  expect(telefonos.length).toBeGreaterThan(0);
+  const distintos = telefonos.filter(({ texto, href }) => texto.replaceAll(' ', '') !== href.slice('tel:'.length));
+  expect(distintos.map((e) => `${e.fichero}: ${e.texto} → ${e.href}`)).toEqual([]);
 });
 
 it('los enlaces internos solo van en campos que la web pinta con enlaces', () => {

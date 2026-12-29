@@ -1,0 +1,16 @@
+titulo: 'A preliminary randomized controlled study of the PEERS® program for Taiwanese autistic adolescents: The effectiveness on reducing school bullying and enhancing social function'
+autoria: 'M.-N. Hsiao, Y.-L. Chien, Y.-M. Tai y otros'
+anio: 2024
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/39169699/
+doi: 10.1002/aur.3213
+comprobado: 2026-12-28
+temas: [acoso, programas]
+estudio:
+  diseno: 'Ensayo del programa de habilidades sociales PEERS, con reparto al azar y lista de espera (Taiwán)'
+  muestra: 21
+  edades: 'Adolescentes, de 14 años de media'
+  porcentaje_ninas: 33 # 7 de 21
+  resultados_por_sexo: false

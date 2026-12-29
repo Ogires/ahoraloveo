@@ -34,10 +34,14 @@ const entidades = await cargarEntidades();
 const linea = (t: string) => enlazarEntidades(t, entidades);
 const parrafos = (t: string) => parrafosDe(linea(t));
 const enEstaPagina = [
+  ...(d.lo_primero ? [{ id: 'lo-primero', texto: 'Lo primero' }] : []),
   { id: 'que-hay-detras', texto: 'Qué puede haber detrás' },
-  ...(d.se_le_pasara ? [{ id: 'se-le-pasara', texto: '¿Se le pasará?' }] : []),
+  ...(d.notarlo ? [{ id: 'notarlo', texto: 'En qué podéis notarlo' }] : []),
+  ...(d.se_le_pasara ? [{ id: 'se-le-pasara', texto: d.se_le_pasara_titulo }] : []),
   { id: 'en-ninas', texto: 'En niñas' },
   { id: 'que-hacer', texto: 'Qué podéis hacer' },
+  ...(d.pedir_al_colegio ? [{ id: 'pedir-al-colegio', texto: 'Qué podéis pedir al colegio' }] : []),
+  ...(d.si_no_actua ? [{ id: 'si-no-actua', texto: 'Si el colegio no actúa' }] : []),
   { id: 'cuando-consultar', texto: 'Cuándo consultar' },
   ...(d.si_os_hablan_de ? [{ id: 'si-os-hablan-de', texto: `Si os hablan de ${d.si_os_hablan_de.nombre}` }] : []),
   { id: 'que-se-ha-probado', texto: 'Qué se ha probado' },
@@ -65,6 +69,12 @@ const pasos: PasoMiga[] = [
 
     <IndicePagina enlaces={enEstaPagina} />
 
+    {d.lo_primero && (
+      <section aria-labelledby="lo-primero">
+        <h2 id="lo-primero">Lo primero</h2>
+        {d.lo_primero.map((p) => <p class="paso"><strong>{p.idea}</strong>{' '}<TextoEnlazado trozos={linea(p.texto)} /></p>)}
+      </section>
+    )}
     <section aria-labelledby="que-hay-detras">
       <h2 id="que-hay-detras">Qué puede haber detrás</h2>
       {parrafos(d.detras.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
@@ -72,9 +82,16 @@ const pasos: PasoMiga[] = [
         <ul class="lista">{d.detras.causas.map((c) => <li><TextoEnlazado trozos={linea(c)} /></li>)}</ul>
       )}
     </section>
+    {d.notarlo && (
+      <section aria-labelledby="notarlo">
+        <h2 id="notarlo">En qué podéis notarlo</h2>
+        <ul class="lista">{d.notarlo.senales.map((s) => <li><TextoEnlazado trozos={linea(s)} /></li>)}</ul>
+        {parrafos(d.notarlo.ademas).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      </section>
+    )}
     {d.se_le_pasara && (
       <section aria-labelledby="se-le-pasara">
-        <h2 id="se-le-pasara">¿Se le pasará?</h2>
+        <h2 id="se-le-pasara">{d.se_le_pasara_titulo}</h2>
         {parrafos(d.se_le_pasara).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
       </section>
     )}
@@ -89,11 +106,29 @@ const pasos: PasoMiga[] = [
         {d.que_hacer.ideas.map((i) => <li><strong>{i.idea}</strong>{' '}<TextoEnlazado trozos={linea(i.texto)} /></li>)}
       </ul>
     </section>
+    {d.pedir_al_colegio && (
+      <section aria-labelledby="pedir-al-colegio">
+        <h2 id="pedir-al-colegio">Qué podéis pedir al colegio</h2>
+        {parrafos(d.pedir_al_colegio.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+        <ul class="lista">{d.pedir_al_colegio.peticiones.map((p) => <li><TextoEnlazado trozos={linea(p)} /></li>)}</ul>
+        {d.pedir_al_colegio.ademas && parrafos(d.pedir_al_colegio.ademas).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      </section>
+    )}
+    {d.si_no_actua && (
+      <section aria-labelledby="si-no-actua">
+        <h2 id="si-no-actua">Si el colegio no actúa</h2>
+        {parrafos(d.si_no_actua).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      </section>
+    )}
     <section aria-labelledby="cuando-consultar">
       <h2 id="cuando-consultar">Cuándo consultar</h2>
+      {d.consultar.urgente.map((u) => <p class="paso"><strong>{u.idea}</strong>{' '}<TextoEnlazado trozos={linea(u.texto)} /></p>)}
       {parrafos(d.consultar.texto).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
       <ul class="lista">{d.consultar.motivos.map((m) => <li><TextoEnlazado trozos={linea(m)} /></li>)}</ul>
       {d.consultar.ademas && parrafos(d.consultar.ademas).map((trozos) => <p><TextoEnlazado trozos={trozos} /></p>)}
+      {d.consultar.para_ella && (
+        <p class="paso para-ella"><strong>{d.consultar.para_ella.idea}</strong>{' '}<TextoEnlazado trozos={linea(d.consultar.para_ella.texto)} /></p>
+      )}
     </section>
     {d.si_os_hablan_de && (
       <section aria-labelledby="si-os-hablan-de">
@@ -123,5 +158,8 @@ const pasos: PasoMiga[] = [
   .otro-nombre { font-size: 1.3125rem; color: var(--tinta-suave); }
   .resumen { font-size: 1.3125rem; font-weight: 500; background: var(--resaltado); border-radius: 14px; padding: 0.75rem 1rem; }
   .lista { display: flex; flex-direction: column; gap: 0.5rem; padding-left: 1.5rem; }
-  .lista strong { font-weight: 600; }
+  .lista strong, .paso strong { font-weight: 600; }
+  .para-ella { background: var(--resaltado); border-radius: 14px; padding: 0.75rem 1rem; }
+  /* El color de los enlaces no contrasta bastante sobre el resaltado en modo oscuro. */
+  .para-ella :global(a) { color: var(--tinta); }
 </style>

@@ -1,0 +1,16 @@
+titulo: 'Personal victimization experiences of autistic and non-autistic children'
+autoria: 'N. Libster, A. Knox, S. Engin y otros'
+anio: 2022
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9790117/
+doi: 10.1186/s13229-022-00531-4
+comprobado: 2026-12-28
+temas: [acoso, genero]
+estudio:
+  diseno: 'Análisis de lo que contaron 58 niñas y niños autistas y 42 sin autismo en una entrevista de valoración (Estados Unidos)'
+  muestra: 100
+  edades: 'De 6 a 15 años'
+  porcentaje_ninas: 50 # 29 de las 58 autistas y 21 de las 42 sin autismo
+  resultados_por_sexo: true

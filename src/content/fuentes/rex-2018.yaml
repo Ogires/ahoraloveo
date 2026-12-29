@@ -1,0 +1,16 @@
+titulo: 'Using Video Modeling as an Anti-bullying Intervention for Children with Autism Spectrum Disorder'
+autoria: 'C. Rex, M. H. Charlop y V. Spector'
+anio: 2018
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/29516338/
+doi: 10.1007/s10803-018-3527-8
+comprobado: 2026-12-28
+temas: [acoso, programas]
+estudio:
+  diseno: 'Diseño de caso único: aprender a responder al acoso con vídeos'
+  muestra: 6
+  edades: 'Infancia (el resumen no da las edades)'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

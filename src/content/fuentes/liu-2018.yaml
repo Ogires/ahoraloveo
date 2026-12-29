@@ -1,0 +1,16 @@
+titulo: 'Effects of theory of mind performance training on reducing bullying involvement in children and adolescents with high-functioning autism spectrum disorder'
+autoria: 'M.-J. Liu, L.-Y. Ma, W.-J. Chou y otros'
+anio: 2018
+tipo: estudio
+nivel: estudios
+idioma: en
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5771589/
+doi: 10.1371/journal.pone.0191271
+comprobado: 2026-12-28
+temas: [acoso, programas, teoria-de-la-mente]
+estudio:
+  diseno: 'Ensayo que repartió al azar a 56 participantes entre dos programas de habilidades sociales (Taiwán). Terminaron 49'
+  muestra: 49
+  edades: 'De 10 a 18 años'
+  porcentaje_ninas: 12 # 6 de 49
+  resultados_por_sexo: false

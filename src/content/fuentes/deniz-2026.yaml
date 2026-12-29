@@ -1,0 +1,16 @@
+titulo: 'Bullying Trajectories From Childhood to Adolescence: The Relationship With Mental Health Outcomes for Autistic and Neurotypical Youth'
+autoria: 'E. Deniz, N. Noret, A. R. W. Chow y otros'
+anio: 2026
+tipo: estudio
+nivel: estudios # Solo el resumen
+idioma: en
+url: https://pubmed.ncbi.nlm.nih.gov/41937702/
+doi: 10.1002/aur.70227
+comprobado: 2026-12-28
+temas: [acoso, salud-mental]
+estudio:
+  diseno: 'Seguimiento de 576 jóvenes autistas y 14.963 sin autismo en el Reino Unido: acoso de los 5 a los 14 años y salud mental a los 17'
+  muestra: 15539
+  edades: 'De 5 a 17 años'
+  porcentaje_ninas: null # el resumen no da el sexo
+  resultados_por_sexo: false

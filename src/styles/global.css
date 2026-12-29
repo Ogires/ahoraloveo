@@ -20,6 +20,7 @@ p, ul, ol, dl, figure { margin: 0; }
 p, li, dd { text-wrap: pretty; max-width: 38em; }
 a { color: var(--acento); text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
 a:hover { color: var(--tinta); }
+a[href^='tel:'] { white-space: nowrap; } /* un número no se parte entre dos líneas */
 :focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
 main { flex: 1 0 auto; }
 main:focus, .cabecera:focus { outline: none; }
